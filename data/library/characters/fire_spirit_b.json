@@ -1,0 +1,45 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Fire-town guard (steam world), second",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/steam-mood",
+  "used_in": [
+   "jp/steam-mood"
+  ],
+  "tags": [
+   "fantasy",
+   "guard"
+  ]
+ },
+ "fire_spirit_b": {
+  "skin": "#e8c09a",
+  "hair": {
+   "style": "rainHat",
+   "color": "#c0392b"
+  },
+  "face": {
+   "eyeColor": "#3a6a9a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#e3a21a",
+    "trim": "#2a2a2a"
+   },
+   "sleeves": {
+    "color": "#e3a21a",
+    "cuff": "#f2f4f6"
+   },
+   "legs": {
+    "color": "#2a2a2a",
+    "shoes": "#141414",
+    "sole": "#e3a21a"
+   }
+  }
+ }
+}

@@ -1,0 +1,156 @@
+  0  L1     0.00  Ở thị trấn này,
+  1  L1     0.84  bầu trời là
+  2  L1     1.51  một tấm kính tròn.
+  3  L1     2.49  Bọn tớ sống
+  4  L1     3.16  bên trong một
+  5  L1     3.91  quả cầu tuyết.
+  6  L2     4.97  Mỗi tối,
+  7  L2     5.45  một bàn tay
+  8  L2     6.17  khổng lồ nhấc
+  9  L2     6.98  cả thị trấn
+ 10  L2     7.70  lên và lắc.
+ 11  L2     8.37  Thế là tuyết rơi.
+ 12  L3     9.68  Nhà đóng chặt
+ 13  L3    10.46  xuống đất.
+ 14  L3    11.01  Lắc xong,
+ 15  L3    11.52  cả phố lăn
+ 16  L3    12.16  lóc như hòn bi.
+ 17  L4    13.33  Tớ là Đậu Hũ.
+ 18  L4    14.18  Mỗi lần lắc,
+ 19  L4    14.92  tớ vẫn đứng yên.
+ 20  L4    15.91  Không ngã,
+ 21  L4    16.50  mặt cũng chẳng đổi.
+ 22  L5    17.94  Ông Người Tuyết
+ 23  L5    18.66  gác tháp chuông bảo:
+ 24  L5    19.58  chắc chân cậu
+ 25  L5    20.23  dính xuống đất rồi.
+ 26  L6    21.40  Bin thì tập
+ 27  L6    22.07  ngã cho đẹp.
+ 28  L6    22.74  Lăn ba vòng,
+ 29  L6    23.41  rồi cúi chào
+ 30  L6    24.13  như diễn viên xiếc.
+ 31  L7    25.45  Người lắc là
+ 32  L7    26.16  Bé Khổng Lồ.
+ 33  L7    26.81  Qua lớp kính,
+ 34  L7    27.51  bọn tớ chỉ
+ 35  L7    28.12  thấy một con
+ 36  L7    28.82  mắt to bằng
+ 37  L7    29.48  cả bầu trời.
+ 38  L8    30.44  Rồi một tối,
+ 39  L8    31.17  tay Bé Khổng
+ 40  L8    31.95  Lồ trượt.
+ 41  L8    32.49  Cả bầu trời
+ 42  L8    33.22  chao đi,
+ 43  L8    33.70  rồi rơi xuống.
+ 44  L9    34.83  Rầm.
+ 45  L9    35.04  Trên đỉnh trời
+ 46  L9    35.79  có một vết nứt.
+ 47  L10   36.88  Qua vết nứt,
+ 48  L10   37.59  lũ Hơi Ấm
+ 49  L10   38.20  tràn vào.
+ 50  L10   38.72  Những con vật
+ 51  L10   39.52  nhỏ màu cam,
+ 52  L10   40.23  đi tới đâu
+ 53  L10   40.89  tuyết tan tới đó.
+ 54  L11   42.18  Người tuyết chảy nước,
+ 55  L11   43.18  mái nhà nhỏ giọt,
+ 56  L11   43.99  dòng sông băng
+ 57  L11   44.69  thành sông thật.
+ 58  L12   45.72  Ông Người Tuyết bảo:
+ 59  L12   46.77  tuyết tan hết
+ 60  L12   47.52  thì thị trấn
+ 61  L12   48.22  cũng tan theo.
+ 62  L12   48.97  Phải bịt vết
+ 63  L12   49.67  nứt trước bình minh.
+ 64  L13   51.03  Bên ngoài,
+ 65  L13   51.55  Bé Khổng Lồ
+ 66  L13   52.21  hoảng quá,
+ 67  L13   52.73  lắc quả cầu
+ 68  L13   53.39  thật mạnh.
+ 69  L14   54.21  Cả thị trấn
+ 70  L14   54.87  lộn nhào.
+ 71  L14   55.35  Ai trèo lên
+ 72  L14   56.01  cũng bị hất xuống.
+ 73  L14   56.98  Bin trèo được
+ 74  L14   57.73  ba bước thì
+ 75  L14   58.38  lăn mất.
+ 76  L15   59.12  Chỉ còn một
+ 77  L15   59.63  người đứng vững
+ 78  L15   60.27  được khi bầu
+ 79  L15   60.81  trời đang lắc.
+ 80  L16   61.68  Tớ trèo lên
+ 81  L16   62.33  tháp chuông,
+ 82  L16   62.94  rồi bám vào
+ 83  L16   63.58  vòm kính,
+ 84  L16   64.06  đi ngược lên
+ 85  L16   64.75  đỉnh trời.
+ 86  L17   65.57  Lũ Hơi Ấm
+ 87  L17   66.15  bu quanh tớ
+ 88  L17   66.82  như mèo con.
+ 89  L17   67.49  Hóa ra chúng
+ 90  L17   68.20  chỉ đi tìm
+ 91  L17   68.83  chỗ ấm.
+ 92  L18   69.53  Trên đỉnh,
+ 93  L18   70.07  tớ nhìn qua
+ 94  L18   70.76  vết nứt.
+ 95  L18   71.21  Bé Khổng Lồ
+ 96  L18   71.90  đang khóc.
+ 97  L18   72.44  Một giọt nước
+ 98  L18   73.22  mắt to bằng
+ 99  L18   73.90  cái hồ.
+100  L19   74.61  Giọt nước mắt
+101  L19   75.27  rơi xuống vòm kính,
+102  L19   76.15  gặp hơi lạnh
+103  L19   76.76  bên trong,
+104  L19   77.22  đóng băng ngay
+105  L19   77.91  trên vết nứt.
+106  L20   78.82  Tớ áp tay
+107  L20   79.40  giữ nó lại.
+108  L20   80.01  Băng lan ra
+109  L20   80.67  như mạng nhện trắng,
+110  L20   81.73  và vết nứt
+111  L20   82.35  liền lại.
+112  L21   83.13  Tuyết ngừng tan.
+113  L21   84.00  Lũ Hơi Ấm
+114  L21   84.59  chui vào lò
+115  L21   85.27  sưởi từng nhà,
+116  L21   86.05  ở luôn.
+117  L22   86.75  Giờ nhà nào
+118  L22   87.37  cũng có một
+119  L22   87.99  con Hơi Ấm.
+120  L22   88.56  Mùa đông năm
+121  L22   89.22  nay ấm nhất
+122  L22   89.84  từ trước tới giờ.
+123  L23   91.00  Còn Bé Khổng
+124  L23   91.75  Lồ giờ lắc
+125  L23   92.42  rất nhẹ.
+126  L23   92.89  Bin không cần
+127  L23   93.69  tập ngã nữa,
+128  L23   94.40  nên hơi buồn.
+129  L24   95.45  Tối qua,
+130  L24   95.95  vòm kính phủ
+131  L24   96.74  hơi sương.
+132  L24   97.33  Có ai bên
+133  L24   97.97  ngoài viết lên:
+134  L24   98.86  xin lỗi.
+135  L25   99.66  Tớ hà hơi
+136  L25  100.25  lên kính,
+137  L25  100.76  viết lại:
+138  L25  101.27  không sao.
+139  L25  101.82  Viết ngược,
+140  L25  102.42  để bạn ấy
+141  L25  103.02  đọc được.
+142  L26  103.82  Sáng nay,
+143  L26  104.31  ngoài kính có
+144  L26  105.06  thêm một quả
+145  L26  105.77  cầu tuyết thứ hai.
+146  L26  106.74  Bên trong cũng
+147  L26  107.54  có một đứa
+148  L26  108.16  đứng yên,
+149  L26  108.64  không ngã.
+150  L27  109.48  Nếu sống trong
+151  L27  110.32  quả cầu tuyết,
+152  L27  111.12  cậu muốn ai
+153  L27  111.82  lắc nó?
+154  L27  112.24  Kể tớ nghe nhé!
+155 phrases from 449 syllables -> projects/vn/snow-globe/words.json

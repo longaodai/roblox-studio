@@ -1,0 +1,502 @@
+[
+ {
+  "n": 1,
+  "id": "01_tied",
+  "t": 0,
+  "dur": 1.87,
+  "line": "Tớ và Bin, kẻ thù không đội trời chung,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 31 %"
+ },
+ {
+  "n": 2,
+  "id": "02_rope",
+  "t": 1.87,
+  "dur": 2.4,
+  "line": "vừa bị một sợi dây phát sáng nối vào nhau.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 3,
+  "id": "03_apart",
+  "t": 4.27,
+  "dur": 3.07,
+  "line": "Cứ đi xa nhau quá ba bước, sợi dây giật một cái.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 4,
+  "id": "04_crash",
+  "t": 7.33,
+  "dur": 2.17,
+  "line": "Bụp! Hai đứa đâm sầm vào nhau.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 28 %, shake"
+ },
+ {
+  "n": 5,
+  "id": "05_name",
+  "t": 9.5,
+  "dur": 1.3,
+  "line": "Tớ là Đậu Hũ. Sáng nay,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 6,
+  "id": "06_fight",
+  "t": 10.8,
+  "dur": 1.97,
+  "line": "tớ và Bin giành nhau một quả bóng.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 7,
+  "id": "07_flash",
+  "t": 12.77,
+  "dur": 1.77,
+  "line": "Rồi một tia sáng lóe lên.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 11 %, shake"
+ },
+ {
+  "n": 8,
+  "id": "08_wake",
+  "t": 14.53,
+  "dur": 3.47,
+  "line": "Khi tớ mở mắt, sợi dây đã buộc chặt cổ tay tớ với cổ tay Bin.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 9,
+  "id": "09_tug",
+  "t": 18,
+  "dur": 0.93,
+  "line": "Tớ kéo. Bin kéo.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 18 %, shake"
+ },
+ {
+  "n": 10,
+  "id": "10_scissors",
+  "t": 18.93,
+  "dur": 1.9,
+  "line": "Lấy kéo cắt cũng không đứt.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 11,
+  "id": "11_street",
+  "t": 20.83,
+  "dur": 2.13,
+  "line": "Tớ muốn về nhà. Bin muốn ra sân bóng.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 12,
+  "id": "12_tugwar",
+  "t": 22.97,
+  "dur": 1.9,
+  "line": "Hai đứa giằng co giữa đường.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 27 %, shake"
+ },
+ {
+  "n": 13,
+  "id": "13_watch",
+  "t": 24.87,
+  "dur": 3.17,
+  "line": "Cuối cùng, tớ phải ngồi ở sân bóng xem Bin tập cả buổi chiều.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 14,
+  "id": "14_miss",
+  "t": 28.03,
+  "dur": 0.83,
+  "line": "Bin sút trượt.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 15,
+  "id": "15_laugh",
+  "t": 28.87,
+  "dur": 1.27,
+  "line": "Tớ cười phá lên.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 24 %"
+ },
+ {
+  "n": 16,
+  "id": "16_try",
+  "t": 30.13,
+  "dur": 2.2,
+  "line": "Bin cáu: \"Cậu giỏi thì sút thử xem!\"",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 17,
+  "id": "17_dmiss",
+  "t": 32.33,
+  "dur": 1.47,
+  "line": "Tớ sút... trượt luôn.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 18,
+  "id": "18_both_laugh",
+  "t": 33.8,
+  "dur": 3.3,
+  "line": "Đến lượt Bin cười. Lần đầu tiên, hai đứa cười cùng một lúc.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 20 %"
+ },
+ {
+  "n": 19,
+  "id": "19_dinner",
+  "t": 37.1,
+  "dur": 3.93,
+  "line": "Tối đến, tớ không thể về nhà một mình. Nên Bin phải về nhà tớ ăn cơm.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 20,
+  "id": "20_na_asks",
+  "t": 41.03,
+  "dur": 2.2,
+  "line": "Na nhìn hai đứa: \"Anh Hũ có bạn mới à?\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 21,
+  "id": "21_not_friend",
+  "t": 43.23,
+  "dur": 1.83,
+  "line": "Tớ vội cãi: \"Không phải bạn!\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 22,
+  "id": "22_walk",
+  "t": 45.07,
+  "dur": 2.77,
+  "line": "Ăn xong, đến lượt tớ phải theo Bin về nhà cậu ấy.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 23,
+  "id": "23_dark",
+  "t": 47.83,
+  "dur": 2.27,
+  "line": "Nhà Bin tối om. Không có ai cả.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 24,
+  "id": "24_parents",
+  "t": 50.1,
+  "dur": 4.13,
+  "line": "Bin bảo: \"Bố mẹ tớ đi làm xa. Tớ ở với ông, mà ông ngủ sớm lắm.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 25,
+  "id": "25_certs",
+  "t": 54.23,
+  "dur": 1.87,
+  "line": "Trên tường dán đầy giấy khen bóng đá.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 26,
+  "id": "26_nobody",
+  "t": 56.1,
+  "dur": 2.1,
+  "line": "Nhưng chẳng có ai đi xem cậu ấy đá.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 27,
+  "id": "27_who",
+  "t": 58.2,
+  "dur": 3.67,
+  "line": "Tớ hỏi: \"Thế ai cổ vũ cậu?\" Bin nhún vai: \"Chẳng ai cả.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 28,
+  "id": "28_alone",
+  "t": 61.87,
+  "dur": 4.17,
+  "line": "Hóa ra, ngày nào Bin cũng ở sân bóng đến tối, vì về nhà chẳng có ai nói chuyện.",
+  "look": "DUSK_MAGENTA",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 33 %"
+ },
+ {
+  "n": 29,
+  "id": "29_tease",
+  "t": 66.03,
+  "dur": 1.47,
+  "line": "Và hóa ra, Bin trêu tớ suốt...",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 30,
+  "id": "30_bin_eyes",
+  "t": 67.5,
+  "dur": 2.3,
+  "line": "chỉ vì muốn có người để ý đến cậu ấy.",
+  "look": "DUSK_MAGENTA",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 31,
+  "id": "31_window",
+  "t": 69.8,
+  "dur": 3.13,
+  "line": "Đêm đó, hai đứa ngồi bên cửa sổ, nói chuyện đến khuya.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 32,
+  "id": "32_final",
+  "t": 72.93,
+  "dur": 4.87,
+  "line": "Bin kể về đội bóng thiếu nhi. Chủ nhật này có trận chung kết. \"Chắc lại chẳng ai đến xem đâu.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 33,
+  "id": "33_quiet",
+  "t": 77.8,
+  "dur": 1,
+  "line": "Bin nói nhỏ.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 34,
+  "id": "34_morning",
+  "t": 78.8,
+  "dur": 1.53,
+  "line": "Sáng hôm sau, tớ tỉnh dậy.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 35,
+  "id": "35_wrist",
+  "t": 80.33,
+  "dur": 1.6,
+  "line": "Sợi dây biến mất rồi.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 36,
+  "id": "36_empty",
+  "t": 81.93,
+  "dur": 3.5,
+  "line": "Đáng lẽ tớ phải vui lắm. Nhưng tự nhiên tớ thấy hơi trống trải.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 37,
+  "id": "37_final_walk",
+  "t": 85.43,
+  "dur": 3.27,
+  "line": "Chủ nhật, Bin bước ra sân chung kết. Khán đài vắng tanh.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 38,
+  "id": "38_shout",
+  "t": 88.7,
+  "dur": 2.97,
+  "line": "Cho đến khi một tiếng hét vang lên: \"Bin ơi, cố lên!\"",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 27 %"
+ },
+ {
+  "n": 39,
+  "id": "39_reveal",
+  "t": 91.67,
+  "dur": 3.73,
+  "line": "Là tớ. Cùng với Na, mẹ tớ, và cả lớp mà tớ rủ đến.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 40,
+  "id": "40_banner",
+  "t": 95.4,
+  "dur": 2.47,
+  "line": "Tớ còn làm một tấm biển thật to: \"Bin số một\".",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 41,
+  "id": "41_freeze",
+  "t": 97.87,
+  "dur": 2.53,
+  "line": "Bin nhìn lên khán đài, đứng hình mất ba giây.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 42,
+  "id": "42_run_up",
+  "t": 100.4,
+  "dur": 1.77,
+  "line": "Rồi cậu ấy lấy đà, sút...",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 43,
+  "id": "43_goal",
+  "t": 102.17,
+  "dur": 0.6,
+  "line": "Vào!",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 36 %, shake"
+ },
+ {
+  "n": 44,
+  "id": "44_jump",
+  "t": 102.77,
+  "dur": 1.57,
+  "line": "Cả khán đài nhảy cẫng lên.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 45,
+  "id": "45_runs_over",
+  "t": 104.33,
+  "dur": 1.7,
+  "line": "Hết trận, Bin chạy đến chỗ tớ,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 46,
+  "id": "46_hand",
+  "t": 106.03,
+  "dur": 3.87,
+  "line": "đưa tay ra. Không còn sợi dây nào cả. Nhưng tớ vẫn nắm lấy.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 47,
+  "id": "47_argue",
+  "t": 109.9,
+  "dur": 1.83,
+  "line": "Từ đó, tớ và Bin vẫn hay cãi nhau.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 48,
+  "id": "48_play",
+  "t": 111.73,
+  "dur": 2.33,
+  "line": "Nhưng chiều nào cũng đá bóng cùng nhau.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 49,
+  "id": "49_unseen",
+  "t": 114.07,
+  "dur": 2.37,
+  "line": "Có những sợi dây, mắt mình không nhìn thấy được.",
+  "look": "DUSK_MAGENTA",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 50,
+  "id": "50_question",
+  "t": 116.43,
+  "dur": 4.17,
+  "line": "Còn cậu, có ai từng là đối thủ, rồi thành bạn thân của cậu không?",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 29 %"
+ }
+]

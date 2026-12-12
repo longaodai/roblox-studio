@@ -1,0 +1,26 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "giant golden jellyfish whose back is the Honey Sea; sticky when tickled",
+  "names": {
+   "jp": "",
+   "vn": "Bà Sứa Mật"
+  },
+  "look": "",
+  "origin": "vn/walking-islands",
+  "origin_shot": "12_jelly",
+  "used_in": [
+   "vn/walking-islands"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "jellyfish",
+  "pos": [
+   0,
+   -36,
+   -70
+  ],
+  "size": 3.4
+ }
+}

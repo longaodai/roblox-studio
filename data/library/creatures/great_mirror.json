@@ -1,0 +1,33 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "tower-tall mirror holding both worlds together; cracks spread and heal",
+  "names": {
+   "jp": "",
+   "vn": "Tấm Gương Lớn"
+  },
+  "look": "",
+  "origin": "vn/mirror-city",
+  "origin_shot": "19_great_mirror",
+  "used_in": [
+   "vn/mirror-city"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "bigMirror",
+  "pos": [
+   0,
+   0,
+   -24
+  ],
+  "w": 14,
+  "h": 30,
+  "opacity": 0.4,
+  "glow": 0.25,
+  "cracks": 30,
+  "seed": 9,
+  "frame": "#d8c890",
+  "crack": 0.85
+ }
+}

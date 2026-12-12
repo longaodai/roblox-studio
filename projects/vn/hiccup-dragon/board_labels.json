@@ -1,0 +1,402 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 3.2,
+  "line": "Ở thị trấn này, ngọn núi sau làng là một con rồng đang ngủ.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 16 %, rising"
+ },
+ {
+  "n": 2,
+  "id": "02_summer",
+  "t": 3.2,
+  "dur": 1.8,
+  "line": "Rồng thở ra, cả làng sang hè.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 20 %"
+ },
+ {
+  "n": 3,
+  "id": "03_winter",
+  "t": 5,
+  "dur": 3.77,
+  "line": "Rồng hít vào, cả làng vào đông. Mỗi năm đúng một hơi thở.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 19 %"
+ },
+ {
+  "n": 4,
+  "id": "04_rice",
+  "t": 8.77,
+  "dur": 2.73,
+  "line": "Người ta trồng lúa trên lưng nó, phơi cá trên móng nó,",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 17 %"
+ },
+ {
+  "n": 5,
+  "id": "05_hush",
+  "t": 11.5,
+  "dur": 2.1,
+  "line": "và không ai dám nói to gần mũi nó.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 6,
+  "id": "06_name",
+  "t": 13.6,
+  "dur": 4.6,
+  "line": "Tớ là Đậu Hũ. Và tớ bị nấc cụt. Từ năm ba tuổi đến giờ, chưa ngừng ngày nào.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 7,
+  "id": "07_hic",
+  "t": 18.2,
+  "dur": 1.23,
+  "line": "Hức. Thấy chưa.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 8,
+  "id": "08_upside",
+  "t": 19.43,
+  "dur": 2.93,
+  "line": "Tớ đã thử một trăm lẻ tám cách chữa. Uống nước ngược,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 9,
+  "id": "09_lemon",
+  "t": 22.37,
+  "dur": 2.37,
+  "line": "nín thở, ăn chanh. Không cách nào được.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 10,
+  "id": "10_shake",
+  "t": 24.73,
+  "dur": 3.97,
+  "line": "Rồi một sáng, cả làng rung lên. Hức. Nhưng lần này không phải tớ.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 13 %, shake"
+ },
+ {
+  "n": 11,
+  "id": "11_dragon_hic",
+  "t": 28.7,
+  "dur": 1.93,
+  "line": "Là con rồng. Rồng bị nấc cụt.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 14 %, shake"
+ },
+ {
+  "n": 12,
+  "id": "12_seasons",
+  "t": 30.63,
+  "dur": 1.7,
+  "line": "Mỗi cái nấc, mùa đổi một lần.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 16 %, shake"
+ },
+ {
+  "n": 13,
+  "id": "13_snow",
+  "t": 32.33,
+  "dur": 0.87,
+  "line": "Sáng tuyết rơi,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %, shake"
+ },
+ {
+  "n": 14,
+  "id": "14_sun",
+  "t": 33.2,
+  "dur": 0.87,
+  "line": "trưa nắng cháy,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 16 %, shake"
+ },
+ {
+  "n": 15,
+  "id": "15_blossom",
+  "t": 34.07,
+  "dur": 1.03,
+  "line": "chiều hoa đào nở,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %, shake"
+ },
+ {
+  "n": 16,
+  "id": "16_leaves",
+  "t": 35.1,
+  "dur": 1.33,
+  "line": "tối lá vàng rụng.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 16 %, shake"
+ },
+ {
+  "n": 17,
+  "id": "17_confused_rice",
+  "t": 36.43,
+  "dur": 2.43,
+  "line": "Lúa trên lưng rồng không biết nên mọc hay nên ngủ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 18,
+  "id": "18_turtle",
+  "t": 38.87,
+  "dur": 2.53,
+  "line": "Cả làng mời Thầy Rùa, thầy thuốc ba trăm tuổi.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 19,
+  "id": "19_scare",
+  "t": 41.4,
+  "dur": 2.2,
+  "line": "Thầy kê đơn: dọa cho nó giật mình.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 20,
+  "id": "20_volunteer",
+  "t": 43.6,
+  "dur": 2.17,
+  "line": "Bin xung phong. Cậu ấy đeo mặt nạ quỷ,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 21,
+  "id": "21_boo",
+  "t": 45.77,
+  "dur": 2.33,
+  "line": "nhảy ra trước mũi rồng, hét thật to.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 9 %, shake"
+ },
+ {
+  "n": 22,
+  "id": "22_sneeze",
+  "t": 48.1,
+  "dur": 0.73,
+  "line": "Rồng hắt xì.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 8 %, shake"
+ },
+ {
+  "n": 23,
+  "id": "23_three_hills",
+  "t": 48.83,
+  "dur": 2.77,
+  "line": "Bin bay qua ba quả đồi, rơi tõm xuống hồ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 6 %"
+ },
+ {
+  "n": 24,
+  "id": "24_still_hic",
+  "t": 51.6,
+  "dur": 2.33,
+  "line": "Rồng vẫn nấc. Hức. Tuyết lại rơi.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 15 %, shake"
+ },
+ {
+  "n": 25,
+  "id": "25_last_way",
+  "t": 53.93,
+  "dur": 4.93,
+  "line": "Thầy Rùa lắc đầu: còn một cách cuối. Phải có người hiểu cái nấc, đi vào tận cổ họng rồng.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 26,
+  "id": "26_look_at_me",
+  "t": 58.87,
+  "dur": 3.07,
+  "line": "Cả làng quay sang nhìn tớ. Người nấc lâu nhất thế giới.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 27,
+  "id": "27_walk_in",
+  "t": 61.93,
+  "dur": 1.1,
+  "line": "Tớ đi vào miệng rồng.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 10 %"
+ },
+ {
+  "n": 28,
+  "id": "28_cave",
+  "t": 63.03,
+  "dur": 2.57,
+  "line": "Bên trong ấm như nhà tắm, rộng như hang động.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 29,
+  "id": "29_carp",
+  "t": 65.6,
+  "dur": 3.67,
+  "line": "Sâu trong cổ họng có một con cá chép vàng bị mắc kẹt, đang giãy đành đạch.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 13 %, shake"
+ },
+ {
+  "n": 30,
+  "id": "30_swallowed",
+  "t": 69.27,
+  "dur": 4.07,
+  "line": "Rồng nuốt nhầm nó lúc ngủ mơ. Cá giãy một cái, rồng nấc một cái.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 16 %, shake"
+ },
+ {
+  "n": 31,
+  "id": "31_hug",
+  "t": 73.33,
+  "dur": 3.37,
+  "line": "Tớ ôm lấy con cá. Rồi tớ nấc. Rồng cũng nấc theo.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 32,
+  "id": "32_firework",
+  "t": 76.7,
+  "dur": 3.5,
+  "line": "Cả tớ và con cá bắn vọt ra khỏi miệng rồng, như một phát pháo hoa.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 8 %, shake"
+ },
+ {
+  "n": 33,
+  "id": "33_spring",
+  "t": 80.2,
+  "dur": 4.57,
+  "line": "Rồng ngừng nấc. Tuyết ngừng rơi. Mùa xuân trải ra khắp làng, ngay ngắn như tấm thảm.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 16 %, rising"
+ },
+ {
+  "n": 34,
+  "id": "34_star",
+  "t": 84.77,
+  "dur": 3.13,
+  "line": "Con cá chép bơi vút lên trời, hóa thành một ngôi sao vàng.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 15 %, rising"
+ },
+ {
+  "n": 35,
+  "id": "35_one_eye",
+  "t": 87.9,
+  "dur": 2.63,
+  "line": "Còn rồng hé một mắt ra nhìn tớ, rồi ngủ tiếp.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 10 %"
+ },
+ {
+  "n": 36,
+  "id": "36_no_hic",
+  "t": 90.53,
+  "dur": 3.47,
+  "line": "Sáng hôm sau, tớ phát hiện ra một chuyện lạ. Tớ hết nấc rồi.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 37,
+  "id": "37_quiet",
+  "t": 94,
+  "dur": 3.07,
+  "line": "Lần đầu tiên sau chín năm. Yên lặng đến mức đáng sợ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 38,
+  "id": "38_mountain",
+  "t": 97.07,
+  "dur": 3.73,
+  "line": "Còn ngọn núi sau làng, thỉnh thoảng lại rung lên một cái. Hức.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 10 %, shake"
+ },
+ {
+  "n": 39,
+  "id": "39_moved",
+  "t": 100.8,
+  "dur": 2,
+  "line": "Hình như cái nấc của tớ đã chuyển nhà.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 40,
+  "id": "40_question",
+  "t": 102.8,
+  "dur": 3.93,
+  "line": "Lần nấc cụt lâu nhất của cậu là bao lâu? Kể tớ nghe nhé!",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 26 %"
+ }
+]

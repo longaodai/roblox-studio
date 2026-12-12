@@ -1,0 +1,39 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "little orange warm creatures that melt snow and huddle like kittens",
+  "names": {
+   "jp": "",
+   "vn": "Hơi Ấm"
+  },
+  "look": "",
+  "origin": "vn/snow-globe",
+  "origin_shot": "12_warmlings",
+  "used_in": [
+   "vn/snow-globe"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "warmlings",
+  "mode": "pour",
+  "from": [
+   0,
+   58,
+   -20
+  ],
+  "centre": [
+   0,
+   0,
+   -6
+  ],
+  "box": [
+   16,
+   1,
+   12
+  ],
+  "count": 18,
+  "f0": 0,
+  "f1": 50
+ }
+}

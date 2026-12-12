@@ -1,0 +1,192 @@
+{
+ "_meta": {
+  "kind": "place",
+  "role": "Fantasy town plaza, day",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/worry-clouds",
+  "origin_shot": "05_howto",
+  "used_in": [
+   "jp/worry-clouds"
+  ],
+  "tags": [
+   "town",
+   "fantasy",
+   "day"
+  ]
+ },
+ "shot": {
+  "set": "tabletPlaza",
+  "look": "DAY_COOL",
+  "lookOverrides": {
+   "sky": {
+    "top": "#6f8fc0",
+    "horizon": "#b4d2f4",
+    "gradientHeight": 0.5,
+    "haze": "#e2edf9",
+    "hazeHeight": 0.06,
+    "cloudLight": "#ffffff",
+    "cloudDark": "#aebcd8",
+    "cloudCover": 0.55,
+    "cloudScale": 1.3,
+    "cloudSeed": 5
+   },
+   "fog": {
+    "color": "#c8d2e0",
+    "density": 0.003
+   },
+   "post": {
+    "toneMapping": "none",
+    "exposure": 1,
+    "bloom": {
+     "strength": 0.3,
+     "radius": 0.6,
+     "threshold": 0.9
+    },
+    "ao": {
+     "radius": 1.2,
+     "intensity": 1.0
+    },
+    "grade": {
+     "saturation": 1.05,
+     "contrast": 1.0,
+     "lift": [
+      0,
+      0,
+      0
+     ],
+     "gain": [
+      1,
+      1,
+      1
+     ],
+     "gamma": 1,
+     "vignette": 0
+    }
+   },
+   "lights": {
+    "hemi": {
+     "sky": "#dfe6ff",
+     "ground": "#9a948c",
+     "intensity": 0.95
+    },
+    "key": {
+     "color": "#fff0d8",
+     "intensity": 3.2,
+     "from": [
+      0.55,
+      0.62,
+      0.6
+     ],
+     "shadow": true
+    }
+   }
+  },
+  "shadow": {
+   "focus": [
+    0,
+    0,
+    -6
+   ],
+   "extent": 32
+  },
+  "vfx": [
+   {
+    "type": "props",
+    "items": [
+     {
+      "shape": "box",
+      "pos": [
+       -13,
+       1.3,
+       -14
+      ],
+      "size": [
+       4.2,
+       2.6,
+       2.2
+      ],
+      "color": "#7a5a3c",
+      "rotY": 20
+     },
+     {
+      "shape": "box",
+      "pos": [
+       -13,
+       7.2,
+       -14.2
+      ],
+      "size": [
+       5.2,
+       0.35,
+       3.4
+      ],
+      "color": "#c8382c",
+      "rotX": 14,
+      "rotY": 20
+     },
+     {
+      "shape": "box",
+      "pos": [
+       13,
+       1.3,
+       -15
+      ],
+      "size": [
+       4.2,
+       2.6,
+       2.2
+      ],
+      "color": "#7a5a3c",
+      "rotY": -20
+     },
+     {
+      "shape": "box",
+      "pos": [
+       13,
+       7.2,
+       -15.2
+      ],
+      "size": [
+       5.2,
+       0.35,
+       3.4
+      ],
+      "color": "#2f8f83",
+      "rotX": 14,
+      "rotY": -20
+     },
+     {
+      "shape": "cyl",
+      "pos": [
+       -12,
+       3.6,
+       -15
+      ],
+      "size": [
+       0.2,
+       7.2
+      ],
+      "color": "#5a4030"
+     },
+     {
+      "shape": "cyl",
+      "pos": [
+       12,
+       3.6,
+       -16
+      ],
+      "size": [
+       0.2,
+       7.2
+      ],
+      "color": "#5a4030"
+     }
+    ]
+   }
+  ]
+ }
+}

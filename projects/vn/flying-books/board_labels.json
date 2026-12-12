@@ -1,0 +1,382 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 1.77,
+  "line": "Ở thế giới này, sách có cánh.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 2,
+  "id": "02_lands",
+  "t": 1.77,
+  "dur": 3.77,
+  "line": "Mỗi cuốn sách tự bay đi tìm người cần đọc nó, rồi đậu lên vai người đó.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 3,
+  "id": "03_sad_lost",
+  "t": 5.53,
+  "dur": 3.13,
+  "line": "Người buồn được sách cười. Người lạc đường được sách bản đồ.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 4,
+  "id": "04_name",
+  "t": 8.67,
+  "dur": 3.4,
+  "line": "Tớ là Đậu Hũ. Và chưa có cuốn sách nào chịu đậu lên vai tớ.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 5,
+  "id": "05_tree",
+  "t": 12.07,
+  "dur": 4.63,
+  "line": "Tớ đứng giữa thư viện cả buổi chiều, giơ tay như cái cây. Sách bay vòng qua tớ.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 6,
+  "id": "06_peacock",
+  "t": 16.7,
+  "dur": 2.5,
+  "line": "Bin thì vai nào cũng có sách, đi như con công.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 7,
+  "id": "07_island",
+  "t": 19.2,
+  "dur": 1.7,
+  "line": "Thư viện ở trên một hòn đảo bay.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 15 %"
+ },
+ {
+  "n": 8,
+  "id": "08_owl",
+  "t": 20.9,
+  "dur": 3.3,
+  "line": "Ở đó có bà Cú Thủ Thư, đã đọc hết mọi cuốn sách trên đời.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 9,
+  "id": "09_your_book",
+  "t": 24.2,
+  "dur": 3.93,
+  "line": "Bà bảo: sách nào cũng biết chủ của nó. Chắc sách của cháu chưa được viết.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 10,
+  "id": "10_wakes",
+  "t": 28.13,
+  "dur": 2.57,
+  "line": "Rồi một đêm, cuốn sách lớn nhất thư viện thức dậy.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 11,
+  "id": "11_book_of_names",
+  "t": 30.7,
+  "dur": 2.87,
+  "line": "Cuốn Sách Tên. Cuốn sách giữ tên của tất cả mọi người.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 12,
+  "id": "12_sucks",
+  "t": 33.57,
+  "dur": 2.93,
+  "line": "Nó mở toang bìa, và hút hết chữ trên đời vào trong.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 15 %, shake"
+ },
+ {
+  "n": 13,
+  "id": "13_signs",
+  "t": 36.5,
+  "dur": 2.57,
+  "line": "Tên trên biển hiệu bay đi. Tên trên cửa nhà bay đi.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 14,
+  "id": "14_heads",
+  "t": 39.07,
+  "dur": 2.27,
+  "line": "Rồi tên trong đầu người ta cũng bay đi.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 15,
+  "id": "15_mirror",
+  "t": 41.33,
+  "dur": 3,
+  "line": "Sáng hôm sau, Bin đứng trước gương hỏi: cậu là ai thế?",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 16,
+  "id": "16_mom_um",
+  "t": 44.33,
+  "dur": 2,
+  "line": "Mẹ gọi tớ là: ờ, con.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 17,
+  "id": "17_forgot",
+  "t": 46.33,
+  "dur": 3.03,
+  "line": "Cả thị trấn quên tên nhau. Không ai biết mình là ai.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 18,
+  "id": "18_except_me",
+  "t": 49.37,
+  "dur": 2.87,
+  "line": "Trừ tớ. Tớ vẫn nhớ tên mình. Đậu Hũ.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 19,
+  "id": "19_owl_down",
+  "t": 52.23,
+  "dur": 1.63,
+  "line": "Bà Cú bay xuống, lông dựng đứng.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 20,
+  "id": "20_no_name",
+  "t": 53.87,
+  "dur": 3.57,
+  "line": "Cháu không bị mất tên, vì tên cháu chưa nằm trong cuốn sách nào.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 21,
+  "id": "21_only_you",
+  "t": 57.43,
+  "dur": 2.23,
+  "line": "Chỉ có cháu vào được bên trong Cuốn Sách Tên.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 22,
+  "id": "22_carried",
+  "t": 59.67,
+  "dur": 1.77,
+  "line": "Tụi sách nhỏ chở tớ bay lên đảo.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %, rising"
+ },
+ {
+  "n": 23,
+  "id": "23_touch",
+  "t": 61.43,
+  "dur": 2.23,
+  "line": "Lần đầu tiên, sách chịu chạm vào tớ.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "medium"
+ },
+ {
+  "n": 24,
+  "id": "24_big_book",
+  "t": 63.67,
+  "dur": 3.4,
+  "line": "Cuốn Sách Tên to bằng ngôi nhà, trang giấy lật phần phật như sóng.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 25,
+  "id": "25_whirl",
+  "t": 67.07,
+  "dur": 4.43,
+  "line": "Bên trong là một cơn lốc chữ. Hàng triệu cái tên quay tròn, không tìm được đường về.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %, shake"
+ },
+ {
+  "n": 26,
+  "id": "26_read",
+  "t": 71.5,
+  "dur": 4.27,
+  "line": "Tớ chụp lấy từng cái tên, đọc to lên. Bin. Na. Bác bánh mì.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 27,
+  "id": "27_back_home",
+  "t": 75.77,
+  "dur": 2.8,
+  "line": "Mỗi cái tên được đọc lên lại bay vụt về đúng chủ của nó.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 28,
+  "id": "28_hoarse",
+  "t": 78.57,
+  "dur": 3.1,
+  "line": "Nhưng còn hàng triệu cái tên. Tớ đọc đến khàn cả giọng.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 29,
+  "id": "29_books_come",
+  "t": 81.67,
+  "dur": 2.8,
+  "line": "Thế là tụi sách bay vào, mỗi cuốn đọc một cái tên.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 30,
+  "id": "30_chorus",
+  "t": 84.47,
+  "dur": 1.6,
+  "line": "Cả thư viện đồng thanh.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 17 %"
+ },
+ {
+  "n": 31,
+  "id": "31_burst",
+  "t": 86.07,
+  "dur": 1,
+  "line": "Cơn lốc chữ vỡ tung,",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 12 %, shake"
+ },
+ {
+  "n": 32,
+  "id": "32_star_rain",
+  "t": 87.07,
+  "dur": 2.37,
+  "line": "bay về khắp thị trấn như một trận mưa sao.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 33,
+  "id": "33_locks",
+  "t": 89.43,
+  "dur": 4.7,
+  "line": "Cuốn Sách Tên gập bìa lại, ngủ tiếp. Lần này, bà Cú khóa nó bằng ba ổ khóa.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 34,
+  "id": "34_bin_shouts",
+  "t": 94.13,
+  "dur": 3.23,
+  "line": "Sáng hôm sau, Bin gọi tên tớ to đến mức cả phố quay lại.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 16 %, shake"
+ },
+ {
+  "n": 35,
+  "id": "35_shoulder",
+  "t": 97.37,
+  "dur": 2.6,
+  "line": "Còn trên vai tớ, có một cuốn sách nhỏ đang đậu.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 36,
+  "id": "36_blank_page",
+  "t": 99.97,
+  "dur": 3.07,
+  "line": "Bìa nó ghi: Đậu Hũ. Trang đầu tiên vẫn còn trống.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 37,
+  "id": "37_write_it",
+  "t": 103.03,
+  "dur": 2.47,
+  "line": "Bà Cú bảo: cuốn này, cháu phải tự viết.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 38,
+  "id": "38_question",
+  "t": 105.5,
+  "dur": 5.37,
+  "line": "Nếu có một cuốn sách đậu lên vai cậu, cậu muốn đó là sách gì? Kể tớ nghe nhé!",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, whip-in, push-in 26 %"
+ }
+]

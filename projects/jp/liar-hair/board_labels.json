@@ -1,0 +1,672 @@
+[
+ {
+  "n": 1,
+  "id": "01_world",
+  "t": 0,
+  "dur": 1,
+  "line": "この 世界では",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 2,
+  "id": "02_lie",
+  "t": 1,
+  "dur": 1.1,
+  "line": "嘘を つくと 髪の",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 33 %"
+ },
+ {
+  "n": 3,
+  "id": "03_change",
+  "t": 2.1,
+  "dur": 1,
+  "line": "色が 変わる",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 4,
+  "id": "04_pink",
+  "t": 3.1,
+  "dur": 1.87,
+  "line": "小さな 嘘は ピンク",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 39 %"
+ },
+ {
+  "n": 5,
+  "id": "05_purple",
+  "t": 4.97,
+  "dur": 2,
+  "line": "見栄を はると 紫",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 36 %"
+ },
+ {
+  "n": 6,
+  "id": "06_red",
+  "t": 6.97,
+  "dur": 1.77,
+  "line": "大きな 嘘は 真っ赤だ",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 6 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_night",
+  "t": 8.73,
+  "dur": 2.17,
+  "line": "色は 一晩で 元に 戻る",
+  "look": "DUSK_MAGENTA",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 8,
+  "id": "08_morning",
+  "t": 10.9,
+  "dur": 2.5,
+  "line": "だから 朝の 教室は わりと 黒い",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 9,
+  "id": "09_rainbow",
+  "t": 13.4,
+  "dur": 1.9,
+  "line": "昼休みには だいたい 虹色に",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 32 %"
+ },
+ {
+  "n": 10,
+  "id": "10_rainbowclose",
+  "t": 15.3,
+  "dur": 0.83,
+  "line": "なっている",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 11,
+  "id": "11_me",
+  "t": 16.13,
+  "dur": 1.4,
+  "line": "ぼくは ユキ",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 30 %"
+ },
+ {
+  "n": 12,
+  "id": "12_silver",
+  "t": 17.53,
+  "dur": 2.83,
+  "line": "髪は 生まれた 時から ずっと 銀色のまま",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 13,
+  "id": "13_never",
+  "t": 20.37,
+  "dur": 0.97,
+  "line": "つまり 一度も",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 31 %"
+ },
+ {
+  "n": 14,
+  "id": "14_never2",
+  "t": 21.33,
+  "dur": 1.5,
+  "line": "嘘を ついたことがない",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 15,
+  "id": "15_sounds",
+  "t": 22.83,
+  "dur": 1.03,
+  "line": "聞こえは いいけど",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 16,
+  "id": "16_inconv",
+  "t": 23.87,
+  "dur": 1.67,
+  "line": "実際は かなり 不便だ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, whip-in, push-in 32 %"
+ },
+ {
+  "n": 17,
+  "id": "17_pip",
+  "t": 25.53,
+  "dur": 2.97,
+  "line": "妹の ピップが 描いた 絵を 見せてきた",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, whip-in, push-in 44 %"
+ },
+ {
+  "n": 18,
+  "id": "18_good",
+  "t": 28.5,
+  "dur": 0.97,
+  "line": "うまいで しょ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 19,
+  "id": "19_drawing",
+  "t": 29.47,
+  "dur": 1.6,
+  "line": "ぼくは 答えた",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 20,
+  "id": "20_horse",
+  "t": 31.07,
+  "dur": 0.7,
+  "line": "馬が イスに",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, whip-in, push-in 25 %"
+ },
+ {
+  "n": 21,
+  "id": "21_chair",
+  "t": 31.77,
+  "dur": 0.7,
+  "line": "見える",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 22,
+  "id": "22_sulk",
+  "t": 32.47,
+  "dur": 2.7,
+  "line": "ピップは 三日間 口を きいてくれなかっ た",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 23,
+  "id": "23_rule",
+  "t": 35.17,
+  "dur": 2.23,
+  "line": "学校では ユキに 感想を 聞くなが",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 24,
+  "id": "24_rule2",
+  "t": 37.4,
+  "dur": 1.23,
+  "line": "常識に なった",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 25,
+  "id": "25_brock",
+  "t": 38.63,
+  "dur": 1.23,
+  "line": "ライバルの ブロックは",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 32 %"
+ },
+ {
+  "n": 26,
+  "id": "26_cap",
+  "t": 39.87,
+  "dur": 1.93,
+  "line": "一年中帽子を かぶっている",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 27,
+  "id": "27_under",
+  "t": 41.8,
+  "dur": 2,
+  "line": "中身は たぶん ずっと 真っ赤だ",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 12 %"
+ },
+ {
+  "n": 28,
+  "id": "28_eve",
+  "t": 43.8,
+  "dur": 2.93,
+  "line": "文化祭の 前の 日 ブロックは クラスの 売上金を",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 29,
+  "id": "29_proud",
+  "t": 46.73,
+  "dur": 0.9,
+  "line": "預かった",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 30,
+  "id": "30_next",
+  "t": 47.63,
+  "dur": 0.87,
+  "line": "次の 朝",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 31,
+  "id": "31_empty",
+  "t": 48.5,
+  "dur": 1.57,
+  "line": "金庫は 空っぽだった",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 32,
+  "id": "32_stare",
+  "t": 50.07,
+  "dur": 2,
+  "line": "全員が ブロックを 見た",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 33,
+  "id": "33_notme",
+  "t": 52.07,
+  "dur": 0.9,
+  "line": "オレじゃない",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, whip-in, push-in 22 %, shake"
+ },
+ {
+  "n": 34,
+  "id": "34_redhair",
+  "t": 52.97,
+  "dur": 3.1,
+  "line": "でも ブロックの 髪は 朝から 真っ赤だった",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 35,
+  "id": "35_homework",
+  "t": 56.07,
+  "dur": 1.3,
+  "line": "宿題やったと 嘘を",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 36,
+  "id": "36_homework2",
+  "t": 57.37,
+  "dur": 1.5,
+  "line": "ついたばかりだっ たから",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 37,
+  "id": "37_noredder",
+  "t": 58.87,
+  "dur": 2.87,
+  "line": "赤い 髪は それ 以上赤くならない",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 38,
+  "id": "38_nobody",
+  "t": 61.73,
+  "dur": 2.43,
+  "line": "本当か どうか 誰にも 分からない",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 39,
+  "id": "39_teacher",
+  "t": 64.17,
+  "dur": 1.63,
+  "line": "先生が 聞いた",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, whip-in, push-in 44 %"
+ },
+ {
+  "n": 40,
+  "id": "40_anyone",
+  "t": 65.8,
+  "dur": 1.77,
+  "line": "誰か 見ていた 人は",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 41,
+  "id": "41_hands",
+  "t": 67.57,
+  "dur": 1.9,
+  "line": "何人かが 手を 挙げた",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 42,
+  "id": "42_allpink",
+  "t": 69.47,
+  "dur": 2.1,
+  "line": "でも みんな 髪が ピンクだった",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 43,
+  "id": "43_onlyme",
+  "t": 71.57,
+  "dur": 2.17,
+  "line": "銀色の 髪は ぼくだけ だった",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 44,
+  "id": "44_flash",
+  "t": 73.73,
+  "dur": 1.37,
+  "line": "昨日の 夕方 ぼくは",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 45,
+  "id": "45_forgot",
+  "t": 75.1,
+  "dur": 1.67,
+  "line": "忘れ物を 取りに 戻った",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 46,
+  "id": "46_window",
+  "t": 76.77,
+  "dur": 1.53,
+  "line": "開いた 窓から カラスが",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 47,
+  "id": "47_crow",
+  "t": 78.3,
+  "dur": 1,
+  "line": "小銭を 一枚ずつ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 48,
+  "id": "48_flyaway",
+  "t": 79.3,
+  "dur": 1,
+  "line": "運んで いた",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 49,
+  "id": "49_notbrock",
+  "t": 80.3,
+  "dur": 1.47,
+  "line": "ブロックじゃない",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, whip-in, push-in 36 %"
+ },
+ {
+  "n": 50,
+  "id": "50_thecrow",
+  "t": 81.77,
+  "dur": 1.37,
+  "line": "犯人は カラスだ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 51,
+  "id": "51_believe",
+  "t": 83.13,
+  "dur": 1.9,
+  "line": "誰も 疑わなかった",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 52,
+  "id": "52_stillsilver",
+  "t": 85.03,
+  "dur": 2.53,
+  "line": "ぼくの 髪は 銀色のままだっ たから",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 53,
+  "id": "53_roof",
+  "t": 87.57,
+  "dur": 1.43,
+  "line": "屋上の カラスの 巣から",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 54,
+  "id": "54_nest",
+  "t": 89,
+  "dur": 1.9,
+  "line": "売上金が 全部 見つかった",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 55,
+  "id": "55_teeth",
+  "t": 90.9,
+  "dur": 2,
+  "line": "ついでに 校長先生が なくした",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 56,
+  "id": "56_principal",
+  "t": 92.9,
+  "dur": 1.17,
+  "line": "入れ歯も 出てきた",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 57,
+  "id": "57_festival",
+  "t": 94.07,
+  "dur": 1.73,
+  "line": "文化祭は 一日遅れで",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 32 %"
+ },
+ {
+  "n": 58,
+  "id": "58_festival2",
+  "t": 95.8,
+  "dur": 1.2,
+  "line": "無事に 開か れた",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 59,
+  "id": "59_evening",
+  "t": 97,
+  "dur": 2.77,
+  "line": "その 日の 夕方 ブロックが 言った",
+  "look": "DUSK_MAGENTA",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 60,
+  "id": "60_owe",
+  "t": 99.77,
+  "dur": 1.17,
+  "line": "借りが できたな",
+  "look": "DUSK_MAGENTA",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 61,
+  "id": "61_honest",
+  "t": 100.93,
+  "dur": 2.87,
+  "line": "正直 お前のこと ずっと 苦手だった",
+  "look": "DUSK_MAGENTA",
+  "set": "tabletPlaza",
+  "camera": "medium"
+ },
+ {
+  "n": 62,
+  "id": "62_black",
+  "t": 103.8,
+  "dur": 2.23,
+  "line": "ブロックの 髪は 黒いままだった",
+  "look": "DUSK_MAGENTA",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 63,
+  "id": "63_me2",
+  "t": 106.03,
+  "dur": 1.4,
+  "line": "ぼくも 言った",
+  "look": "DUSK_MAGENTA",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 22 %"
+ },
+ {
+  "n": 64,
+  "id": "64_lie1",
+  "t": 107.43,
+  "dur": 2.43,
+  "line": "ぼくは きみのこと 嫌いじゃないよ",
+  "look": "DUSK_MAGENTA",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 65,
+  "id": "65_itch",
+  "t": 109.87,
+  "dur": 2.13,
+  "line": "頭が 少しだけ むずむずした",
+  "look": "DUSK_MAGENTA",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 66,
+  "id": "66_mirror",
+  "t": 112,
+  "dur": 3.3,
+  "line": "窓に 映ったぼくの 髪は うっすら ピンクに なっていた",
+  "look": "DUSK_MAGENTA",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 67,
+  "id": "67_firstlie",
+  "t": 115.3,
+  "dur": 4.43,
+  "line": "人生で 初めての 嘘は 思ったより 悪くない 色だった",
+  "look": "DUSK_MAGENTA",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 29 %"
+ }
+]

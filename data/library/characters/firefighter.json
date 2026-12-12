@@ -1,0 +1,43 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Firefighter",
+  "names": {
+   "jp": "消防士",
+   "vn": ""
+  },
+  "look": "navy turnout coat with yellow trim, silver helmet",
+  "origin": "jp/laugh-float",
+  "used_in": [
+   "jp/laugh-float"
+  ],
+  "tags": [
+   "town",
+   "adult"
+  ]
+ },
+ "firefighter": {
+  "skin": "#c98f66",
+  "hair": {
+   "style": "rainHat",
+   "color": "#dcdcd6"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#2a3040",
+    "trim": "#e8c832"
+   },
+   "sleeves": {
+    "color": "#2a3040",
+    "stripe": "#e8c832"
+   },
+   "legs": {
+    "color": "#2a3040",
+    "shoes": "#141418",
+    "sole": "#3a3a3a"
+   }
+  },
+  "accessories": []
+ }
+}

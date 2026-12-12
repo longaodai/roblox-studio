@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "stars that fall every night and get caught in nets; lamps, jars, rising home, sky dome lighting up",
+  "names": {
+   "jp": "落ちてくる星",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/star-fall",
+  "origin_shot": "02_shower",
+  "used_in": [
+   "jp/star-fall"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "stars",
+  "mode": "fall",
+  "count": 50,
+  "centre": [
+   0,
+   16,
+   -30
+  ],
+  "box": [
+   50,
+   26,
+   40
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Potsu: a dim grey humming little star with a face; the first star of the sky",
+  "names": {
+   "jp": "ポツ",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/star-fall",
+  "origin_shot": "30_potsu",
+  "used_in": [
+   "jp/star-fall"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "starling",
+  "size": 0.3,
+  "hum": true,
+  "pos": [
+   0.95,
+   2.6,
+   -5.1
+  ]
+ }
+}

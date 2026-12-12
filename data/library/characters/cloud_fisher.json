@@ -1,0 +1,59 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Old cloud fisher, keeper of sky legends",
+  "names": {
+   "jp": "",
+   "vn": "Ông Câu Mây"
+  },
+  "look": "straw rain hat, long white beard, blue fisher's coat, fishing rod",
+  "origin": "vn/sky-fish",
+  "used_in": [
+   "vn/sky-fish"
+  ],
+  "tags": [
+   "myth",
+   "elder",
+   "sky"
+  ]
+ },
+ "cloud_fisher": {
+  "skin": "#c8956c",
+  "hair": {
+   "style": "rainHat",
+   "color": "#d8b86a"
+  },
+  "face": {
+   "eyeColor": "#3a5a7a",
+   "brows": "#f2f2f2"
+  },
+  "accessories": [
+   {
+    "type": "beard",
+    "color": "#f4f4f0",
+    "color2": "#e8e8e2"
+   },
+   {
+    "type": "scarf",
+    "color": "#4a8ac8"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#3a6a8a",
+    "trim": "#e8e0c8"
+   },
+   "sleeves": {
+    "color": "#3a6a8a",
+    "cuff": "#e8e0c8"
+   },
+   "legs": {
+    "color": "#5a4a3a",
+    "length": 0.8,
+    "shoes": "#2a1c14",
+    "sole": "#2a1c14"
+   }
+  }
+ }
+}

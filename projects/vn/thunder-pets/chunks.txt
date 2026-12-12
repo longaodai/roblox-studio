@@ -1,0 +1,150 @@
+  0  L1     0.00  Ở thị trấn này,
+  1  L1     0.79  sét không đánh
+  2  L1     1.53  xuống đất.
+  3  L1     2.03  Người ta nuôi
+  4  L1     2.74  sét trong lồng,
+  5  L1     3.48  như nuôi gà.
+  6  L2     4.40  Mỗi mùa mưa,
+  7  L2     5.07  trẻ con trèo
+  8  L2     5.77  lên đồi Mây Đen,
+  9  L2     6.66  bắt một tia
+ 10  L2     7.32  sét con về nuôi.
+ 11  L3     8.50  Sét con ăn
+ 12  L3     9.10  tiếng ồn,
+ 13  L3     9.56  ngủ trong bóng đèn,
+ 14  L3    10.53  lớn lên thì
+ 15  L3    11.17  thắp sáng cả nhà.
+ 16  L4    12.36  Tớ là Đậu Hũ.
+ 17  L4    13.18  Tia sét của
+ 18  L4    13.91  tớ tên là Tách.
+ 19  L4    14.84  Ba năm rồi,
+ 20  L4    15.52  nó vẫn chỉ
+ 21  L4    16.21  to bằng que diêm.
+ 22  L5    17.53  Mỗi lần vui,
+ 23  L5    18.28  nó kêu tách
+ 24  L5    19.02  một cái,
+ 25  L5    19.52  đủ làm tóc
+ 26  L5    20.21  tớ dựng lên.
+ 27  L5    20.96  Mà tóc tớ
+ 28  L5    21.61  vốn đã dựng
+ 29  L5    22.35  sẵn rồi.
+ 30  L6    23.15  Bin nuôi một
+ 31  L6    23.79  tia sét dài
+ 32  L6    24.40  như con trăn,
+ 33  L6    25.04  sáng đến mức
+ 34  L6    25.69  cả phố phải
+ 35  L6    26.29  đeo kính râm.
+ 36  L7    27.23  Bà Trại Sét bảo:
+ 37  L7    28.17  sét lớn nhờ
+ 38  L7    28.88  ăn tiếng ồn.
+ 39  L7    29.58  Mà cậu thì
+ 40  L7    30.23  im lặng quá.
+ 41  L8    31.24  Rồi một chiều,
+ 42  L8    32.10  trời tối sầm lại.
+ 43  L8    33.17  Vua Bão đến.
+ 44  L9    34.23  Vua Bão là
+ 45  L9    34.77  một đám mây
+ 46  L9    35.35  đen to bằng
+ 47  L9    35.93  ngọn núi,
+ 48  L9    36.35  đội vương miện
+ 49  L9    37.05  làm bằng chớp.
+ 50  L10   38.00  Ông ta gầm lên:
+ 51  L10   38.98  sét là con
+ 52  L10   39.70  của bão.
+ 53  L10   40.21  Trả hết lại đây.
+ 54  L11   41.54  Ông hít một hơi.
+ 55  L11   42.35  Mọi tia sét
+ 56  L11   42.96  trong thị trấn
+ 57  L11   43.69  bị hút ra
+ 58  L11   44.22  khỏi lồng,
+ 59  L11   44.70  bay ngược lên trời.
+ 60  L12   45.93  Con trăn sét
+ 61  L12   46.71  của Bin vùng vẫy,
+ 62  L12   47.73  rồi cũng bị
+ 63  L12   48.46  kéo đi.
+ 64  L12   48.90  Bin chạy theo,
+ 65  L12   49.72  gọi đến khản
+ 66  L12   50.50  cả giọng.
+ 67  L13   51.33  Cả thị trấn
+ 68  L13   52.01  tắt đèn.
+ 69  L13   52.46  Chỉ còn một
+ 70  L13   53.14  đốm sáng nhỏ
+ 71  L13   53.86  xíu trong túi
+ 72  L13   54.62  áo tớ.
+ 73  L14   55.29  Tách bé quá,
+ 74  L14   55.94  Vua Bão không
+ 75  L14   56.67  nhìn thấy.
+ 76  L15   57.50  Đêm đó,
+ 77  L15   57.91  bão đánh liên hồi.
+ 78  L15   58.92  Vua Bão đang
+ 79  L15   59.66  dạy lũ sét
+ 80  L15   60.31  con đánh phá
+ 81  L15   61.05  thị trấn.
+ 82  L16   61.85  Bà Trại Sét bảo:
+ 83  L16   62.79  sét chỉ nghe
+ 84  L16   63.54  kẻ ồn nhất.
+ 85  L16   64.20  Mà không ai
+ 86  L16   64.90  ồn bằng Vua Bão.
+ 87  L17   66.14  Tớ thì nghĩ khác.
+ 88  L17   67.00  Tớ trèo lên
+ 89  L17   67.62  cột thu lôi
+ 90  L17   68.24  cao nhất,
+ 91  L17   68.70  mang Tách theo.
+ 92  L18   69.74  Tớ không hét.
+ 93  L18   70.50  Tớ chỉ thì thầm:
+ 94  L18   71.44  Tách,
+ 95  L18   71.73  kêu đi.
+ 96  L19   72.45  Tách kêu tách.
+ 97  L19   73.19  Một tiếng bé tí,
+ 98  L19   74.04  giữa trận bão
+ 99  L19   74.77  to nhất trăm năm.
+100  L20   75.98  Và mọi tia
+101  L20   76.51  sét trên trời
+102  L20   77.16  đều khựng lại,
+103  L20   77.81  quay đầu nhìn xuống.
+104  L21   79.03  Giữa trăm tiếng sấm,
+105  L21   79.97  một tiếng nhỏ
+106  L21   80.63  lại là tiếng
+107  L21   81.26  duy nhất nghe rõ.
+108  L22   82.38  Lũ sét con
+109  L22   83.05  lao xuống theo Tách,
+110  L22   84.20  chui về lồng
+111  L22   84.98  của mình.
+112  L22   85.50  Con trăn sét
+113  L22   86.28  quấn lấy Bin,
+114  L22   87.05  kêu rè rè.
+115  L23   87.97  Vua Bão gầm lên,
+116  L23   88.96  nhưng vương miện
+117  L23   89.95  chẳng còn tia
+118  L23   90.78  chớp nào.
+119  L23   91.33  Ông xẹp dần,
+120  L23   92.07  nhỏ lại,
+121  L23   92.56  nhỏ lại.
+122  L24   93.36  Cuối cùng ông
+123  L24   94.15  chỉ còn bằng
+124  L24   94.89  cái gối,
+125  L24   95.36  lơ lửng trước
+126  L24   96.15  mặt tớ.
+127  L24   96.57  Ông bảo:
+128  L24   97.03  ta gầm to
+129  L24   97.64  vì chưa ai
+130  L24   98.29  chịu nghe ta.
+131  L25   99.34  Tớ bảo:
+132  L25   99.76  thì ông nói
+133  L25  100.47  nhỏ thử xem.
+134  L25  101.18  Giờ mỗi lần
+135  L25  101.88  có bão,
+136  L25  102.31  trời không gầm nữa,
+137  L25  103.39  chỉ thì thầm.
+138  L26  104.44  Còn Tách vẫn
+139  L26  105.15  bé như que diêm.
+140  L26  106.04  Nhưng tối qua,
+141  L26  106.79  nó đẻ ra
+142  L26  107.32  một quả trứng,
+143  L26  108.08  sáng rực cả phòng.
+144  L27  109.35  Nếu được nuôi
+145  L27  110.16  một tia sét,
+146  L27  110.86  cậu sẽ đặt
+147  L27  111.53  tên nó là gì?
+148  L27  112.33  Kể tớ nghe nhé!
+149 phrases from 452 syllables -> projects/vn/thunder-pets/words.json

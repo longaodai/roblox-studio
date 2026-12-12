@@ -1,0 +1,59 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "paper-shop keeper who refuses to sell paper to bad folders; folded paper hat",
+  "names": {
+   "jp": "シワじいさん",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/paper-cranes",
+  "used_in": [
+   "jp/paper-cranes"
+  ],
+  "tags": [
+   "elder",
+   "shop",
+   "paper"
+  ]
+ },
+ "old_shiwa": {
+  "skin": "#e2b48e",
+  "hair": {
+   "style": "bald",
+   "color": "#d8d8d4"
+  },
+  "face": {
+   "eyeColor": "#3a2a1a",
+   "brows": "#e8e8e4"
+  },
+  "accessories": [
+   {
+    "type": "eboshi",
+    "color": "#f4f0e2"
+   },
+   {
+    "type": "roundGlasses",
+    "color": "#5a3a24"
+   },
+   {
+    "type": "beard",
+    "color": "#eeeeea"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#6a7a5a",
+    "trim": "#f4f0e2"
+   },
+   "sleeves": {
+    "color": "#6a7a5a"
+   },
+   "legs": {
+    "color": "#3a3a34",
+    "shoes": "#2a2420"
+   }
+  }
+ }
+}

@@ -1,0 +1,292 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 4.4,
+  "line": "Ở thị trấn này, sét không đánh xuống đất. Người ta nuôi sét trong lồng, như nuôi gà.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 2,
+  "id": "02_catch",
+  "t": 4.4,
+  "dur": 4.1,
+  "line": "Mỗi mùa mưa, trẻ con trèo lên đồi Mây Đen, bắt một tia sét con về nuôi.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 17 %, rising"
+ },
+ {
+  "n": 3,
+  "id": "03_noise",
+  "t": 8.5,
+  "dur": 3.87,
+  "line": "Sét con ăn tiếng ồn, ngủ trong bóng đèn, lớn lên thì thắp sáng cả nhà.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 4,
+  "id": "04_name",
+  "t": 12.37,
+  "dur": 5.17,
+  "line": "Tớ là Đậu Hũ. Tia sét của tớ tên là Tách. Ba năm rồi, nó vẫn chỉ to bằng que diêm.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 5,
+  "id": "05_tick",
+  "t": 17.53,
+  "dur": 5.6,
+  "line": "Mỗi lần vui, nó kêu tách một cái, đủ làm tóc tớ dựng lên. Mà tóc tớ vốn đã dựng sẵn rồi.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 6,
+  "id": "06_python",
+  "t": 23.13,
+  "dur": 4.1,
+  "line": "Bin nuôi một tia sét dài như con trăn, sáng đến mức cả phố phải đeo kính râm.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 7,
+  "id": "07_granny",
+  "t": 27.23,
+  "dur": 4,
+  "line": "Bà Trại Sét bảo: sét lớn nhờ ăn tiếng ồn. Mà cậu thì im lặng quá.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 8,
+  "id": "08_dark",
+  "t": 31.23,
+  "dur": 3,
+  "line": "Rồi một chiều, trời tối sầm lại. Vua Bão đến.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 16 %, rising"
+ },
+ {
+  "n": 9,
+  "id": "09_king",
+  "t": 34.23,
+  "dur": 3.77,
+  "line": "Vua Bão là một đám mây đen to bằng ngọn núi, đội vương miện làm bằng chớp.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 14 %, rising"
+ },
+ {
+  "n": 10,
+  "id": "10_roar",
+  "t": 38,
+  "dur": 3.53,
+  "line": "Ông ta gầm lên: sét là con của bão. Trả hết lại đây.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 13 %, shake"
+ },
+ {
+  "n": 11,
+  "id": "11_suck",
+  "t": 41.53,
+  "dur": 4.4,
+  "line": "Ông hít một hơi. Mọi tia sét trong thị trấn bị hút ra khỏi lồng, bay ngược lên trời.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 12,
+  "id": "12_bin_chase",
+  "t": 45.93,
+  "dur": 5.4,
+  "line": "Con trăn sét của Bin vùng vẫy, rồi cũng bị kéo đi. Bin chạy theo, gọi đến khản cả giọng.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 13,
+  "id": "13_blackout",
+  "t": 51.33,
+  "dur": 3.97,
+  "line": "Cả thị trấn tắt đèn. Chỉ còn một đốm sáng nhỏ xíu trong túi áo tớ.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 14,
+  "id": "14_unseen",
+  "t": 55.3,
+  "dur": 2.2,
+  "line": "Tách bé quá, Vua Bão không nhìn thấy.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 13 %, rising"
+ },
+ {
+  "n": 15,
+  "id": "15_strikes",
+  "t": 57.5,
+  "dur": 4.37,
+  "line": "Đêm đó, bão đánh liên hồi. Vua Bão đang dạy lũ sét con đánh phá thị trấn.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 13 %, shake"
+ },
+ {
+  "n": 16,
+  "id": "16_loudest",
+  "t": 61.87,
+  "dur": 4.27,
+  "line": "Bà Trại Sét bảo: sét chỉ nghe kẻ ồn nhất. Mà không ai ồn bằng Vua Bão.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 17,
+  "id": "17_rod",
+  "t": 66.13,
+  "dur": 3.6,
+  "line": "Tớ thì nghĩ khác. Tớ trèo lên cột thu lôi cao nhất, mang Tách theo.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 9 %, rising"
+ },
+ {
+  "n": 18,
+  "id": "18_whisper",
+  "t": 69.73,
+  "dur": 2.73,
+  "line": "Tớ không hét. Tớ chỉ thì thầm: Tách, kêu đi.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 19,
+  "id": "19_tick_storm",
+  "t": 72.47,
+  "dur": 3.5,
+  "line": "Tách kêu tách. Một tiếng bé tí, giữa trận bão to nhất trăm năm.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 12 %, shake"
+ },
+ {
+  "n": 20,
+  "id": "20_freeze",
+  "t": 75.97,
+  "dur": 3.07,
+  "line": "Và mọi tia sét trên trời đều khựng lại, quay đầu nhìn xuống.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 13 %"
+ },
+ {
+  "n": 21,
+  "id": "21_one_sound",
+  "t": 79.03,
+  "dur": 3.33,
+  "line": "Giữa trăm tiếng sấm, một tiếng nhỏ lại là tiếng duy nhất nghe rõ.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 22,
+  "id": "22_dive",
+  "t": 82.37,
+  "dur": 3.13,
+  "line": "Lũ sét con lao xuống theo Tách, chui về lồng của mình.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 13 %"
+ },
+ {
+  "n": 23,
+  "id": "23_bin_hug",
+  "t": 85.5,
+  "dur": 2.47,
+  "line": "Con trăn sét quấn lấy Bin, kêu rè rè.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 24,
+  "id": "24_shrink",
+  "t": 87.97,
+  "dur": 5.4,
+  "line": "Vua Bão gầm lên, nhưng vương miện chẳng còn tia chớp nào. Ông xẹp dần, nhỏ lại, nhỏ lại.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 11 %"
+ },
+ {
+  "n": 25,
+  "id": "25_pillow",
+  "t": 93.37,
+  "dur": 5.97,
+  "line": "Cuối cùng ông chỉ còn bằng cái gối, lơ lửng trước mặt tớ. Ông bảo: ta gầm to vì chưa ai chịu nghe ta.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 26,
+  "id": "26_soft_talk",
+  "t": 99.33,
+  "dur": 1.83,
+  "line": "Tớ bảo: thì ông nói nhỏ thử xem.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 27,
+  "id": "27_whispers",
+  "t": 101.17,
+  "dur": 3.27,
+  "line": "Giờ mỗi lần có bão, trời không gầm nữa, chỉ thì thầm.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 28,
+  "id": "28_egg",
+  "t": 104.43,
+  "dur": 4.93,
+  "line": "Còn Tách vẫn bé như que diêm. Nhưng tối qua, nó đẻ ra một quả trứng, sáng rực cả phòng.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 29,
+  "id": "29_question",
+  "t": 109.37,
+  "dur": 4.93,
+  "line": "Nếu được nuôi một tia sét, cậu sẽ đặt tên nó là gì? Kể tớ nghe nhé!",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 25 %"
+ }
+]

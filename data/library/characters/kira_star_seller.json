@@ -1,0 +1,58 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "star seller girl who hoards the brightest stars in jars",
+  "names": {
+   "jp": "キラ",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/star-fall",
+  "used_in": [
+   "jp/star-fall"
+  ],
+  "tags": [
+   "star",
+   "shop",
+   "rival"
+  ]
+ },
+ "kira_star_seller": {
+  "skin": "#f2d2b6",
+  "hair": {
+   "style": "twinTails",
+   "color": "#3a2a5a",
+   "accent": "#f6c83a"
+  },
+  "face": {
+   "eyeColor": "#d8a020",
+   "lashes": true,
+   "brows": "#2a1a3a"
+  },
+  "accessories": [
+   {
+    "type": "scarf",
+    "color": "#f6c83a"
+   },
+   {
+    "type": "brooch",
+    "color": "#fff0a0"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#22306a",
+    "trim": "#f6c83a"
+   },
+   "sleeves": {
+    "color": "#22306a"
+   },
+   "legs": {
+    "color": "#1a1a34",
+    "shoes": "#f6c83a",
+    "sole": "#2a2220"
+   }
+  }
+ }
+}

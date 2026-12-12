@@ -1,0 +1,562 @@
+[
+ {
+  "n": 1,
+  "id": "01_world",
+  "t": 0,
+  "dur": 0.67,
+  "line": "Ở thế giới này,",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 2,
+  "id": "02_ahead",
+  "t": 0.67,
+  "dur": 1.17,
+  "line": "cái bóng của bạn sống trước",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 3,
+  "id": "03_oneminute",
+  "t": 1.83,
+  "dur": 0.83,
+  "line": "bạn một phút.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 22 %"
+ },
+ {
+  "n": 4,
+  "id": "04_look",
+  "t": 2.67,
+  "dur": 2.07,
+  "line": "Nhìn bóng là biết chuyện gì sắp xảy ra.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 5,
+  "id": "05_trip_sh",
+  "t": 4.73,
+  "dur": 0.8,
+  "line": "Bóng vấp ngã,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %, shake"
+ },
+ {
+  "n": 6,
+  "id": "06_step",
+  "t": 5.53,
+  "dur": 1.5,
+  "line": "bạn bước qua hòn đá.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium"
+ },
+ {
+  "n": 7,
+  "id": "07_duck_sh",
+  "t": 7.03,
+  "dur": 0.83,
+  "line": "Bóng cúi xuống,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 8,
+  "id": "08_dodge",
+  "t": 7.87,
+  "dur": 1.4,
+  "line": "bạn né được quả cầu.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 9,
+  "id": "09_rule",
+  "t": 9.27,
+  "dur": 1.37,
+  "line": "Và chỉ có một luật duy nhất.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 32 %"
+ },
+ {
+  "n": 10,
+  "id": "10_never",
+  "t": 10.63,
+  "dur": 1.83,
+  "line": "Không bao giờ chống lại cái bóng.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 39 %"
+ },
+ {
+  "n": 11,
+  "id": "11_me",
+  "t": 12.47,
+  "dur": 1.1,
+  "line": "Tớ là Đậu Hũ.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 30 %"
+ },
+ {
+  "n": 12,
+  "id": "12_late",
+  "t": 13.57,
+  "dur": 0.57,
+  "line": "Còn bóng của",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 13,
+  "id": "13_lateclose",
+  "t": 14.13,
+  "dur": 1.03,
+  "line": "tớ thì đến muộn.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 14,
+  "id": "14_wave",
+  "t": 15.17,
+  "dur": 0.53,
+  "line": "Tớ làm gì,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 15,
+  "id": "15_wavelate",
+  "t": 15.7,
+  "dur": 1.8,
+  "line": "một phút sau nó mới làm theo.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 16,
+  "id": "16_school",
+  "t": 17.5,
+  "dur": 1.2,
+  "line": "Nên ở trường, lúc nào tớ",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 33 %"
+ },
+ {
+  "n": 17,
+  "id": "17_last",
+  "t": 18.7,
+  "dur": 1.47,
+  "line": "cũng là người cuối cùng.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 18,
+  "id": "18_bin",
+  "t": 20.17,
+  "dur": 1.5,
+  "line": "Bin gọi tớ là Đậu Hũ Chậm.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 39 %"
+ },
+ {
+  "n": 19,
+  "id": "19_class",
+  "t": 21.67,
+  "dur": 2.03,
+  "line": "Giờ cả lớp đều gọi tớ như thế.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 20,
+  "id": "20_grandma",
+  "t": 23.7,
+  "dur": 1.53,
+  "line": "Bà tớ luôn nói một câu.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 32 %"
+ },
+ {
+  "n": 21,
+  "id": "21_saying",
+  "t": 25.23,
+  "dur": 1.53,
+  "line": "\"Phải có người đi trước cái bóng.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 22,
+  "id": "22_night",
+  "t": 26.77,
+  "dur": 1.5,
+  "line": "Rồi đến đêm Hội Đèn Lồng.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 33 %"
+ },
+ {
+  "n": 23,
+  "id": "23_square",
+  "t": 28.27,
+  "dur": 0.53,
+  "line": "Cả thị trấn",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 32 %"
+ },
+ {
+  "n": 24,
+  "id": "24_us",
+  "t": 28.8,
+  "dur": 1.17,
+  "line": "kéo ra quảng trường.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 25,
+  "id": "25_turn",
+  "t": 29.97,
+  "dur": 0.57,
+  "line": "Bỗng nhiên,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 26,
+  "id": "26_faces",
+  "t": 30.53,
+  "dur": 1.2,
+  "line": "mọi cái bóng quay lại.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 39 %"
+ },
+ {
+  "n": 27,
+  "id": "27_run_sh",
+  "t": 31.73,
+  "dur": 0.97,
+  "line": "Rồi bỏ chạy.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 38 %, shake"
+ },
+ {
+  "n": 28,
+  "id": "28_panic",
+  "t": 32.7,
+  "dur": 0.67,
+  "line": "Mọi người hét",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 40 %, shake"
+ },
+ {
+  "n": 29,
+  "id": "29_panic2",
+  "t": 33.37,
+  "dur": 1.1,
+  "line": "lên và chạy theo.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 25 %, shake"
+ },
+ {
+  "n": 30,
+  "id": "30_lanterns",
+  "t": 34.47,
+  "dur": 0.87,
+  "line": "Đèn lồng rơi.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 21 %, shake"
+ },
+ {
+  "n": 31,
+  "id": "31_stall",
+  "t": 35.33,
+  "dur": 1.13,
+  "line": "Sạp hàng đổ.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 16 %, shake"
+ },
+ {
+  "n": 32,
+  "id": "32_mayor",
+  "t": 36.47,
+  "dur": 1.5,
+  "line": "Ông thị trưởng hét: \"Dừng lại!\"",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 25 %"
+ },
+ {
+  "n": 33,
+  "id": "33_mayor_sh",
+  "t": 37.97,
+  "dur": 0.97,
+  "line": "Bóng ông vẫn chạy.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium"
+ },
+ {
+  "n": 34,
+  "id": "34_mayor_run",
+  "t": 38.93,
+  "dur": 1.3,
+  "line": "Ông cũng chạy theo.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 35,
+  "id": "35_bin_hold",
+  "t": 40.23,
+  "dur": 0.87,
+  "line": "Bin cố đứng lại.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 17 %, shake"
+ },
+ {
+  "n": 36,
+  "id": "36_bin_drag",
+  "t": 41.1,
+  "dur": 1.93,
+  "line": "Bóng của Bin kéo cậu ấy đi mất.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 37,
+  "id": "37_nobody",
+  "t": 43.03,
+  "dur": 1.27,
+  "line": "Không ai đứng yên được.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 26 %, shake"
+ },
+ {
+  "n": 38,
+  "id": "38_me_still",
+  "t": 44.3,
+  "dur": 0.87,
+  "line": "Trừ tớ.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 45 %"
+ },
+ {
+  "n": 39,
+  "id": "39_my_sh",
+  "t": 45.17,
+  "dur": 2.47,
+  "line": "Bóng của tớ vẫn đứng ở chỗ tớ đứng một phút trước.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 40,
+  "id": "40_understand",
+  "t": 47.63,
+  "dur": 1.3,
+  "line": "Lúc đó tớ mới hiểu.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 41,
+  "id": "41_they_run",
+  "t": 48.93,
+  "dur": 1.93,
+  "line": "Những cái bóng chẳng chạy trốn thứ gì cả.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 42,
+  "id": "42_first",
+  "t": 50.87,
+  "dur": 1.5,
+  "line": "Chúng chỉ chạy trước thôi.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 39 %"
+ },
+ {
+  "n": 43,
+  "id": "43_ba_right",
+  "t": 52.37,
+  "dur": 0.6,
+  "line": "Bà nói đúng.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 44,
+  "id": "44_go",
+  "t": 52.97,
+  "dur": 1.83,
+  "line": "Phải có người đi trước cái bóng.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 45,
+  "id": "45_climb",
+  "t": 54.8,
+  "dur": 1.3,
+  "line": "Tớ trèo lên cột đèn lồng,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 46,
+  "id": "46_drum",
+  "t": 56.1,
+  "dur": 1.4,
+  "line": "ôm lấy cái trống lớn.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 47,
+  "id": "47_boom1",
+  "t": 57.5,
+  "dur": 0.43,
+  "line": "Tùng!",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 4 %, shake"
+ },
+ {
+  "n": 48,
+  "id": "48_boom2",
+  "t": 57.93,
+  "dur": 0.43,
+  "line": "Tùng!",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 9 %, shake"
+ },
+ {
+  "n": 49,
+  "id": "49_boom3",
+  "t": 58.37,
+  "dur": 0.77,
+  "line": "Tùng!",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 3 %, shake"
+ },
+ {
+  "n": 50,
+  "id": "50_stopped",
+  "t": 59.13,
+  "dur": 1.07,
+  "line": "Mọi cái bóng khựng lại,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 51,
+  "id": "51_lookme",
+  "t": 60.2,
+  "dur": 1.13,
+  "line": "quay sang nhìn tớ.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 52,
+  "id": "52_minute",
+  "t": 61.33,
+  "dur": 0.67,
+  "line": "Một phút sau,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 33 %"
+ },
+ {
+  "n": 53,
+  "id": "53_town_look",
+  "t": 62,
+  "dur": 1.4,
+  "line": "cả thị trấn cũng vậy.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 54,
+  "id": "54_still_last",
+  "t": 63.4,
+  "dur": 2.2,
+  "line": "Giờ tớ vẫn là người cuối cùng ở mọi nơi.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 55,
+  "id": "55_parade",
+  "t": 65.6,
+  "dur": 1.13,
+  "line": "Nhưng đêm Hội Đèn Lồng,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 56,
+  "id": "56_first_end",
+  "t": 66.73,
+  "dur": 1.57,
+  "line": "tớ đi đầu.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 32 %"
+ }
+]

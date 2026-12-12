@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "a house growing from a seed overnight; can be eaten from the top (eat0/eat1)",
+  "names": {
+   "jp": "",
+   "vn": "Nhà mọc từ hạt"
+  },
+  "look": "",
+  "origin": "vn/seed-houses",
+  "origin_shot": "01_law",
+  "used_in": [
+   "vn/seed-houses"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "growHouse",
+  "pos": [
+   12,
+   0,
+   -18
+  ],
+  "yaw": -10,
+  "storeys": 1,
+  "wall": "#d8e8f0",
+  "roof": "#3a6ac8",
+  "seed": 1,
+  "f0": -30,
+  "f1": 30
+ }
+}

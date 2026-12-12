@@ -1,0 +1,42 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "letters that fly as paper cranes; crumpled foil ones hop (cranes stream / school / fall / ground)",
+  "names": {
+   "jp": "手紙の鶴",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/paper-cranes",
+  "origin_shot": "02_flock",
+  "used_in": [
+   "jp/paper-cranes"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "cranes",
+  "mode": "stream",
+  "count": 40,
+  "centre": [
+   0,
+   11,
+   -26
+  ],
+  "box": [
+   36,
+   8,
+   30
+  ],
+  "colors": [
+   "#ffffff",
+   "#ff9ac0",
+   "#9ad0ff",
+   "#ffe07a",
+   "#a8e8a0",
+   "#c8b0ff",
+   "#ffb07a"
+  ],
+  "yaw": 90
+ }
+}

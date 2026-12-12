@@ -1,0 +1,150 @@
+  0  L1     0.00  Ở thế giới này,
+  1  L1     0.85  sa mạc làm
+  2  L1     1.47  bằng thủy tinh.
+  3  L1     2.28  Mỗi khi gió thổi,
+  4  L1     3.21  cả sa mạc
+  5  L1     3.79  cất tiếng hát.
+  6  L2     4.85  Mỗi người sinh
+  7  L2     5.62  ra có một
+  8  L2     6.17  nốt nhạc riêng.
+  9  L2     6.94  Lạc đường thì
+ 10  L2     7.66  hát nốt của mình,
+ 11  L2     8.55  cát sẽ hát
+ 12  L2     9.15  đáp lại,
+ 13  L2     9.57  chỉ đường về nhà.
+ 14  L3    10.77  Người buôn hát
+ 15  L3    11.47  tìm ốc đảo,
+ 16  L3    12.03  trẻ con hát
+ 17  L3    12.62  để tìm nhau
+ 18  L3    13.21  khi chơi trốn tìm.
+ 19  L4    14.38  Tớ là Đậu Hũ.
+ 20  L4    15.12  Tớ hát lệch tông.
+ 21  L4    16.04  Lệch đến mức
+ 22  L4    16.74  cát nghe xong
+ 23  L4    17.48  cũng im bặt.
+ 24  L5    18.43  Nên mỗi chuyến đi,
+ 25  L5    19.29  tớ phải nắm
+ 26  L5    19.87  đuôi con lạc
+ 27  L5    20.49  đà cuối đoàn.
+ 28  L6    21.41  Bin thì hát
+ 29  L6    22.08  hay nhất làng.
+ 30  L6    22.84  Cậu ấy hát
+ 31  L6    23.46  một câu,
+ 32  L6    23.91  cả đồi cát
+ 33  L6    24.54  ngân theo cả phút.
+ 34  L7    25.82  Đoàn năm nay
+ 35  L7    26.57  do Bà Gió
+ 36  L7    27.18  dẫn đầu.
+ 37  L7    27.64  Bà cưỡi một
+ 38  L7    28.35  con lạc đà
+ 39  L7    29.00  bằng kính,
+ 40  L7    29.56  tên là Leng Keng.
+ 41  L8    30.84  Rồi giữa sa mạc,
+ 42  L8    31.80  mặt đất nứt ra.
+ 43  L8    32.70  Rắn Kính trồi lên,
+ 44  L8    33.75  dài như con sông,
+ 45  L8    34.75  trong suốt như nước.
+ 46  L9    36.19  Rắn Kính ăn
+ 47  L9    36.84  âm thanh.
+ 48  L9    37.31  Nó há miệng,
+ 49  L9    37.95  và mọi tiếng
+ 50  L9    38.64  hát trong sa
+ 51  L9    39.32  mạc bị hút
+ 52  L9    39.92  vào bụng nó.
+ 53  L10   40.87  Bụng nó sáng
+ 54  L10   41.44  lên đủ màu,
+ 55  L10   41.94  chứa hàng nghìn
+ 56  L10   42.62  nốt nhạc của
+ 57  L10   43.19  hàng nghìn người.
+ 58  L11   44.20  Sa mạc im bặt.
+ 59  L11   44.97  Gió vẫn thổi,
+ 60  L11   45.65  mà không còn
+ 61  L11   46.34  một tiếng hát nào.
+ 62  L12   47.58  Không ai tìm
+ 63  L12   48.24  được đường.
+ 64  L12   48.78  Đoàn lạc đà
+ 65  L12   49.40  đi vòng tròn
+ 66  L12   50.07  suốt ba ngày.
+ 67  L13   51.03  Bin hát đến
+ 68  L13   51.77  khản cổ.
+ 69  L13   52.26  Rắn Kính nuốt luôn,
+ 70  L13   53.38  còn lắc lư
+ 71  L13   54.07  theo nhạc.
+ 72  L14   54.95  Bà Gió bảo:
+ 73  L14   55.65  nó chỉ nuốt
+ 74  L14   56.40  được những nốt
+ 75  L14   57.29  nó biết.
+ 76  L14   57.79  Nốt hay,
+ 77  L14   58.28  nốt đúng,
+ 78  L14   58.83  nó nuốt hết.
+ 79  L15   59.88  Cả đoàn quay
+ 80  L15   60.51  sang nhìn tớ.
+ 81  L16   61.44  Tớ hít một
+ 82  L16   62.14  hơi thật sâu,
+ 83  L16   62.94  và hát.
+ 84  L16   63.39  Lệch tông,
+ 85  L16   64.00  lệch nhịp,
+ 86  L16   64.60  lệch luôn cả lời.
+ 87  L17   65.95  Rắn Kính há
+ 88  L17   66.57  miệng định nuốt,
+ 89  L17   67.35  rồi khựng lại.
+ 90  L17   68.06  Nó chưa nghe
+ 91  L17   68.71  nốt nào như
+ 92  L17   69.33  vậy bao giờ.
+ 93  L18   70.25  Nốt của tớ
+ 94  L18   70.84  mắc kẹt ngay
+ 95  L18   71.52  cổ họng nó,
+ 96  L18   72.11  kêu cót két
+ 97  L18   72.74  như cánh cửa cũ.
+ 98  L19   73.88  Rắn Kính ho.
+ 99  L19   74.61  Ho một cái,
+100  L19   75.28  ho hai cái,
+101  L19   75.96  rồi ho vọt
+102  L19   76.64  ra hàng nghìn
+103  L19   77.46  nốt nhạc.
+104  L20   78.29  Các nốt nhạc
+105  L20   78.92  bay khắp bầu
+106  L20   79.55  trời như pháo hoa,
+107  L20   80.41  nốt nào cũng
+108  L20   81.03  tìm về đúng
+109  L20   81.62  chủ của nó.
+110  L21   82.47  Sa mạc hát
+111  L21   83.05  trở lại,
+112  L21   83.46  to hơn bao
+113  L21   84.04  giờ hết.
+114  L22   84.75  Còn Rắn Kính
+115  L22   85.48  cuộn mình lại,
+116  L22   86.26  rồi cũng hát.
+117  L22   86.99  Hát lệch tông
+118  L22   87.76  y như tớ.
+119  L23   88.61  Hóa ra cả
+120  L23   89.13  đời nó chỉ
+121  L23   89.69  nuốt nốt nhạc
+122  L23   90.38  của người khác.
+123  L23   91.11  Chưa có nốt
+124  L23   91.71  nào là của
+125  L23   92.27  riêng nó.
+126  L24   93.02  Bây giờ thì
+127  L24   93.74  có rồi.
+128  L24   94.18  Nốt lệch tông
+129  L24   95.00  của tớ.
+130  L25   95.73  Đoàn lạc đà
+131  L25   96.39  về làng an toàn.
+132  L25   97.28  Bà Gió đặt
+133  L25   97.89  tên cho đồi
+134  L25   98.56  cát nơi đó
+135  L25   99.18  là Đồi Lệch Tông.
+136  L26  100.40  Còn tớ,
+137  L26  100.84  giờ mỗi lần
+138  L26  101.58  lạc đường,
+139  L26  102.17  tớ chỉ cần hát.
+140  L26  103.10  Sẽ có một
+141  L26  103.74  con rắn thủy
+142  L26  104.52  tinh hát đáp lại,
+143  L26  105.55  lệch y như tớ.
+144  L27  106.73  Nếu cậu có
+145  L27  107.36  một nốt nhạc riêng,
+146  L27  108.40  cậu nghĩ nó
+147  L27  109.08  nghe thế nào?
+148  L27  109.80  Kể tớ nghe nhé!
+149 phrases from 453 syllables -> projects/vn/singing-desert/words.json

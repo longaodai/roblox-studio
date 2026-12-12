@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "the wind god's cloth bag of wind; rips, gets tied with a kite string",
+  "names": {
+   "jp": "風の袋",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/kite-commute",
+  "origin_shot": "18_rip",
+  "used_in": [
+   "jp/kite-commute"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "windBag",
+  "pos": [
+   3.2,
+   22,
+   -20.6
+  ],
+  "size": 0.75,
+  "rip": 28
+ }
+}

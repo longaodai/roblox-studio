@@ -1,0 +1,33 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "a walkable rainbow bridge between cloud islands; can turn grey, drain colour by colour, grow out",
+  "names": {
+   "jp": "",
+   "vn": "Cầu vồng đi bộ"
+  },
+  "look": "",
+  "origin": "vn/rainbow-bridge",
+  "origin_shot": "01_law",
+  "used_in": [
+   "vn/rainbow-bridge"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "rainbow",
+  "from": [
+   5,
+   20,
+   -4
+  ],
+  "to": [
+   35,
+   26,
+   -40
+  ],
+  "height": 12,
+  "width": 3.5,
+  "seed": 1
+ }
+}

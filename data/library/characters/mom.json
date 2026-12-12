@@ -1,0 +1,72 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Mom (recurring)",
+  "names": {
+   "jp": "ママ",
+   "vn": "Mẹ"
+  },
+  "look": "Recurring cast: the mom. Long brown hair with a side-swept fringe (style longSoft), pink cardigan.",
+  "origin": "jp/steam-mood",
+  "used_in": [
+   "jp/steam-mood",
+   "jp/worry-clouds",
+   "jp/liar-hair",
+   "jp/word-budget",
+   "jp/laugh-float",
+   "jp/shadow-out",
+   "jp/voice-butterfly",
+   "vn/shadow-ahead",
+   "vn/grandma-doors",
+   "vn/rain-cloud",
+   "vn/tied-bin",
+   "vn/health-bars",
+   "vn/flying-books",
+   "jp/paper-cranes",
+   "jp/star-fall",
+   "jp/square-bubbles"
+  ],
+  "tags": [
+   "recurring",
+   "family"
+  ]
+ },
+ "mom": {
+  "skin": "#ecc09c",
+  "hair": {
+   "style": "longSoft",
+   "color": "#6a3e22"
+  },
+  "face": {
+   "eyeColor": "#6a4428",
+   "lashes": true,
+   "brows": "#4a2a18"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "jacket",
+    "color": "#e48aa0",
+    "inner": "#f4ead8",
+    "trim": "#c86a82",
+    "print": "heart",
+    "printColor": "#e48aa0"
+   },
+   "sleeves": {
+    "color": "#e48aa0",
+    "cuff": "#c86a82"
+   },
+   "legs": {
+    "color": "#4a5a8a",
+    "shoes": "#7a4a3a",
+    "sole": "#e8dcc8"
+   }
+  },
+  "accessories": [
+   {
+    "type": "necklace",
+    "color": "#e2b13c",
+    "color2": "#e84a8a"
+   }
+  ]
+ }
+}

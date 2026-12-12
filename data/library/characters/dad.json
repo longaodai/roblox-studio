@@ -1,0 +1,51 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Dad",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/steam-mood",
+  "used_in": [
+   "jp/steam-mood"
+  ],
+  "tags": [
+   "family",
+   "adult"
+  ]
+ },
+ "dad": {
+  "skin": "#e0b08a",
+  "hair": {
+   "style": "quiff",
+   "color": "#2a1c14"
+  },
+  "accessories": [
+   {
+    "type": "glasses",
+    "color": "#1c1a1a"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "jacket",
+    "color": "#5c8a3a",
+    "inner": "#e8e4dc",
+    "trim": "#3e6224",
+    "print": "stripe",
+    "printColor": "#c8b48a"
+   },
+   "sleeves": {
+    "color": "#5c8a3a"
+   },
+   "legs": {
+    "color": "#3a4a6a",
+    "shoes": "#5a3a26",
+    "sole": "#e8e0d0",
+    "belt": "#2a1c14"
+   }
+  }
+ }
+}

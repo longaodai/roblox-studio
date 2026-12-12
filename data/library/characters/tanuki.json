@@ -1,0 +1,58 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Tanuki spirit (dancing raccoon dog)",
+  "names": {
+   "jp": "たぬき",
+   "vn": ""
+  },
+  "look": "brown fur, round ears, yellow obi",
+  "origin": "jp/laugh-float",
+  "used_in": [
+   "jp/laugh-float"
+  ],
+  "tags": [
+   "creature",
+   "myth",
+   "yokai"
+  ]
+ },
+ "tanuki": {
+  "skin": "#9a6a44",
+  "hair": {
+   "style": "bald",
+   "color": "#6a4228"
+  },
+  "face": {
+   "eyeColor": "#1a1210",
+   "brows": "#2a1a10"
+  },
+  "accessories": [
+   {
+    "type": "roundEars",
+    "color": "#6a4228",
+    "color2": "#2a1a10"
+   },
+   {
+    "type": "obi",
+    "color": "#f6d23a",
+    "color2": "#c8202a"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#a87a50",
+    "yoke": "#6a4228"
+   },
+   "sleeves": {
+    "color": "#6a4228"
+   },
+   "legs": {
+    "color": "#4a3020",
+    "shoes": "#2a1a10",
+    "sole": "#2a1a10"
+   }
+  }
+ }
+}

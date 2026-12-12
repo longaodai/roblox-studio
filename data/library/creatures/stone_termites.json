@@ -1,0 +1,47 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Stone Termites: swarm from the mountain, eat only seed-grown houses (skyFish in stone colours)",
+  "names": {
+   "jp": "",
+   "vn": "Mối Đá"
+  },
+  "look": "",
+  "origin": "vn/seed-houses",
+  "origin_shot": "11_termites",
+  "used_in": [
+   "vn/seed-houses"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "skyFish",
+  "mode": "stream",
+  "colors": [
+   "#6a6460",
+   "#4a4440",
+   "#8a8078",
+   "#5a5048"
+  ],
+  "stripe": "#c8b8a0",
+  "size": [
+   0.5,
+   0.9
+  ],
+  "glow": 0.0,
+  "count": 70,
+  "centre": [
+   0,
+   9,
+   -6
+  ],
+  "yaw": 160,
+  "box": [
+   14,
+   8,
+   40
+  ],
+  "speed": 0.25,
+  "seed": 4
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "glass camel of the caravan (also plain camels with color)",
+  "names": {
+   "jp": "",
+   "vn": "Leng Keng"
+  },
+  "look": "",
+  "origin": "vn/singing-desert",
+  "origin_shot": "11_ding_dong",
+  "used_in": [
+   "vn/singing-desert"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "camel",
+  "glass": true,
+  "saddle": "#5ab0c8",
+  "pos": [
+   0,
+   0,
+   0
+  ],
+  "yaw": 30,
+  "bob": true,
+  "seed": 1
+ }
+}

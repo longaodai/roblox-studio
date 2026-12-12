@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Giant orb web over the town",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/voice-butterfly",
+  "origin_shot": "25_spin",
+  "used_in": [
+   "jp/voice-butterfly"
+  ],
+  "tags": [
+   "myth",
+   "wow"
+  ]
+ },
+ "vfx": {
+  "type": "web",
+  "centre": [
+   0,
+   24,
+   -24
+  ],
+  "radius": 28,
+  "pitch": -75,
+  "sag": 3,
+  "appear": 0
+ }
+}

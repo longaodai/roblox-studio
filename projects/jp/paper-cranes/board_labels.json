@@ -1,0 +1,472 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 2.2,
+  "line": "この 世界では 手紙は 折り鶴に なって",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 2,
+  "id": "02_flock",
+  "t": 2.2,
+  "dur": 0.83,
+  "line": "飛んで いく",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 3,
+  "id": "03_write",
+  "t": 3.03,
+  "dur": 2.57,
+  "line": "書いて 折って 息を ふきかける",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 4,
+  "id": "04_deliver",
+  "t": 5.6,
+  "dur": 2.3,
+  "line": "鶴は 相手の 家まで 飛んで いく",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 5,
+  "id": "05_love",
+  "t": 7.9,
+  "dur": 1.97,
+  "line": "ラブレターは ピンクの 鶴",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 6,
+  "id": "06_bills",
+  "t": 9.87,
+  "dur": 2.17,
+  "line": "請求書は 灰色の 鶴",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 7,
+  "id": "07_slow",
+  "t": 12.03,
+  "dur": 2.23,
+  "line": "おばあちゃんの 鶴は とても ゆっくり",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 8,
+  "id": "08_tower",
+  "t": 14.27,
+  "dur": 3.2,
+  "line": "町の まん中の 紙の 塔には 紙守さまがいる",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 17 %, rising"
+ },
+ {
+  "n": 9,
+  "id": "09_keeper",
+  "t": 17.47,
+  "dur": 2.43,
+  "line": "家より 大きな 折り鶴の 神さまだ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 10,
+  "id": "10_name",
+  "t": 19.9,
+  "dur": 3.37,
+  "line": "ぼくは ユキ 折り紙が 町で いちばん 下手だ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 11,
+  "id": "11_crumple",
+  "t": 23.27,
+  "dur": 3.47,
+  "line": "ぼくの 鶴は くしゃくしゃの 玉みたいで ぴょんぴょん 跳ねて 飛ぶ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 12,
+  "id": "12_gold",
+  "t": 26.73,
+  "dur": 2.93,
+  "line": "ブロックの 鶴は 金色で 角まで ぴんと している",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 13,
+  "id": "13_shop",
+  "t": 29.67,
+  "dur": 3.57,
+  "line": "紙屋の シワじいさんは ぼくにだけ 紙を 売ってくれない",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 14,
+  "id": "14_pity",
+  "t": 33.23,
+  "dur": 1.27,
+  "line": "紙が かわいそうだ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 15,
+  "id": "15_candy",
+  "t": 34.5,
+  "dur": 3.33,
+  "line": "だから ぼくは おばあちゃんの アメの 包み 紙で 折る",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 16,
+  "id": "16_silver",
+  "t": 37.83,
+  "dur": 1.17,
+  "line": "銀色のやつ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 17,
+  "id": "17_crane_day",
+  "t": 39,
+  "dur": 1.8,
+  "line": "そして 鶴の 日の 朝",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 23 %"
+ },
+ {
+  "n": 18,
+  "id": "18_cloud_in",
+  "t": 40.8,
+  "dur": 2.93,
+  "line": "空のむこうから 真っ黒な 雲が やってきた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 19,
+  "id": "19_ink_face",
+  "t": 43.73,
+  "dur": 1,
+  "line": "墨雲だ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, whip-in, push-in 13 %"
+ },
+ {
+  "n": 20,
+  "id": "20_cry",
+  "t": 44.73,
+  "dur": 2.57,
+  "line": "墨雲が 泣くと 雨のかわりに 墨が ふる",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 21,
+  "id": "21_soak",
+  "t": 47.3,
+  "dur": 2.63,
+  "line": "町じゅうの 鶴が 墨を 吸って 重くなった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 22,
+  "id": "22_drop",
+  "t": 49.93,
+  "dur": 1.43,
+  "line": "一羽 また 一羽",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 23,
+  "id": "23_street_ink",
+  "t": 51.37,
+  "dur": 1.23,
+  "line": "道に 落ちていく",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 24,
+  "id": "24_gold_fall",
+  "t": 52.6,
+  "dur": 2.7,
+  "line": "ブロックの 金の 鶴も まっ黒に なって 落ちた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 25,
+  "id": "25_spread",
+  "t": 55.3,
+  "dur": 2.87,
+  "line": "紙守さまが 塔の 上で 大きく 羽を 広げた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 26,
+  "id": "26_soak_keeper",
+  "t": 58.17,
+  "dur": 2.73,
+  "line": "でも その 羽にも 墨が しみこんで いく",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 9 %"
+ },
+ {
+  "n": 27,
+  "id": "27_fall",
+  "t": 60.9,
+  "dur": 2.3,
+  "line": "紙守さまは ゆっくりと 塔から 落ちた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 10 %, shake"
+ },
+ {
+  "n": 28,
+  "id": "28_silence",
+  "t": 63.2,
+  "dur": 1.83,
+  "line": "手紙が どこにも 届かない",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 29,
+  "id": "29_rustle",
+  "t": 65.03,
+  "dur": 3.43,
+  "line": "ぼくの 手の 中で 銀色の 鶴だけが カサカサ 動いていた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 30,
+  "id": "30_shed",
+  "t": 68.47,
+  "dur": 1.9,
+  "line": "包み 紙は 墨を はじく",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 31,
+  "id": "31_write2",
+  "t": 70.37,
+  "dur": 2.97,
+  "line": "ぼくは 鶴に 一行だけ 書いた あて先は",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 3 %"
+ },
+ {
+  "n": 32,
+  "id": "32_addr",
+  "t": 73.33,
+  "dur": 0.83,
+  "line": "墨雲",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 33,
+  "id": "33_hop_up",
+  "t": 74.17,
+  "dur": 2.8,
+  "line": "くしゃくしゃの 鶴が 跳ねながら 空へ のぼっていく",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, pan/whip, rising"
+ },
+ {
+  "n": 34,
+  "id": "34_open",
+  "t": 76.97,
+  "dur": 1.87,
+  "line": "墨雲が 鶴を ひらいた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 35,
+  "id": "35_text",
+  "t": 78.83,
+  "dur": 3.47,
+  "line": "そこには こう 書いてあった どうして 泣いてるの",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 8 %"
+ },
+ {
+  "n": 36,
+  "id": "36_quiet",
+  "t": 82.3,
+  "dur": 1.87,
+  "line": "雲は しばらくだまって いた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 37,
+  "id": "37_cry_clear",
+  "t": 84.17,
+  "dur": 4.2,
+  "line": "そして もう 一度泣いた 今度の 雨は すきとおっていた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 10 %"
+ },
+ {
+  "n": 38,
+  "id": "38_wash",
+  "t": 88.37,
+  "dur": 2.33,
+  "line": "きれいな 雨が 墨を 洗い 流していく",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 39,
+  "id": "39_rise",
+  "t": 90.7,
+  "dur": 2.47,
+  "line": "鶴たちが 一羽ずつ 起き上がった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 40,
+  "id": "40_keeper_up",
+  "t": 93.17,
+  "dur": 2.27,
+  "line": "紙守さまも 白い 羽を ふった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 41,
+  "id": "41_never",
+  "t": 95.43,
+  "dur": 2.77,
+  "line": "墨雲は 手紙を もらったことが なかったらしい",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 10 %"
+ },
+ {
+  "n": 42,
+  "id": "42_sold",
+  "t": 98.2,
+  "dur": 2.4,
+  "line": "今 町じゅうの アメが 売り切れだ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 43,
+  "id": "43_angry",
+  "t": 100.6,
+  "dur": 1.73,
+  "line": "シワじいさんは 怒っている",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 44,
+  "id": "44_reply",
+  "t": 102.33,
+  "dur": 2.6,
+  "line": "そして 昨日 空から 返事が 来た",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 45,
+  "id": "45_cloud_crane",
+  "t": 104.93,
+  "dur": 1.9,
+  "line": "雲で できた 大きな 鶴だった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 46,
+  "id": "46_unread",
+  "t": 106.83,
+  "dur": 2,
+  "line": "中身は まだ 読めていない",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 47,
+  "id": "47_rain_ink",
+  "t": 108.83,
+  "dur": 2.1,
+  "line": "雨で 書いてあるから",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, whip-in, push-in 14 %"
+ }
+]

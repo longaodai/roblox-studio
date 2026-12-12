@@ -1,0 +1,71 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Fox spirit disguised as Grandma (fox ears, tail, blue eyes)",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "grandma without glasses + white fox ears and tail",
+  "origin": "jp/laugh-float",
+  "used_in": [
+   "jp/laugh-float"
+  ],
+  "tags": [
+   "creature",
+   "myth",
+   "yokai",
+   "disguise"
+  ]
+ },
+ "grandma_fox": {
+  "skin": "#e2b493",
+  "hair": {
+   "style": "bunUp",
+   "color": "#e4e0da",
+   "accent": "#c8962e"
+  },
+  "face": {
+   "eyeColor": "#3aa8ff",
+   "lashes": true,
+   "brows": "#b8b0a8"
+  },
+  "accessories": [
+   {
+    "type": "scarf",
+    "color": "#e8d8c0",
+    "color2": "#b0607a"
+   },
+   {
+    "type": "brooch",
+    "color": "#f2e6f0",
+    "color2": "#e2b13c"
+   },
+   {
+    "type": "foxEars",
+    "color": "#f6f4f0",
+    "color2": "#d8283a"
+   },
+   {
+    "type": "foxTail",
+    "color": "#f6f4f0",
+    "color2": "#bfe8ff"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#b0607a",
+    "trim": "#e2b13c"
+   },
+   "sleeves": {
+    "color": "#b0607a"
+   },
+   "legs": {
+    "color": "#5a4048",
+    "shoes": "#2a2224",
+    "sole": "#4a3a3a"
+   }
+  }
+ }
+}

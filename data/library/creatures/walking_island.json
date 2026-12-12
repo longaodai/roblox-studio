@@ -1,0 +1,31 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "island on stone legs that wades across the sea; Mother Island has eyes",
+  "names": {
+   "jp": "",
+   "vn": "Đảo Biết Đi"
+  },
+  "look": "",
+  "origin": "vn/walking-islands",
+  "origin_shot": "04_mother",
+  "used_in": [
+   "vn/walking-islands"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "walkingIsland",
+  "size": 2.6,
+  "seed": 1,
+  "seaY": 13.0,
+  "face": true,
+  "houses": 6,
+  "palms": 6,
+  "open": 0,
+  "pos": [
+   0,
+   -70
+  ]
+ }
+}

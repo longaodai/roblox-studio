@@ -1,0 +1,502 @@
+[
+ {
+  "n": 1,
+  "id": "01_sunny",
+  "t": 0,
+  "dur": 1.47,
+  "line": "Cả thị trấn nắng chang chang.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 31 %"
+ },
+ {
+  "n": 2,
+  "id": "02_only_me",
+  "t": 1.47,
+  "dur": 1.7,
+  "line": "Chỉ có đầu tớ là đang mưa.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 27 %"
+ },
+ {
+  "n": 3,
+  "id": "03_cloud_close",
+  "t": 3.17,
+  "dur": 3.87,
+  "line": "Một đám mây xám bé xíu, lơ lửng ngay trên đầu tớ, mưa rả rích.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 4,
+  "id": "04_name",
+  "t": 7.03,
+  "dur": 4.4,
+  "line": "Tớ là Đậu Hũ. Đám mây này xuất hiện từ sáng nay, ngay sau khi tớ quát em gái.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 5,
+  "id": "05_na_draws",
+  "t": 11.43,
+  "dur": 2.2,
+  "line": "Em tớ tên là Na. Sáng nay, Na lấy bút",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 6,
+  "id": "06_book_close",
+  "t": 13.63,
+  "dur": 2.03,
+  "line": "màu vẽ lên vở bài tập của tớ.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 7,
+  "id": "07_yell",
+  "t": 15.67,
+  "dur": 2.57,
+  "line": "Tớ hét lên: \"Ai cho em đụng vào đồ của anh!\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 17 %, shake"
+ },
+ {
+  "n": 8,
+  "id": "08_slam",
+  "t": 18.23,
+  "dur": 1.33,
+  "line": "Rồi đóng sầm cửa.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %, shake"
+ },
+ {
+  "n": 9,
+  "id": "09_pop",
+  "t": 19.57,
+  "dur": 1.6,
+  "line": "Bụp. Đám mây hiện ra.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 10,
+  "id": "10_umbrella",
+  "t": 21.17,
+  "dur": 0.53,
+  "line": "Tớ mở ô.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 11,
+  "id": "11_under",
+  "t": 21.7,
+  "dur": 2.1,
+  "line": "Đám mây chui luôn xuống dưới ô.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 12,
+  "id": "12_run",
+  "t": 23.8,
+  "dur": 1.03,
+  "line": "Tớ chạy thật nhanh.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 13,
+  "id": "13_faster",
+  "t": 24.83,
+  "dur": 2.37,
+  "line": "Đám mây bay theo, còn nhanh hơn cả tớ.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 14,
+  "id": "14_classroom",
+  "t": 27.2,
+  "dur": 1.83,
+  "line": "Tớ trốn vào lớp học. Nó mưa ngay",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 15,
+  "id": "15_desk",
+  "t": 29.03,
+  "dur": 1.9,
+  "line": "trên bàn tớ, ướt hết sách vở.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 16,
+  "id": "16_class_laugh",
+  "t": 30.93,
+  "dur": 1.37,
+  "line": "Cả lớp cười ầm lên.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 17,
+  "id": "17_bin",
+  "t": 32.3,
+  "dur": 2.93,
+  "line": "Bin chỉ vào tớ: \"Đậu Hũ mang theo nhà tắm riêng kìa!\"",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 24 %"
+ },
+ {
+  "n": 18,
+  "id": "18_mad",
+  "t": 35.23,
+  "dur": 3.53,
+  "line": "Tớ tức lắm. Và đám mây phình to ra, còn sấm một tiếng đùng.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 16 %, shake"
+ },
+ {
+  "n": 19,
+  "id": "19_huge",
+  "t": 38.77,
+  "dur": 2.97,
+  "line": "Tớ càng cáu, nó càng to. Mưa càng nặng hạt.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 20,
+  "id": "20_joke",
+  "t": 41.73,
+  "dur": 3.6,
+  "line": "Đến giờ ra chơi, Bin kể một chuyện cười. Tớ lỡ bật cười.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 21,
+  "id": "21_shrink",
+  "t": 45.33,
+  "dur": 1.4,
+  "line": "Đám mây nhỏ lại một chút.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 22,
+  "id": "22_mood",
+  "t": 46.73,
+  "dur": 4.9,
+  "line": "Thì ra, đám mây chính là tâm trạng của tớ. Vậy chỉ cần vui lên là xong. Dễ thôi!",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 23,
+  "id": "23_fake",
+  "t": 51.63,
+  "dur": 3.77,
+  "line": "Tớ cố cười thật to. Cười gượng. Đám mây chẳng nhỏ đi tí nào.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 24,
+  "id": "24_think",
+  "t": 55.4,
+  "dur": 3.7,
+  "line": "Tớ cố nghĩ đến kem, đến game, đến bóng đá. Vẫn mưa.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 25,
+  "id": "25_na_door",
+  "t": 59.1,
+  "dur": 1.17,
+  "line": "Chiều về, tớ thấy Na",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 26,
+  "id": "26_na_eyes",
+  "t": 60.27,
+  "dur": 1.77,
+  "line": "ngồi trước cửa, mắt đỏ hoe.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 27,
+  "id": "27_mom",
+  "t": 62.03,
+  "dur": 2.67,
+  "line": "Mẹ kể: \"Na vẽ vào vở con là để tặng con đấy.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 28,
+  "id": "28_hand",
+  "t": 64.7,
+  "dur": 1.13,
+  "line": "Mẹ đưa tớ quyển vở.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 29,
+  "id": "29_drawing",
+  "t": 65.83,
+  "dur": 3.9,
+  "line": "Ở trang cuối, Na vẽ tớ đang cười, dưới một ông mặt trời thật to.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 30,
+  "id": "30_words",
+  "t": 69.73,
+  "dur": 2.8,
+  "line": "Bên dưới có dòng chữ nguệch ngoạc: \"Anh Hũ vui lên nhé.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 31,
+  "id": "31_grades",
+  "t": 72.53,
+  "dur": 2.7,
+  "line": "Cả tuần nay tớ bị điểm kém, cáu với cả nhà.",
+  "look": "DUSK_MAGENTA",
+  "set": "kitchen",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 32,
+  "id": "32_na_noticed",
+  "t": 75.23,
+  "dur": 1.3,
+  "line": "Na đã để ý hết.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 33,
+  "id": "33_pour",
+  "t": 76.53,
+  "dur": 2.9,
+  "line": "Đám mây đổ mưa như trút. Lần này không phải vì tớ tức,",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 34,
+  "id": "34_sorry_face",
+  "t": 79.43,
+  "dur": 1.47,
+  "line": "mà vì tớ thấy có lỗi.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 35,
+  "id": "35_garden",
+  "t": 80.9,
+  "dur": 1.97,
+  "line": "Tớ đi tìm Na. Em ấy đang ở góc vườn,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 36,
+  "id": "36_cup",
+  "t": 82.87,
+  "dur": 2.2,
+  "line": "tưới chậu hoa bằng một cái cốc nhỏ.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 37,
+  "id": "37_wilted",
+  "t": 85.07,
+  "dur": 2.93,
+  "line": "Trời hạn mấy tuần rồi. Chậu hoa của Na héo rũ.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 38,
+  "id": "38_water",
+  "t": 88,
+  "dur": 4.03,
+  "line": "Tớ đứng sát lại. Đám mây trên đầu tớ mưa xuống, tưới ướt cả chậu hoa.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 39,
+  "id": "39_na_laugh",
+  "t": 92.03,
+  "dur": 2.63,
+  "line": "Na tròn mắt nhìn. Rồi em bật cười khanh khách.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 24 %"
+ },
+ {
+  "n": 40,
+  "id": "40_apology",
+  "t": 94.67,
+  "dur": 3,
+  "line": "Tớ ngồi xuống: \"Anh xin lỗi. Anh không nên quát em.\"",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 41,
+  "id": "41_hug",
+  "t": 97.67,
+  "dur": 1.43,
+  "line": "Na ôm chầm lấy tớ.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 3 %"
+ },
+ {
+  "n": 42,
+  "id": "42_melt",
+  "t": 99.1,
+  "dur": 1.5,
+  "line": "Và đám mây nhỏ dần, nhỏ dần,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 43,
+  "id": "43_rainbow",
+  "t": 100.6,
+  "dur": 2.47,
+  "line": "rồi tan thành một chiếc cầu vồng tí hon.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 44,
+  "id": "44_morning",
+  "t": 103.07,
+  "dur": 3.33,
+  "line": "Sáng hôm sau, trời nắng. Trên đầu tớ không còn mây nữa.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 45,
+  "id": "45_tease",
+  "t": 106.4,
+  "dur": 2.1,
+  "line": "Bin lại trêu tớ. Tớ chỉ cười.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 46,
+  "id": "46_bloom",
+  "t": 108.5,
+  "dur": 1.93,
+  "line": "Chậu hoa của Na nở bông đầu tiên.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 47,
+  "id": "47_temper",
+  "t": 110.43,
+  "dur": 1.47,
+  "line": "Từ đó, mỗi lần sắp nổi cáu,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 48,
+  "id": "48_sky",
+  "t": 111.9,
+  "dur": 1.83,
+  "line": "tớ ngước nhìn lên trời trước.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, pan/whip"
+ },
+ {
+  "n": 49,
+  "id": "49_sorry_stops",
+  "t": 113.73,
+  "dur": 3.03,
+  "line": "Vì có những cơn mưa, chỉ cần một câu xin lỗi là tạnh.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 50,
+  "id": "50_question",
+  "t": 116.77,
+  "dur": 4.27,
+  "line": "Còn cậu, lần gần nhất cậu cáu với ai? Cậu đã làm lành chưa?",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 29 %"
+ }
+]

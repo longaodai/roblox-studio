@@ -1,0 +1,284 @@
+{
+ "_meta": {
+  "kind": "place",
+  "role": "glass desert at dusk",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "vn/singing-desert",
+  "origin_shot": "27_curl",
+  "used_in": [
+   "vn/singing-desert"
+  ],
+  "tags": [
+   "desert",
+   "dusk"
+  ]
+ },
+ "shot": {
+  "set": "nightField",
+  "setParams": {
+   "houses": {
+    "count": 0
+   },
+   "ground": {
+    "dark": "#c8b088",
+    "light": "#f0e2bc",
+    "straw": "#ffffff",
+    "strawCount": 1400
+   }
+  },
+  "look": "DAY_SUN",
+  "lookOverrides": {
+   "sky": {
+    "top": "#4a3a6a",
+    "horizon": "#e89a6a",
+    "gradientHeight": 0.5,
+    "haze": "#e8a880",
+    "hazeHeight": 0.08,
+    "cloudLight": "#f8c8a8",
+    "cloudDark": "#6a4a6a",
+    "cloudCover": 0.12,
+    "cloudScale": 1.4,
+    "cloudSeed": 8
+   },
+   "fog": {
+    "color": "#c89a80",
+    "density": 0.006
+   },
+   "post": {
+    "toneMapping": "none",
+    "exposure": 1,
+    "bloom": {
+     "strength": 0.3,
+     "radius": 0.6,
+     "threshold": 0.9
+    },
+    "ao": {
+     "radius": 1.2,
+     "intensity": 1.0
+    },
+    "grade": {
+     "saturation": 1.05,
+     "contrast": 1.0,
+     "lift": [
+      0,
+      0,
+      0
+     ],
+     "gain": [
+      1,
+      1,
+      1
+     ],
+     "gamma": 1,
+     "vignette": 0
+    }
+   },
+   "lights": {
+    "hemi": {
+     "sky": "#e8b8a8",
+     "ground": "#6a4a3a",
+     "intensity": 1.2
+    },
+    "key": {
+     "color": "#ffb888",
+     "intensity": 2.2,
+     "from": [
+      0.6,
+      0.35,
+      0.5
+     ],
+     "shadow": true
+    }
+   }
+  },
+  "shadow": {
+   "focus": [
+    0,
+    0,
+    -10
+   ],
+   "extent": 60
+  },
+  "vfx": [
+   {
+    "type": "props",
+    "items": [
+     {
+      "shape": "box",
+      "pos": [
+       -30,
+       2.8,
+       -40
+      ],
+      "size": [
+       40,
+       5.6,
+       18
+      ],
+      "color": "#cfeef4",
+      "opacity": 0.6,
+      "glow": 0.18,
+      "rotY": 10
+     },
+     {
+      "shape": "box",
+      "pos": [
+       -30,
+       6.8,
+       -40
+      ],
+      "size": [
+       24.0,
+       4.0,
+       9.9
+      ],
+      "color": "#e4f8fc",
+      "opacity": 0.6,
+      "glow": 0.22,
+      "rotY": 10
+     },
+     {
+      "shape": "box",
+      "pos": [
+       28,
+       3.5,
+       -48
+      ],
+      "size": [
+       36,
+       7.0,
+       20
+      ],
+      "color": "#cfeef4",
+      "opacity": 0.6,
+      "glow": 0.18,
+      "rotY": -12
+     },
+     {
+      "shape": "box",
+      "pos": [
+       28,
+       8.5,
+       -48
+      ],
+      "size": [
+       21.599999999999998,
+       5.0,
+       11.0
+      ],
+      "color": "#e4f8fc",
+      "opacity": 0.6,
+      "glow": 0.22,
+      "rotY": -12
+     },
+     {
+      "shape": "box",
+      "pos": [
+       0,
+       4.8999999999999995,
+       -80
+      ],
+      "size": [
+       70,
+       9.799999999999999,
+       26
+      ],
+      "color": "#cfeef4",
+      "opacity": 0.6,
+      "glow": 0.18,
+      "rotY": 0
+     },
+     {
+      "shape": "box",
+      "pos": [
+       0,
+       11.9,
+       -80
+      ],
+      "size": [
+       42.0,
+       7.0,
+       14.3
+      ],
+      "color": "#e4f8fc",
+      "opacity": 0.6,
+      "glow": 0.22,
+      "rotY": 0
+     },
+     {
+      "shape": "box",
+      "pos": [
+       -40,
+       1.75,
+       -10
+      ],
+      "size": [
+       22,
+       3.5,
+       12
+      ],
+      "color": "#cfeef4",
+      "opacity": 0.6,
+      "glow": 0.18,
+      "rotY": 40
+     },
+     {
+      "shape": "box",
+      "pos": [
+       -40,
+       4.25,
+       -10
+      ],
+      "size": [
+       13.2,
+       2.5,
+       6.6000000000000005
+      ],
+      "color": "#e4f8fc",
+      "opacity": 0.6,
+      "glow": 0.22,
+      "rotY": 40
+     },
+     {
+      "shape": "box",
+      "pos": [
+       40,
+       1.75,
+       -8
+      ],
+      "size": [
+       20,
+       3.5,
+       12
+      ],
+      "color": "#cfeef4",
+      "opacity": 0.6,
+      "glow": 0.18,
+      "rotY": -35
+     },
+     {
+      "shape": "box",
+      "pos": [
+       40,
+       4.25,
+       -8
+      ],
+      "size": [
+       12.0,
+       2.5,
+       6.6000000000000005
+      ],
+      "color": "#e4f8fc",
+      "opacity": 0.6,
+      "glow": 0.22,
+      "rotY": -35
+     }
+    ]
+   }
+  ]
+ }
+}

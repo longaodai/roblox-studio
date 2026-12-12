@@ -1,0 +1,44 @@
+{
+ "program": "sheet.faces",
+ "props": {
+  "cast": {
+   "buddy": {
+    "skin": "#e2ad86",
+    "hair": {
+     "style": "sweptBack",
+     "color": "#8a4a1e"
+    },
+    "face": {
+     "eyeColor": "#7a5228",
+     "brows": "#5a3218"
+    },
+    "accessories": [
+     {
+      "type": "headphones",
+      "color": "#2a2a30",
+      "color2": "#4ad0a0"
+     }
+    ],
+    "outfit": {
+     "torso": {
+      "kind": "jacket",
+      "color": "#3f8f5a",
+      "inner": "#f2efe6",
+      "trim": "#2c6a40",
+      "print": "bolt",
+      "printColor": "#f2b83a"
+     },
+     "sleeves": {
+      "color": "#3f8f5a",
+      "cuff": "#2c6a40"
+     },
+     "legs": {
+      "color": "#c8b48a",
+      "shoes": "#2a2a30",
+      "sole": "#f2f0ec"
+     }
+    }
+   }
+  }
+ }
+}

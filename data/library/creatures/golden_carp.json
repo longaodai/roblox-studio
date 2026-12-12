@@ -1,0 +1,47 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "golden carp stuck in a dragon's throat; flies up and becomes a star",
+  "names": {
+   "jp": "",
+   "vn": "Cá chép vàng"
+  },
+  "look": "",
+  "origin": "vn/hiccup-dragon",
+  "origin_shot": "34_star",
+  "used_in": [
+   "vn/hiccup-dragon"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "skyFish",
+  "mode": "gather",
+  "centre": [
+   0,
+   6,
+   -4
+  ],
+  "to": [
+   0,
+   46,
+   -90
+  ],
+  "f0": 0,
+  "f1": 43,
+  "box": [
+   2,
+   2,
+   2
+  ],
+  "count": 1,
+  "colors": [
+   "#f2b020"
+  ],
+  "size": [
+   2.6,
+   2.6
+  ],
+  "glow": 0.6
+ }
+}

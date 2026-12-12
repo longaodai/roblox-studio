@@ -1,0 +1,36 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Shadow-eating dragon from the mountain",
+  "names": {
+   "jp": "影喰い",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/shadow-out",
+  "origin_shot": "25_descend",
+  "used_in": [
+   "jp/shadow-out"
+  ],
+  "tags": [
+   "myth",
+   "dragon",
+   "dark",
+   "wow"
+  ]
+ },
+ "vfx": {
+  "type": "dragon",
+  "palette": "shadow",
+  "centre": [
+   0,
+   40,
+   -170
+  ],
+  "length": 110,
+  "radius": 4,
+  "amp": 12,
+  "speed": 0.7,
+  "appear": 0
+ }
+}

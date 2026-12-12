@@ -1,0 +1,189 @@
+{
+ "dauhu": {
+  "skin": "#e8b994",
+  "hair": {
+   "style": "feathered",
+   "color": "#e4e8ee"
+  },
+  "face": {
+   "eyeColor": "#3a9ad8",
+   "brows": "#b4bcc8"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#16171b",
+    "strip": "#b9bec7",
+    "trim": "#4dd6a8"
+   },
+   "sleeves": {
+    "color": "#4dd6a8",
+    "cuff": "#16171b",
+    "stripe": "#16171b"
+   },
+   "legs": {
+    "color": "#1b1d22",
+    "shoes": "#f5f5f5",
+    "sole": "#4dd6a8"
+   }
+  }
+ },
+ "bin": {
+  "skin": "#d8a47e",
+  "hair": {
+   "style": "molded",
+   "color": "#1a1820"
+  },
+  "face": {
+   "eyeColor": "#c0392b",
+   "brows": "#1c1a1e"
+  },
+  "accessories": [
+   {
+    "type": "capBack",
+    "color": "#c8302a",
+    "color2": "#f2c94a"
+   },
+   {
+    "type": "wristband",
+    "color": "#1c1a20",
+    "color2": "#1c1a20"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "jersey",
+    "color": "#c8302a",
+    "trim": "#f2c94a",
+    "number": "1"
+   },
+   "sleeves": {
+    "color": "#c8302a",
+    "length": 0.42,
+    "stripe": "#f2c94a"
+   },
+   "legs": {
+    "color": "#1f1f26",
+    "length": 0.62,
+    "shoes": "#c8302a",
+    "sole": "#f2f2f2"
+   }
+  }
+ },
+ "queen": {
+  "skin": "#e8d4dc",
+  "hair": {
+   "style": "longSoft",
+   "color": "#cfe6f8",
+   "accent": "#9ad0f0"
+  },
+  "face": {
+   "eyeColor": "#5a9ad0",
+   "lashes": true,
+   "brows": "#a8c0d8"
+  },
+  "accessories": [
+   {
+    "type": "brooch",
+    "color": "#e8f4ff",
+    "color2": "#7ac0f0"
+   },
+   {
+    "type": "necklace",
+    "color": "#cfe6f8",
+    "color2": "#7ac0f0"
+   },
+   {
+    "type": "headband",
+    "color": "#e8f4ff"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#dceaf6",
+    "trim": "#7ac0f0"
+   },
+   "sleeves": {
+    "color": "#dceaf6"
+   },
+   "legs": {
+    "color": "#a8c0d8",
+    "shoes": "#e8f4ff",
+    "sole": "#7ac0f0"
+   }
+  }
+ },
+ "villager": {
+  "skin": "#e0a87c",
+  "hair": {
+   "style": "beanie",
+   "color": "#f8f6f0"
+  },
+  "face": {
+   "eyeColor": "#4a2a1a",
+   "brows": "#5a3a2a"
+  },
+  "accessories": [],
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f2efe6",
+    "yoke": "#e2c89a"
+   },
+   "sleeves": {
+    "color": "#f2efe6",
+    "length": 0.5
+   },
+   "legs": {
+    "color": "#4a4a58",
+    "shoes": "#3a2a1c",
+    "sole": "#3a2a1c"
+   }
+  }
+ },
+ "girl": {
+  "skin": "#f0c8a4",
+  "hair": {
+   "style": "pigtails",
+   "color": "#d9772b",
+   "accent": "#f2c94a"
+  },
+  "face": {
+   "eyeColor": "#4a8a3a",
+   "lashes": true,
+   "freckles": true,
+   "brows": "#a8541c"
+  },
+  "accessories": [
+   {
+    "type": "backpack",
+    "color": "#f2c94a",
+    "color2": "#8e5ac8"
+   },
+   {
+    "type": "wristband",
+    "color": "#e84a8a"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "tee",
+    "color": "#8e5ac8",
+    "print": "star",
+    "printColor": "#f2c94a",
+    "yoke": "#f2c94a"
+   },
+   "sleeves": {
+    "color": "#8e5ac8",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#3c3a48",
+    "length": 0.6,
+    "shoes": "#e84a8a",
+    "sole": "#f2f0ee"
+   }
+  }
+ }
+}

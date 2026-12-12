@@ -1,0 +1,58 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "old sea navigator with a map on a turtle shell",
+  "names": {
+   "jp": "",
+   "vn": "Ông Hoa Tiêu"
+  },
+  "look": "",
+  "origin": "vn/walking-islands",
+  "used_in": [
+   "vn/walking-islands"
+  ],
+  "tags": [
+   "sea",
+   "elder"
+  ]
+ },
+ "old_navigator": {
+  "skin": "#a8744e",
+  "hair": {
+   "style": "cap",
+   "color": "#1e2a4a",
+   "accent": "#1e2a4a"
+  },
+  "face": {
+   "eyeColor": "#2a4a6a",
+   "brows": "#f0f0f0"
+  },
+  "accessories": [
+   {
+    "type": "beard",
+    "color": "#f0f0f0"
+   },
+   {
+    "type": "necklace",
+    "color": "#e8c04a",
+    "color2": "#2a8ab0"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#1e2a4a",
+    "trim": "#e8c04a"
+   },
+   "sleeves": {
+    "color": "#1e2a4a",
+    "cuff": "#e8c04a"
+   },
+   "legs": {
+    "color": "#e8e0cc",
+    "shoes": "#3a2a1a",
+    "sole": "#1a1a1a"
+   }
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Giant cloud whale that carries the sky (vfx whale: lines, snap, sing)",
+  "names": {
+   "jp": "",
+   "vn": "Cá Voi Mây"
+  },
+  "look": "",
+  "origin": "vn/sky-fish",
+  "origin_shot": "16_legend_whale",
+  "used_in": [
+   "vn/sky-fish"
+  ],
+  "tags": [
+   "myth",
+   "giant",
+   "sky"
+  ]
+ },
+ "vfx": {
+  "type": "whale",
+  "pos": [
+   0,
+   55,
+   -120
+  ],
+  "yaw": 70,
+  "size": 3.4,
+  "glow": 0.35
+ }
+}

@@ -1,0 +1,672 @@
+[
+ {
+  "n": 1,
+  "id": "01_yard_door",
+  "t": 0,
+  "dur": 0.93,
+  "line": "Tớ mở cửa lớp học...",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 2,
+  "id": "02_step_in",
+  "t": 0.93,
+  "dur": 1.73,
+  "line": "và bước thẳng vào bếp nhà Bà.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 3,
+  "id": "03_tea",
+  "t": 2.67,
+  "dur": 2.73,
+  "line": "Bà đang rót trà. \"Đến rồi đấy à, cháu?\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 4,
+  "id": "04_name",
+  "t": 5.4,
+  "dur": 2.37,
+  "line": "Tớ là Đậu Hũ. Và từ sáng nay, cánh cửa nào",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, whip-in, push-in 27 %"
+ },
+ {
+  "n": 5,
+  "id": "05_all_doors",
+  "t": 7.77,
+  "dur": 1.73,
+  "line": "tớ mở cũng dẫn về nhà Bà.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 36 %"
+ },
+ {
+  "n": 6,
+  "id": "06_far",
+  "t": 9.5,
+  "dur": 1.8,
+  "line": "Nhà Bà ở tận bên kia thị trấn.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, pan/whip"
+ },
+ {
+  "n": 7,
+  "id": "07_walk_hour",
+  "t": 11.3,
+  "dur": 1.47,
+  "line": "Đi bộ mất cả tiếng.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 8,
+  "id": "08_bye",
+  "t": 12.77,
+  "dur": 0.7,
+  "line": "Tớ chào Bà,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 9,
+  "id": "09_run1",
+  "t": 13.47,
+  "dur": 1.5,
+  "line": "chạy một mạch về trường.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 10,
+  "id": "10_wc",
+  "t": 14.97,
+  "dur": 1.2,
+  "line": "Mở cửa nhà vệ sinh.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 11,
+  "id": "11_ba_wc",
+  "t": 16.17,
+  "dur": 0.77,
+  "line": "Nhà Bà.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 12,
+  "id": "12_run2",
+  "t": 16.93,
+  "dur": 0.73,
+  "line": "Lại chạy về.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 13,
+  "id": "13_principal",
+  "t": 17.67,
+  "dur": 1.77,
+  "line": "Mở cửa phòng thầy hiệu trưởng.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 14,
+  "id": "14_ba_pr",
+  "t": 19.43,
+  "dur": 0.73,
+  "line": "Nhà Bà.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 15,
+  "id": "15_hungry",
+  "t": 20.17,
+  "dur": 1.17,
+  "line": "Đến trưa, tớ đói lả,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 16,
+  "id": "16_bakery",
+  "t": 21.33,
+  "dur": 1,
+  "line": "mở cửa tiệm bánh.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 17,
+  "id": "17_ba_bake",
+  "t": 22.33,
+  "dur": 0.43,
+  "line": "Nhà Bà.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 18,
+  "id": "18_bun",
+  "t": 22.77,
+  "dur": 2.7,
+  "line": "Lần này Bà dúi cho tớ một cái bánh bao.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 19,
+  "id": "19_run3",
+  "t": 25.47,
+  "dur": 1.77,
+  "line": "Tớ chạy sang nhà Bin cầu cứu.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 20,
+  "id": "20_bin_door",
+  "t": 27.23,
+  "dur": 0.73,
+  "line": "Cửa nhà Bin.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 21,
+  "id": "21_ba_bin",
+  "t": 27.97,
+  "dur": 1.2,
+  "line": "Vẫn là nhà Bà.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 22,
+  "id": "22_bin_laugh",
+  "t": 29.17,
+  "dur": 3.27,
+  "line": "Bin đi theo vào, cười lăn lộn: \"Đậu Hũ bị bà bắt cóc rồi!\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, whip-in, push-in 39 %"
+ },
+ {
+  "n": 23,
+  "id": "23_bin_try",
+  "t": 32.43,
+  "dur": 1.17,
+  "line": "Rồi Bin thử mở cửa.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 24,
+  "id": "24_bin_home",
+  "t": 33.6,
+  "dur": 1.43,
+  "line": "Cậu ấy về đúng nhà mình.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 25,
+  "id": "25_only_me",
+  "t": 35.03,
+  "dur": 2.07,
+  "line": "Chỉ có cửa của tớ là lạ thôi.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 24 %"
+ },
+ {
+  "n": 26,
+  "id": "26_pour",
+  "t": 37.1,
+  "dur": 2.17,
+  "line": "Lần nào tớ đến, Bà cũng không hỏi gì.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 27,
+  "id": "27_cups4",
+  "t": 39.27,
+  "dur": 2.6,
+  "line": "Bà chỉ cười, rồi rót thêm một chén trà.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 28,
+  "id": "28_cups7",
+  "t": 41.87,
+  "dur": 0.9,
+  "line": "Đến chén thứ bảy,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 29,
+  "id": "29_ashamed",
+  "t": 42.77,
+  "dur": 1.77,
+  "line": "tớ bắt đầu thấy hơi xấu hổ.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 30,
+  "id": "30_phone",
+  "t": 44.53,
+  "dur": 3.4,
+  "line": "Vì cả tháng nay, Bà gọi điện, tớ đều nói: \"Để mai nhé Bà.\"",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 31,
+  "id": "31_mai",
+  "t": 47.93,
+  "dur": 1.03,
+  "line": "Mai rồi lại mai.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 32,
+  "id": "32_game",
+  "t": 48.97,
+  "dur": 1.07,
+  "line": "Tớ bận chơi game.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 33,
+  "id": "33_ball",
+  "t": 50.03,
+  "dur": 0.77,
+  "line": "Bận đá bóng.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 34,
+  "id": "34_busy",
+  "t": 50.8,
+  "dur": 1,
+  "line": "Bận đủ thứ.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 35,
+  "id": "35_mom",
+  "t": 51.8,
+  "dur": 2.5,
+  "line": "Mẹ còn nhắc: \"Cuối tuần sang thăm Bà đi con.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 36,
+  "id": "36_nod",
+  "t": 54.3,
+  "dur": 1.53,
+  "line": "Tớ gật đầu, rồi quên.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 37,
+  "id": "37_decide",
+  "t": 55.83,
+  "dur": 2.93,
+  "line": "Đến chiều, tớ quyết định: không mở thêm cánh cửa nào nữa.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium"
+ },
+ {
+  "n": 38,
+  "id": "38_stand",
+  "t": 58.77,
+  "dur": 2.93,
+  "line": "Tớ đứng giữa sân trường, khoanh tay. Không đi đâu hết.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 39,
+  "id": "39_dark",
+  "t": 61.7,
+  "dur": 1.97,
+  "line": "Trời tối dần. Gió lạnh. Bụng đói.",
+  "look": "DUSK_MAGENTA",
+  "set": "tabletPlaza",
+  "camera": "medium"
+ },
+ {
+  "n": 40,
+  "id": "40_window",
+  "t": 63.67,
+  "dur": 1.87,
+  "line": "Tớ đành trèo qua cửa sổ.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 41,
+  "id": "41_not_door",
+  "t": 65.53,
+  "dur": 2.43,
+  "line": "Cửa sổ đâu phải cửa. Chắc chắn là được.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 42,
+  "id": "42_fall",
+  "t": 67.97,
+  "dur": 1.97,
+  "line": "Và tớ rơi thẳng xuống bếp nhà Bà.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 23 %, shake"
+ },
+ {
+  "n": 43,
+  "id": "43_look",
+  "t": 69.93,
+  "dur": 2.9,
+  "line": "Lần này, tớ không chạy nữa. Tớ nhìn kỹ hơn.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 44,
+  "id": "44_two_cups",
+  "t": 72.83,
+  "dur": 3.73,
+  "line": "Trên bàn có hai cái chén. Một cái cho Bà. Một cái cho tớ.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 45,
+  "id": "45_cake",
+  "t": 76.57,
+  "dur": 2.77,
+  "line": "Bên cạnh là một cái bánh nhỏ, và một ngọn nến chưa thắp.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 46,
+  "id": "46_photo",
+  "t": 79.33,
+  "dur": 2.67,
+  "line": "Trên tường là ảnh tớ hồi bé, ngồi trong lòng Bà.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 47,
+  "id": "47_calendar",
+  "t": 82,
+  "dur": 2.6,
+  "line": "Còn trên lịch, ngày hôm nay được khoanh tròn màu đỏ.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 48,
+  "id": "48_birthday",
+  "t": 84.6,
+  "dur": 2.43,
+  "line": "Hôm nay là sinh nhật Bà. Và tớ quên mất.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, whip-in, push-in 27 %"
+ },
+ {
+  "n": 49,
+  "id": "49_sorry",
+  "t": 87.03,
+  "dur": 3.6,
+  "line": "Tớ không biết nói gì. Chỉ lí nhí: \"Bà ơi, cháu xin lỗi.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 50,
+  "id": "50_pat",
+  "t": 90.63,
+  "dur": 4.23,
+  "line": "Bà không giận. Bà xoa đầu tớ, cười: \"Bà đợi thêm chút nữa cũng được mà.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 51,
+  "id": "51_understand",
+  "t": 94.87,
+  "dur": 1.1,
+  "line": "Lúc đó tớ mới hiểu.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 52,
+  "id": "52_door_quiet",
+  "t": 95.97,
+  "dur": 1.97,
+  "line": "Không phải cánh cửa bắt tớ về.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 53,
+  "id": "53_too_long",
+  "t": 97.93,
+  "dur": 1.5,
+  "line": "Mà là tớ đã đi xa quá lâu.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 54,
+  "id": "54_door_glow",
+  "t": 99.43,
+  "dur": 2.4,
+  "line": "Lâu đến mức cánh cửa cũng phải nhắc tớ.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 55,
+  "id": "55_stay",
+  "t": 101.83,
+  "dur": 2.03,
+  "line": "Tối hôm đó, tớ ở lại. Tớ thắp nến,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 56,
+  "id": "56_sing",
+  "t": 103.87,
+  "dur": 1.9,
+  "line": "hát chúc mừng sinh nhật Bà.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 57,
+  "id": "57_story",
+  "t": 105.77,
+  "dur": 1.73,
+  "line": "Bà kể chuyện hồi bố tớ còn bé.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 58,
+  "id": "58_laugh",
+  "t": 107.5,
+  "dur": 1.7,
+  "line": "Tớ cười đến đau cả bụng.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 59,
+  "id": "59_ate",
+  "t": 109.2,
+  "dur": 1.47,
+  "line": "Hai bà cháu ăn hết cái bánh.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 60,
+  "id": "60_tea_cold",
+  "t": 110.67,
+  "dur": 1.73,
+  "line": "Trà nguội lúc nào không hay.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 61,
+  "id": "61_leave",
+  "t": 112.4,
+  "dur": 3.6,
+  "line": "Lúc tớ ra về, tớ mở cửa. Trước mặt là con phố bình thường.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 62,
+  "id": "62_morning",
+  "t": 116,
+  "dur": 2.03,
+  "line": "Sáng hôm sau, cửa lớp lại là cửa lớp.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 63,
+  "id": "63_normal",
+  "t": 118.03,
+  "dur": 2.07,
+  "line": "Mọi cánh cửa đã trở lại như cũ.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 32 %"
+ },
+ {
+  "n": 64,
+  "id": "64_sunday",
+  "t": 120.1,
+  "dur": 1.97,
+  "line": "Nhưng từ đó, chiều chủ nhật nào tớ cũng",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 65,
+  "id": "65_hug",
+  "t": 122.07,
+  "dur": 1.47,
+  "line": "tự mở cánh cửa nhà Bà.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 66,
+  "id": "66_no_magic",
+  "t": 123.53,
+  "dur": 1.47,
+  "line": "Không cần phép lạ nào cả.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 67,
+  "id": "67_question",
+  "t": 125,
+  "dur": 3.57,
+  "line": "Còn cậu, lần cuối cậu về thăm ông bà là khi nào?",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, whip-in, push-in 29 %"
+ }
+]

@@ -1,0 +1,50 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Police officer",
+  "names": {
+   "jp": "おまわりさん",
+   "vn": ""
+  },
+  "look": "navy uniform, light-blue shirt, navy cap, gold badge",
+  "origin": "jp/laugh-float",
+  "used_in": [
+   "jp/laugh-float"
+  ],
+  "tags": [
+   "town",
+   "adult"
+  ]
+ },
+ "police": {
+  "skin": "#d8a882",
+  "hair": {
+   "style": "cap",
+   "color": "#2a1c14",
+   "accent": "#1e2c50"
+  },
+  "accessories": [
+   {
+    "type": "badge",
+    "color": "#e2b13c",
+    "color2": "#1e2c50"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "jacket",
+    "color": "#1e2c50",
+    "inner": "#a8c8e8",
+    "trim": "#2a3a64"
+   },
+   "sleeves": {
+    "color": "#1e2c50"
+   },
+   "legs": {
+    "color": "#1e2c50",
+    "shoes": "#141418",
+    "sole": "#141418"
+   }
+  }
+ }
+}

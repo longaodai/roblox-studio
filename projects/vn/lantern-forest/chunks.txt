@@ -1,0 +1,150 @@
+  0  L1     0.00  Ở thế giới này,
+  1  L1     0.85  đèn lồng không
+  2  L1     1.65  ai làm.
+  3  L1     2.05  Đèn lồng mọc
+  4  L1     2.77  trên cây.
+  5  L2     3.56  Năm mười hai tuổi,
+  6  L2     4.48  mỗi người vào
+  7  L2     5.19  Rừng Đèn Lồng
+  8  L2     5.91  hái một chiếc.
+  9  L2     6.62  Đèn của ai
+ 10  L2     7.21  thì sáng theo
+ 11  L2     7.92  lòng người đó.
+ 12  L3     8.94  Vui thì đèn vàng,
+ 13  L3     9.89  giận thì đèn đỏ,
+ 14  L3    10.80  buồn thì đèn
+ 15  L3    11.53  xanh lơ.
+ 16  L4    12.28  Đèn của Bin
+ 17  L4    12.88  lúc nào cũng
+ 18  L4    13.52  đỏ rực,
+ 19  L4    13.88  vì Bin lúc
+ 20  L4    14.43  nào cũng đang
+ 21  L4    15.11  thi với ai đó.
+ 22  L5    16.13  Tớ là Đậu Hũ.
+ 23  L5    17.00  Đèn của tớ
+ 24  L5    17.71  chưa sáng bao giờ.
+ 25  L5    18.84  Không vàng,
+ 26  L5    19.50  không đỏ,
+ 27  L5    20.06  không xanh.
+ 28  L6    21.02  Cô Đom Đóm
+ 29  L6    21.59  giữ rừng bảo:
+ 30  L6    22.24  chắc tại mặt
+ 31  L6    22.89  cậu ít biểu cảm,
+ 32  L6    23.70  nên đèn không
+ 33  L6    24.39  biết phải sáng
+ 34  L6    25.12  màu gì.
+ 35  L7    25.79  Rồi đến Đêm
+ 36  L7    26.36  Không Trăng,
+ 37  L7    26.89  đêm tối nhất
+ 38  L7    27.51  trong năm.
+ 39  L8    28.27  Từ đáy rừng,
+ 40  L8    29.00  Bóng Đói bò lên.
+ 41  L8    29.98  Nó to bằng
+ 42  L8    30.66  ba ngọn đồi,
+ 43  L8    31.39  và nó ăn
+ 44  L8    31.98  ánh sáng.
+ 45  L9    32.81  Nó nuốt ngọn
+ 46  L9    33.55  đèn đầu tiên.
+ 47  L9    34.29  Rồi một hàng đèn.
+ 48  L9    35.25  Rồi cả một
+ 49  L9    35.90  cái cây.
+ 50  L10   36.66  Mọi người hoảng sợ.
+ 51  L10   37.71  Mà sợ thì
+ 52  L10   38.30  đèn chuyển sang
+ 53  L10   39.17  màu tím,
+ 54  L10   39.62  càng tím càng mờ.
+ 55  L11   40.88  Bóng Đói thích
+ 56  L11   41.63  nhất là đèn tím.
+ 57  L11   42.46  Nó lớn thêm
+ 58  L11   43.09  sau mỗi tiếng hét.
+ 59  L12   44.30  Bin giơ cái
+ 60  L12   45.02  đèn đỏ ra
+ 61  L12   45.64  dọa nó.
+ 62  L12   46.07  Bóng Đói nuốt luôn,
+ 63  L12   47.16  còn ợ một cái.
+ 64  L13   48.32  Chỉ trong một giờ,
+ 65  L13   49.12  cả khu rừng
+ 66  L13   49.67  tối đen như mực.
+ 67  L14   50.70  Rồi tớ nhận
+ 68  L14   51.36  ra một chuyện.
+ 69  L14   52.10  Trong bóng tối
+ 70  L14   52.89  hoàn toàn,
+ 71  L14   53.42  đèn của tớ
+ 72  L14   54.03  đang sáng.
+ 73  L15   54.85  Một màu bạc
+ 74  L15   55.49  rất nhạt.
+ 75  L15   55.95  Nó vẫn sáng
+ 76  L15   56.58  từ trước tới giờ,
+ 77  L15   57.47  chỉ là ban
+ 78  L15   58.06  ngày không ai
+ 79  L15   58.78  nhìn thấy.
+ 80  L16   59.58  Cô Đom Đóm
+ 81  L16   60.21  thì thầm:
+ 82  L16   60.70  đó là màu
+ 83  L16   61.28  của bình tĩnh.
+ 84  L16   62.04  Màu duy nhất
+ 85  L16   62.75  Bóng Đói không
+ 86  L16   63.56  ăn được.
+ 87  L17   64.30  Thế là tớ
+ 88  L17   64.84  cầm đèn,
+ 89  L17   65.25  đi thẳng vào
+ 90  L17   65.91  miệng Bóng Đói.
+ 91  L18   66.95  Bên trong không
+ 92  L18   67.73  đáng sợ chút nào.
+ 93  L18   68.58  Chỉ có hàng
+ 94  L18   69.20  nghìn ngọn đèn
+ 95  L18   69.94  bị nuốt,
+ 96  L18   70.34  trôi lơ lửng
+ 97  L18   71.00  như cá trong ao.
+ 98  L19   72.12  Và ở giữa,
+ 99  L19   72.74  có một chiếc
+100  L19   73.50  đèn lồng nhỏ xíu,
+101  L19   74.50  cũ kĩ,
+102  L19   74.88  đang khóc.
+103  L20   75.75  Đó là chiếc
+104  L20   76.39  đèn chưa từng
+105  L20   77.11  được ai hái.
+106  L20   77.75  Nó treo trên
+107  L20   78.42  cây một trăm năm,
+108  L20   79.32  buồn đến mức
+109  L20   79.99  hóa thành bóng tối.
+110  L21   81.27  Bóng Đói chính
+111  L21   82.05  là nó.
+112  L21   82.39  Nó chỉ muốn
+113  L21   83.04  có người cầm
+114  L21   83.73  lấy mình.
+115  L22   84.51  Tớ hái nó xuống,
+116  L22   85.42  cầm cạnh đèn
+117  L22   86.15  của tớ.
+118  L23   86.86  Chiếc đèn cũ
+119  L23   87.59  run lên,
+120  L23   88.05  rồi sáng bừng.
+121  L23   88.82  Bóng Đói vỡ
+122  L23   89.50  tan thành nghìn
+123  L23   90.37  con đom đóm.
+124  L24   91.35  Mọi ngọn đèn
+125  L24   92.02  bị nuốt bay
+126  L24   92.65  về với chủ.
+127  L24   93.24  Và lần đầu tiên,
+128  L24   94.08  cả khu rừng
+129  L24   94.71  sáng màu bạc.
+130  L25   95.68  Giờ tớ đi
+131  L25   96.14  đâu cũng mang
+132  L25   96.73  theo hai chiếc đèn.
+133  L26   97.83  Mỗi Đêm Không Trăng,
+134  L26   98.91  chiếc đèn cũ
+135  L26   99.63  lại bay lên
+136  L26  100.30  thật cao,
+137  L26  100.79  làm mặt trăng
+138  L26  101.56  cho cả khu rừng.
+139  L26  102.45  Sáng ra,
+140  L26  102.90  nó bay về
+141  L26  103.49  ngủ trong túi
+142  L26  104.25  áo tớ.
+143  L27  104.91  Nếu có một
+144  L27  105.52  chiếc đèn sáng
+145  L27  106.29  theo lòng mình,
+146  L27  107.07  cậu nghĩ đèn
+147  L27  107.76  của cậu màu gì?
+148  L27  108.58  Kể tớ nghe nhé!
+149 phrases from 447 syllables -> projects/vn/lantern-forest/words.json

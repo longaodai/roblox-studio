@@ -1,0 +1,492 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 1.5,
+  "line": "Ở thế giới này, giấc mơ được",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 2,
+  "id": "02_night_market",
+  "t": 1.5,
+  "dur": 1.07,
+  "line": "bán ở chợ đêm.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 3,
+  "id": "03_bottle",
+  "t": 2.57,
+  "dur": 3.1,
+  "line": "Mỗi sáng, người ta nhốt giấc mơ đêm qua vào lọ thủy tinh.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 4,
+  "id": "04_blue",
+  "t": 5.67,
+  "dur": 1.23,
+  "line": "Mơ bay thì lọ xanh.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 5,
+  "id": "05_pink",
+  "t": 6.9,
+  "dur": 1.43,
+  "line": "Mơ ăn kem thì lọ hồng.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 6,
+  "id": "06_nightmare",
+  "t": 8.33,
+  "dur": 1.53,
+  "line": "Ác mộng thì đen sì.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 7,
+  "id": "07_trade",
+  "t": 9.87,
+  "dur": 2.8,
+  "line": "Tối đến, cả thị trấn mang lọ ra chợ đổi cho nhau.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 8,
+  "id": "08_name",
+  "t": 12.67,
+  "dur": 2.8,
+  "line": "Tớ là Đậu Hũ. Và tớ chưa từng mơ một lần nào.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 9,
+  "id": "09_sleep",
+  "t": 15.47,
+  "dur": 1.83,
+  "line": "Đặt lưng là ngủ, mở mắt là sáng.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 3 %"
+ },
+ {
+  "n": 10,
+  "id": "10_empty_jar",
+  "t": 17.3,
+  "dur": 2.3,
+  "line": "Lọ của tớ lúc nào cũng trống trơn.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 11,
+  "id": "11_bin_air",
+  "t": 19.6,
+  "dur": 2.43,
+  "line": "Bin hay lắc lọ tớ rao: lọ không khí đây!",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 12,
+  "id": "12_new_seller",
+  "t": 22.03,
+  "dur": 2.47,
+  "line": "Rồi một đêm, chợ có một người bán hàng mới.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 13,
+  "id": "13_mask",
+  "t": 24.5,
+  "dur": 1.27,
+  "line": "Ông ta đeo mặt nạ cười,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 14,
+  "id": "14_double",
+  "t": 25.77,
+  "dur": 1.83,
+  "line": "mua mọi giấc mơ giá gấp đôi.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 15,
+  "id": "15_sold_out",
+  "t": 27.6,
+  "dur": 1.17,
+  "line": "Ai cũng bán. Bán sạch.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 16,
+  "id": "16_bin_sells",
+  "t": 28.77,
+  "dur": 2.63,
+  "line": "Bin bán luôn cả giấc mơ được làm siêu sao.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 17,
+  "id": "17_no_wake",
+  "t": 31.4,
+  "dur": 1.87,
+  "line": "Sáng hôm sau, không ai thức dậy.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 18,
+  "id": "18_bin_bike",
+  "t": 33.27,
+  "dur": 1.33,
+  "line": "Bin ngủ gục trên xe đạp.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 19,
+  "id": "19_baker",
+  "t": 34.6,
+  "dur": 1.87,
+  "line": "Bác bánh mì ngủ quên bên lò.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 20,
+  "id": "20_awake",
+  "t": 36.47,
+  "dur": 2.87,
+  "line": "Chỉ có tớ còn thức. Vì tớ chẳng có gì để bán.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 21,
+  "id": "21_knock",
+  "t": 39.33,
+  "dur": 2.93,
+  "line": "Đêm đó, một con mèo ba đuôi gõ cửa sổ phòng tớ.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 22,
+  "id": "22_muop",
+  "t": 42.27,
+  "dur": 2.07,
+  "line": "Nó nói: tớ là Mướp, mèo canh chợ.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 11 %"
+ },
+ {
+  "n": 23,
+  "id": "23_lord_name",
+  "t": 44.33,
+  "dur": 2.23,
+  "line": "Gã mặt nạ là Ông Chủ Chợ Ngủ.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 24,
+  "id": "24_lantern_burns",
+  "t": 46.57,
+  "dur": 1.83,
+  "line": "Hắn gom giấc mơ để thắp đèn lồng.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 25,
+  "id": "25_deeper",
+  "t": 48.4,
+  "dur": 2.57,
+  "line": "Đèn càng sáng, người ta càng không dậy nổi.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 26,
+  "id": "26_cross",
+  "t": 50.97,
+  "dur": 1.37,
+  "line": "Mướp dẫn tớ băng qua chợ.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 27,
+  "id": "27_jars",
+  "t": 52.33,
+  "dur": 2.17,
+  "line": "Hàng nghìn lọ trống treo lủng lẳng.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 28,
+  "id": "28_giant",
+  "t": 54.5,
+  "dur": 3.83,
+  "line": "Cuối chợ là cái đèn lồng to bằng ngôi nhà, bên trong giấc mơ xoay tròn.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 29,
+  "id": "29_turns",
+  "t": 58.33,
+  "dur": 1.1,
+  "line": "Gã mặt nạ quay lại.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 30,
+  "id": "30_looks",
+  "t": 59.43,
+  "dur": 2.2,
+  "line": "Nhìn khắp nơi, nhưng không thấy tớ.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 31,
+  "id": "31_whisper",
+  "t": 61.63,
+  "dur": 3.67,
+  "line": "Mướp thì thầm: hắn chỉ thấy người có giấc mơ. Cậu thì không có.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 32,
+  "id": "32_realize",
+  "t": 65.3,
+  "dur": 3.33,
+  "line": "Thì ra, cái tật kì cục nhất của tớ lại biến tớ thành vô hình.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 33,
+  "id": "33_pass_by",
+  "t": 68.63,
+  "dur": 3.43,
+  "line": "Tớ đi ngang qua hắn. Ngay trước mũi hắn. Hắn vẫn đang tìm.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 34,
+  "id": "34_climb",
+  "t": 72.07,
+  "dur": 2.6,
+  "line": "Tớ trèo lên đỉnh đèn lồng, và nhấc cái nắp ra.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 35,
+  "id": "35_burst",
+  "t": 74.67,
+  "dur": 1.6,
+  "line": "Hàng nghìn giấc mơ ùa lên trời,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 14 %, rising"
+ },
+ {
+  "n": 36,
+  "id": "36_backwards",
+  "t": 76.27,
+  "dur": 1.47,
+  "line": "như pháo hoa bay ngược.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 13 %"
+ },
+ {
+  "n": 37,
+  "id": "37_home_bin",
+  "t": 77.73,
+  "dur": 1.5,
+  "line": "Giấc mơ xanh bay về nhà Bin.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 38,
+  "id": "38_windows",
+  "t": 79.23,
+  "dur": 2.43,
+  "line": "Giấc mơ nào cũng tìm đúng cửa sổ của nó.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 21 %"
+ },
+ {
+  "n": 39,
+  "id": "39_scream",
+  "t": 81.67,
+  "dur": 1.83,
+  "line": "Gã mặt nạ hét lên, rồi tan thành",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 12 %, shake"
+ },
+ {
+  "n": 40,
+  "id": "40_smoke",
+  "t": 83.5,
+  "dur": 0.8,
+  "line": "khói tím.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 41,
+  "id": "41_wake",
+  "t": 84.3,
+  "dur": 3.67,
+  "line": "Sáng hôm sau, cả thị trấn thức dậy, ngáp dài, chẳng ai nhớ gì.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 42,
+  "id": "42_superstar",
+  "t": 87.97,
+  "dur": 2.17,
+  "line": "Bin kể cậu ấy vừa mơ làm siêu sao.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 43,
+  "id": "43_first_dream",
+  "t": 90.13,
+  "dur": 3.23,
+  "line": "Còn tớ, đêm đó, lần đầu tiên trong đời, tớ mơ.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 3 %"
+ },
+ {
+  "n": 44,
+  "id": "44_dream_muop",
+  "t": 93.37,
+  "dur": 2.97,
+  "line": "Tớ mơ thấy một con mèo ba đuôi ngồi bán lọ ở một góc chợ.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 45,
+  "id": "45_gold_jar",
+  "t": 96.33,
+  "dur": 3.1,
+  "line": "Sáng ra, trong lọ của tớ có một giấc mơ màu vàng óng.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 46,
+  "id": "46_keep",
+  "t": 99.43,
+  "dur": 3.1,
+  "line": "Tớ không bán đâu. Mướp bảo lọ vàng là loại hiếm nhất chợ.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 47,
+  "id": "47_wait",
+  "t": 102.53,
+  "dur": 1.17,
+  "line": "Mà khoan. Sao Mướp biết",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 48,
+  "id": "48_wink",
+  "t": 103.7,
+  "dur": 1.27,
+  "line": "tớ mơ thấy nó nhỉ?",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 11 %"
+ },
+ {
+  "n": 49,
+  "id": "49_question",
+  "t": 104.97,
+  "dur": 3.23,
+  "line": "Cậu sẽ bán giấc mơ nào? Kể tớ nghe nhé!",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, whip-in, push-in 28 %"
+ }
+]

@@ -1,0 +1,682 @@
+[
+ {
+  "n": 1,
+  "id": "01_world",
+  "t": 0,
+  "dur": 1.7,
+  "line": "この 世界では 夜になると",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 25 %"
+ },
+ {
+  "n": 2,
+  "id": "02_slip",
+  "t": 1.7,
+  "dur": 1.2,
+  "line": "影が 家出する",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 3,
+  "id": "03_midnight",
+  "t": 2.9,
+  "dur": 1.17,
+  "line": "十二時になると",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 4,
+  "id": "04_feet",
+  "t": 4.07,
+  "dur": 2.03,
+  "line": "影は 足元から するりと 抜けて",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 5,
+  "id": "05_outtown",
+  "t": 6.1,
+  "dur": 1.33,
+  "line": "町へ 遊びに 行く",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 6,
+  "id": "06_club",
+  "t": 7.43,
+  "dur": 2.3,
+  "line": "ブロックの 影は クラブで 踊る",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, whip-in, push-in 20 %"
+ },
+ {
+  "n": 7,
+  "id": "07_sweep",
+  "t": 9.73,
+  "dur": 2.6,
+  "line": "ママの 影は 勝手に 町を 掃除する",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 8,
+  "id": "08_rule",
+  "t": 12.33,
+  "dur": 2.43,
+  "line": "ルールは ひとつ 夜明けまでに",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 9,
+  "id": "09_dawnrun",
+  "t": 14.77,
+  "dur": 1.17,
+  "line": "帰ってくること",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 10,
+  "id": "10_weird",
+  "t": 15.93,
+  "dur": 2.1,
+  "line": "でも 変なところがある",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, whip-in, push-in 20 %"
+ },
+ {
+  "n": 11,
+  "id": "11_newmoon",
+  "t": 18.03,
+  "dur": 1.33,
+  "line": "新月の 夜だけ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 13 %, rising"
+ },
+ {
+  "n": 12,
+  "id": "12_early",
+  "t": 19.37,
+  "dur": 2.23,
+  "line": "影たちは やけに 早く 帰ってくる",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 13,
+  "id": "13_yuki",
+  "t": 21.6,
+  "dur": 1.37,
+  "line": "ぼくは ユキ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 14,
+  "id": "14_myshadow",
+  "t": 22.97,
+  "dur": 1.3,
+  "line": "ぼくの 影は 一度も",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 15,
+  "id": "15_window",
+  "t": 24.27,
+  "dur": 1.3,
+  "line": "家出したことが ない",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 18 %"
+ },
+ {
+  "n": 16,
+  "id": "16_bed",
+  "t": 25.57,
+  "dur": 1.6,
+  "line": "毎晩 ぼくの ベッドで",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 17,
+  "id": "17_bedclose",
+  "t": 27.17,
+  "dur": 1.4,
+  "line": "ぼくと 一緒に 寝ている",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 18,
+  "id": "18_brock",
+  "t": 28.57,
+  "dur": 3.37,
+  "line": "ブロックは ぼくの 影を 引きこもりと 呼ぶ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 19,
+  "id": "19_class",
+  "t": 31.93,
+  "dur": 1.4,
+  "line": "今は 学校じゅうが",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 20,
+  "id": "20_grandma",
+  "t": 33.33,
+  "dur": 1.93,
+  "line": "おばあちゃんは いつも 言う",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 21,
+  "id": "21_saying",
+  "t": 35.27,
+  "dur": 2,
+  "line": "離れない 影が いちばん 強い",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 22,
+  "id": "22_comfort",
+  "t": 37.27,
+  "dur": 1.93,
+  "line": "ただの なぐさめだと 思ってた",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 23,
+  "id": "23_dark",
+  "t": 39.2,
+  "dur": 1.77,
+  "line": "そして 百年に 一度の",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 26 %"
+ },
+ {
+  "n": 24,
+  "id": "24_sky",
+  "t": 40.97,
+  "dur": 1.57,
+  "line": "真っ暗な 新月の 夜",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 13 %, rising"
+ },
+ {
+  "n": 25,
+  "id": "25_descend",
+  "t": 42.53,
+  "dur": 0.9,
+  "line": "山から 黒い",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 13 %, shake"
+ },
+ {
+  "n": 26,
+  "id": "26_eater",
+  "t": 43.43,
+  "dur": 2.13,
+  "line": "竜みたいなものが 降りてきた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 27,
+  "id": "27_yukisees",
+  "t": 45.57,
+  "dur": 0.93,
+  "line": "影喰いだ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 28,
+  "id": "28_swoop",
+  "t": 46.5,
+  "dur": 1.13,
+  "line": "遊んで いた 影を",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 7 %, shake"
+ },
+ {
+  "n": 29,
+  "id": "29_gulp",
+  "t": 47.63,
+  "dur": 1.63,
+  "line": "ひとつずつ 飲み込んで いく",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 30,
+  "id": "30_selfie",
+  "t": 49.27,
+  "dur": 1.9,
+  "line": "影を なくした 人は 写真にも",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 31,
+  "id": "31_photo",
+  "t": 51.17,
+  "dur": 1.07,
+  "line": "写らなくなる",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 32,
+  "id": "32_torch",
+  "t": 52.23,
+  "dur": 2.2,
+  "line": "おまわりさんは ライトで 照らした",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 33,
+  "id": "33_grows",
+  "t": 54.43,
+  "dur": 2.23,
+  "line": "影喰いは もっと 大きくなった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, shake"
+ },
+ {
+  "n": 34,
+  "id": "34_charms",
+  "t": 56.67,
+  "dur": 2.23,
+  "line": "宮司さんは お 札を 投げた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 35,
+  "id": "35_burn",
+  "t": 58.9,
+  "dur": 1.03,
+  "line": "燃えて 消えた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 36,
+  "id": "36_chase",
+  "t": 59.93,
+  "dur": 2.53,
+  "line": "ブロックは 自分の 影を 追いかけた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 37,
+  "id": "37_lost",
+  "t": 62.47,
+  "dur": 1.17,
+  "line": "追いつけなかった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 38,
+  "id": "38_realise",
+  "t": 63.63,
+  "dur": 1.87,
+  "line": "その 時 わかった",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 39,
+  "id": "39_rule2",
+  "t": 65.5,
+  "dur": 1.47,
+  "line": "影喰いが 食べられるのは",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 40,
+  "id": "40_attached",
+  "t": 66.97,
+  "dur": 1.23,
+  "line": "離れた 影だけ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 41,
+  "id": "41_never",
+  "t": 68.2,
+  "dur": 1.77,
+  "line": "ぼくの 影は 離れない",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, whip-in, push-in 14 %"
+ },
+ {
+  "n": 42,
+  "id": "42_runout",
+  "t": 69.97,
+  "dur": 1.07,
+  "line": "ぼくは 外に 出て",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 43,
+  "id": "43_shout",
+  "t": 71.03,
+  "dur": 1.7,
+  "line": "叫んだ みんな",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 44,
+  "id": "44_turn",
+  "t": 72.73,
+  "dur": 0.7,
+  "line": "こっち",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 45,
+  "id": "45_dive",
+  "t": 73.43,
+  "dur": 1.1,
+  "line": "影たちが ぼくの",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 46,
+  "id": "46_absorb",
+  "t": 74.53,
+  "dur": 1.77,
+  "line": "影に 飛び込んできた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 47,
+  "id": "47_one",
+  "t": 76.3,
+  "dur": 0.67,
+  "line": "ひとつ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 48,
+  "id": "48_another",
+  "t": 76.97,
+  "dur": 0.97,
+  "line": "またひとつ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 49,
+  "id": "49_momsh",
+  "t": 77.93,
+  "dur": 1.33,
+  "line": "ママの 影",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 50,
+  "id": "50_pipsh",
+  "t": 79.27,
+  "dur": 1.4,
+  "line": "ピップの 影",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 51,
+  "id": "51_brocksh",
+  "t": 80.67,
+  "dur": 2.4,
+  "line": "最後に 震えている ブロックの 影",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 52,
+  "id": "52_giant",
+  "t": 83.07,
+  "dur": 2.43,
+  "line": "ぼくの 影は 家より 大きくなった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 53,
+  "id": "53_jaws",
+  "t": 85.5,
+  "dur": 2.17,
+  "line": "影喰いが 口を 大きく 開けた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 5 %, shake"
+ },
+ {
+  "n": 54,
+  "id": "54_chomp",
+  "t": 87.67,
+  "dur": 0.53,
+  "line": "ガブッ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, shake"
+ },
+ {
+  "n": 55,
+  "id": "55_planted",
+  "t": 88.2,
+  "dur": 1.8,
+  "line": "でも ぼくの 影は ぼくの",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, whip-in, push-in 24 %"
+ },
+ {
+  "n": 56,
+  "id": "56_onemm",
+  "t": 90,
+  "dur": 1.73,
+  "line": "足から 一ミリも 離れない",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 57,
+  "id": "57_chew",
+  "t": 91.73,
+  "dur": 1.8,
+  "line": "影喰いは かんで かんで",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 5 %, shake"
+ },
+ {
+  "n": 58,
+  "id": "58_giveup",
+  "t": 93.53,
+  "dur": 0.93,
+  "line": "あきらめた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 7 %"
+ },
+ {
+  "n": 59,
+  "id": "59_sunrise",
+  "t": 94.47,
+  "dur": 2.3,
+  "line": "そして 朝日が のぼった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 60,
+  "id": "60_fog",
+  "t": 96.77,
+  "dur": 2.53,
+  "line": "影喰いは ただの 霧に なって 消えた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 61,
+  "id": "61_return",
+  "t": 99.3,
+  "dur": 2.13,
+  "line": "町じゅうの 影が ぼくの 影から",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 62,
+  "id": "62_reunite",
+  "t": 101.43,
+  "dur": 1.97,
+  "line": "持ち主のところへ 帰っていった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 63,
+  "id": "63_hands",
+  "t": 103.4,
+  "dur": 2.23,
+  "line": "ブロックの 影は ぼくの 影の 手を",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, whip-in, push-in 29 %"
+ },
+ {
+  "n": 64,
+  "id": "64_letgo",
+  "t": 105.63,
+  "dur": 1.5,
+  "line": "なか なか 離さなかった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 65,
+  "id": "65_nightout",
+  "t": 107.13,
+  "dur": 2.73,
+  "line": "今 ぼくの 影は 夜に 出かける",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 66,
+  "id": "66_together",
+  "t": 109.87,
+  "dur": 1.63,
+  "line": "ブロックの 影と 一緒に",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 67,
+  "id": "67_home",
+  "t": 111.5,
+  "dur": 1.53,
+  "line": "でも 帰ってくるのは",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 68,
+  "id": "68_first",
+  "t": 113.03,
+  "dur": 2.2,
+  "line": "いつも いちばん 早い",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ }
+]

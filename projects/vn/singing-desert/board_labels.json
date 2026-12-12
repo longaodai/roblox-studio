@@ -1,0 +1,312 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 2.27,
+  "line": "Ở thế giới này, sa mạc làm bằng thủy tinh.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 19 %, rising"
+ },
+ {
+  "n": 2,
+  "id": "02_sings",
+  "t": 2.27,
+  "dur": 2.6,
+  "line": "Mỗi khi gió thổi, cả sa mạc cất tiếng hát.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 21 %"
+ },
+ {
+  "n": 3,
+  "id": "03_own_note",
+  "t": 4.87,
+  "dur": 2.07,
+  "line": "Mỗi người sinh ra có một nốt nhạc riêng.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 4,
+  "id": "04_lost",
+  "t": 6.93,
+  "dur": 3.83,
+  "line": "Lạc đường thì hát nốt của mình, cát sẽ hát đáp lại, chỉ đường về nhà.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 5,
+  "id": "05_hide_seek",
+  "t": 10.77,
+  "dur": 3.6,
+  "line": "Người buôn hát tìm ốc đảo, trẻ con hát để tìm nhau khi chơi trốn tìm.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 6,
+  "id": "06_name",
+  "t": 14.37,
+  "dur": 1.67,
+  "line": "Tớ là Đậu Hũ. Tớ hát lệch tông.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 7,
+  "id": "07_quiet",
+  "t": 16.03,
+  "dur": 2.4,
+  "line": "Lệch đến mức cát nghe xong cũng im bặt.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 8,
+  "id": "08_tail",
+  "t": 18.43,
+  "dur": 2.97,
+  "line": "Nên mỗi chuyến đi, tớ phải nắm đuôi con lạc đà cuối đoàn.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, pan/whip"
+ },
+ {
+  "n": 9,
+  "id": "09_bin_sings",
+  "t": 21.4,
+  "dur": 4.43,
+  "line": "Bin thì hát hay nhất làng. Cậu ấy hát một câu, cả đồi cát ngân theo cả phút.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 10,
+  "id": "10_grandma_wind",
+  "t": 25.83,
+  "dur": 1.8,
+  "line": "Đoàn năm nay do Bà Gió dẫn đầu.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 11,
+  "id": "11_ding_dong",
+  "t": 27.63,
+  "dur": 3.2,
+  "line": "Bà cưỡi một con lạc đà bằng kính, tên là Leng Keng.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 12,
+  "id": "12_crack",
+  "t": 30.83,
+  "dur": 2.93,
+  "line": "Rồi giữa sa mạc, mặt đất nứt ra. Rắn Kính trồi lên,",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %, shake"
+ },
+ {
+  "n": 13,
+  "id": "13_river",
+  "t": 33.77,
+  "dur": 2.43,
+  "line": "dài như con sông, trong suốt như nước.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 14,
+  "id": "14_eats",
+  "t": 36.2,
+  "dur": 4.67,
+  "line": "Rắn Kính ăn âm thanh. Nó há miệng, và mọi tiếng hát trong sa mạc bị hút vào bụng nó.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 15,
+  "id": "15_belly",
+  "t": 40.87,
+  "dur": 3.33,
+  "line": "Bụng nó sáng lên đủ màu, chứa hàng nghìn nốt nhạc của hàng nghìn người.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 16,
+  "id": "16_silent",
+  "t": 44.2,
+  "dur": 3.37,
+  "line": "Sa mạc im bặt. Gió vẫn thổi, mà không còn một tiếng hát nào.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 17,
+  "id": "17_circles",
+  "t": 47.57,
+  "dur": 3.47,
+  "line": "Không ai tìm được đường. Đoàn lạc đà đi vòng tròn suốt ba ngày.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 6 %"
+ },
+ {
+  "n": 18,
+  "id": "18_hoarse",
+  "t": 51.03,
+  "dur": 3.93,
+  "line": "Bin hát đến khản cổ. Rắn Kính nuốt luôn, còn lắc lư theo nhạc.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 13 %"
+ },
+ {
+  "n": 19,
+  "id": "19_only_known",
+  "t": 54.97,
+  "dur": 4.9,
+  "line": "Bà Gió bảo: nó chỉ nuốt được những nốt nó biết. Nốt hay, nốt đúng, nó nuốt hết.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 20,
+  "id": "20_look_at_me",
+  "t": 59.87,
+  "dur": 1.57,
+  "line": "Cả đoàn quay sang nhìn tớ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 21,
+  "id": "21_sing",
+  "t": 61.43,
+  "dur": 4.53,
+  "line": "Tớ hít một hơi thật sâu, và hát. Lệch tông, lệch nhịp, lệch luôn cả lời.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 22,
+  "id": "22_freeze",
+  "t": 65.97,
+  "dur": 4.3,
+  "line": "Rắn Kính há miệng định nuốt, rồi khựng lại. Nó chưa nghe nốt nào như vậy bao giờ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 23,
+  "id": "23_stuck",
+  "t": 70.27,
+  "dur": 3.6,
+  "line": "Nốt của tớ mắc kẹt ngay cổ họng nó, kêu cót két như cánh cửa cũ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 11 %, shake"
+ },
+ {
+  "n": 24,
+  "id": "24_cough",
+  "t": 73.87,
+  "dur": 4.43,
+  "line": "Rắn Kính ho. Ho một cái, ho hai cái, rồi ho vọt ra hàng nghìn nốt nhạc.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %, shake"
+ },
+ {
+  "n": 25,
+  "id": "25_fireworks",
+  "t": 78.3,
+  "dur": 4.17,
+  "line": "Các nốt nhạc bay khắp bầu trời như pháo hoa, nốt nào cũng tìm về đúng chủ của nó.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 15 %, rising"
+ },
+ {
+  "n": 26,
+  "id": "26_sings_again",
+  "t": 82.47,
+  "dur": 2.3,
+  "line": "Sa mạc hát trở lại, to hơn bao giờ hết.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 15 %, rising"
+ },
+ {
+  "n": 27,
+  "id": "27_curl",
+  "t": 84.77,
+  "dur": 3.83,
+  "line": "Còn Rắn Kính cuộn mình lại, rồi cũng hát. Hát lệch tông y như tớ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 28,
+  "id": "28_own",
+  "t": 88.6,
+  "dur": 7.13,
+  "line": "Hóa ra cả đời nó chỉ nuốt nốt nhạc của người khác. Chưa có nốt nào là của riêng nó. Bây giờ thì có rồi. Nốt lệch tông của tớ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 18 %"
+ },
+ {
+  "n": 29,
+  "id": "29_hill",
+  "t": 95.73,
+  "dur": 4.67,
+  "line": "Đoàn lạc đà về làng an toàn. Bà Gió đặt tên cho đồi cát nơi đó là Đồi Lệch Tông.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 30,
+  "id": "30_lost_now",
+  "t": 100.4,
+  "dur": 6.33,
+  "line": "Còn tớ, giờ mỗi lần lạc đường, tớ chỉ cần hát. Sẽ có một con rắn thủy tinh hát đáp lại, lệch y như tớ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 16 %"
+ },
+ {
+  "n": 31,
+  "id": "31_question",
+  "t": 106.73,
+  "dur": 5,
+  "line": "Nếu cậu có một nốt nhạc riêng, cậu nghĩ nó nghe thế nào? Kể tớ nghe nhé!",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, whip-in, push-in 25 %"
+ }
+]

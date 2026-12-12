@@ -1,0 +1,58 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "talking snowman who guards the bell tower of the snow-globe town",
+  "names": {
+   "jp": "",
+   "vn": "Ông Người Tuyết"
+  },
+  "look": "",
+  "origin": "vn/snow-globe",
+  "used_in": [
+   "vn/snow-globe"
+  ],
+  "tags": [
+   "winter",
+   "elder",
+   "spirit"
+  ]
+ },
+ "old_snowman": {
+  "skin": "#f4f6fa",
+  "hair": {
+   "style": "beanie",
+   "color": "#2a2a34"
+  },
+  "face": {
+   "eyeColor": "#1a1a20",
+   "brows": "#2a2a34"
+  },
+  "accessories": [
+   {
+    "type": "beak",
+    "color": "#ff8a2a"
+   },
+   {
+    "type": "scarf",
+    "color": "#d83a3a",
+    "color2": "#f4f6fa"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f4f6fa",
+    "print": "snowflake",
+    "printColor": "#9ac8f0"
+   },
+   "sleeves": {
+    "color": "#7a5a3a"
+   },
+   "legs": {
+    "color": "#eef2f8",
+    "shoes": "#2a2a34",
+    "sole": "#1a1a20"
+   }
+  }
+ }
+}

@@ -1,0 +1,155 @@
+  0  L1     0.00  Ở thế giới này,
+  1  L1     0.69  cầu vồng là
+  2  L1     1.24  những cây cầu thật.
+  3  L2     2.38  Sau mỗi cơn mưa,
+  4  L2     3.19  cầu vồng nối
+  5  L2     3.84  các đảo mây
+  6  L2     4.45  với nhau,
+  7  L2     4.90  và người ta
+  8  L2     5.51  đi bộ trên
+  9  L2     6.08  đó sang làng bên.
+ 10  L3     7.23  Nhưng chỉ ai
+ 11  L3     7.88  nhìn thấy đủ
+ 12  L3     8.53  bảy màu mới
+ 13  L3     9.14  đi được.
+ 14  L3     9.54  Ai thấy thiếu
+ 15  L3    10.24  một màu,
+ 16  L3    10.64  chân sẽ lọt qua.
+ 17  L4    11.76  Tớ là Đậu Hũ.
+ 18  L4    12.55  Và tớ chỉ
+ 19  L4    13.16  nhìn thấy màu xám.
+ 20  L5    14.50  Với tớ,
+ 21  L5    14.91  cầu vồng giống
+ 22  L5    15.73  một cái cầu
+ 23  L5    16.42  thang bằng khói.
+ 24  L5    17.29  Nên tớ chưa
+ 25  L5    17.97  từng rời khỏi
+ 26  L5    18.75  đảo của mình.
+ 27  L6    19.78  Bin thì ngày
+ 28  L6    20.39  nào cũng chạy
+ 29  L6    21.04  qua cầu vồng,
+ 30  L6    21.66  vừa chạy vừa
+ 31  L6    22.27  ăn kem.
+ 32  L7    22.91  Bà Giữ Cầu
+ 33  L7    23.56  có mái tóc
+ 34  L7    24.21  bảy màu.
+ 35  L7    24.68  Mỗi sáng bà
+ 36  L7    25.38  chải tóc,
+ 37  L7    25.89  và cầu vồng
+ 38  L7    26.59  mới mọc ra
+ 39  L7    27.24  từ đó.
+ 40  L8    27.91  Rồi một ngày,
+ 41  L8    28.73  Quạ Xám tới.
+ 42  L9    29.79  Nó khoác áo
+ 43  L9    30.37  choàng làm bằng
+ 44  L9    31.11  mây đen,
+ 45  L9    31.49  mang theo một
+ 46  L9    32.15  cái túi không đáy.
+ 47  L10   33.30  Nó mổ từng
+ 48  L10   34.18  màu khỏi cầu vồng,
+ 49  L10   35.55  nhét vào túi.
+ 50  L10   36.56  Đỏ,
+ 51  L10   36.81  cam,
+ 52  L10   37.12  vàng,
+ 53  L10   37.49  lục,
+ 54  L10   37.81  lam,
+ 55  L10   38.12  chàm,
+ 56  L10   38.50  tím.
+ 57  L11   39.11  Tóc Bà Giữ
+ 58  L11   39.71  Cầu bạc trắng
+ 59  L11   40.45  chỉ sau một đêm.
+ 60  L12   41.61  Cầu vồng nào
+ 61  L12   42.27  cũng hóa xám.
+ 62  L12   42.92  Ai đang đứng
+ 63  L12   43.58  trên cầu đều
+ 64  L12   44.23  lọt xuống,
+ 65  L12   44.72  mắc kẹt giữa
+ 66  L12   45.38  những đám mây.
+ 67  L13   46.37  Bin kẹt trên
+ 68  L13   47.03  một đám mây
+ 69  L13   47.64  lơ lửng,
+ 70  L13   48.05  kem chảy hết
+ 71  L13   48.71  lên đầu.
+ 72  L14   49.42  Cả thế giới
+ 73  L14   49.97  bây giờ chỉ
+ 74  L14   50.52  còn những cây
+ 75  L14   51.15  cầu xám.
+ 76  L15   51.82  Và trên đời,
+ 77  L15   52.42  chỉ có một
+ 78  L15   52.98  người quen đi
+ 79  L15   53.66  trên màu xám.
+ 80  L16   54.60  Lần đầu tiên,
+ 81  L16   55.44  tớ bước lên
+ 82  L16   56.22  cầu vồng.
+ 83  L16   56.80  Nó cứng.
+ 84  L16   57.32  Nó chắc.
+ 85  L16   57.84  Nó là đường
+ 86  L16   58.62  của tớ.
+ 87  L17   59.39  Tớ chạy từ
+ 88  L17   59.94  đảo này sang
+ 89  L17   60.56  đảo khác,
+ 90  L17   60.98  kéo từng người lên.
+ 91  L18   62.18  Rồi tớ đi
+ 92  L18   62.72  theo cây cầu
+ 93  L18   63.39  xám dài nhất,
+ 94  L18   64.06  tới tổ của
+ 95  L18   64.65  Quạ Xám trên
+ 96  L18   65.33  đỉnh cơn bão.
+ 97  L19   66.30  Quạ Xám đang
+ 98  L19   66.92  ngồi ôm cái
+ 99  L19   67.50  túi màu,
+100  L19   67.88  khóc thút thít.
+101  L20   68.88  Nó bảo:
+102  L20   69.32  cả đời nó
+103  L20   69.96  chỉ có một màu.
+104  L20   70.89  Nó chỉ muốn
+105  L20   71.63  được sặc sỡ,
+106  L20   72.37  một lần thôi.
+107  L21   73.45  Tớ hiểu cảm
+108  L21   74.15  giác đó.
+109  L21   74.62  Tớ bảo nó:
+110  L21   75.22  cậu mở túi
+111  L21   75.87  ra đi,
+112  L21   76.25  tớ chỉ cho
+113  L21   76.90  cậu một cách.
+114  L22   77.94  Quạ mở túi.
+115  L22   78.64  Bảy màu bay
+116  L22   79.40  vọt ra,
+117  L22   79.85  và tớ tung
+118  L22   80.55  chúng lên trời,
+119  L22   81.45  thật cao.
+120  L23   82.30  Màu rơi xuống
+121  L23   83.11  như mưa.
+122  L23   83.59  Rơi lên cầu,
+123  L23   84.31  lên tóc Bà
+124  L23   84.98  Giữ Cầu,
+125  L23   85.45  và rơi lên
+126  L23   86.12  bộ lông của Quạ.
+127  L24   87.38  Giờ nó là
+128  L24   87.92  con quạ bảy
+129  L24   88.56  màu duy nhất
+130  L24   89.23  trên đời.
+131  L24   89.70  Nó ngượng đến
+132  L24   90.41  mức bay đi trốn.
+133  L25   91.56  Cầu vồng sáng
+134  L25   92.33  trở lại.
+135  L25   92.79  Nhưng lạ chưa,
+136  L25   93.57  tớ vẫn đi
+137  L25   94.16  được trên đó.
+138  L26   95.19  Bà Giữ Cầu bảo:
+139  L26   95.99  cầu chỉ cần
+140  L26   96.63  cậu thật lòng
+141  L26   97.34  muốn sang bờ
+142  L26   98.02  bên kia.
+143  L27   98.75  Bây giờ,
+144  L27   99.20  sau mỗi cơn mưa,
+145  L27  100.10  có một con
+146  L27  100.73  quạ bảy màu
+147  L27  101.41  ngồi trên cầu,
+148  L27  102.17  đợi tớ đi qua.
+149  L28  103.29  Nếu được đi
+150  L28  103.97  bộ trên cầu vồng,
+151  L28  104.92  cậu sẽ đi
+152  L28  105.50  tới đâu?
+153  L28  105.96  Kể tớ nghe nhé!
+154 phrases from 436 syllables -> projects/vn/rainbow-bridge/words.json

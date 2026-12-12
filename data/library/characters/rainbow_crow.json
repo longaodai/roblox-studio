@@ -1,0 +1,68 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "The Grey Crow after the colour rain: the only seven-coloured crow alive",
+  "names": {
+   "jp": "",
+   "vn": "Quạ Bảy Màu"
+  },
+  "look": "",
+  "origin": "vn/rainbow-bridge",
+  "used_in": [
+   "vn/rainbow-bridge"
+  ],
+  "tags": [
+   "bird",
+   "sky"
+  ]
+ },
+ "rainbow_crow": {
+  "skin": "#3a3a44",
+  "hair": {
+   "style": "bald",
+   "color": "#2a2a30"
+  },
+  "face": {
+   "eyeColor": "#e8e0a0",
+   "brows": "#1a1a20"
+  },
+  "accessories": [
+   {
+    "type": "beak",
+    "color": "#5a5a60",
+    "color2": "#3a3a40"
+   },
+   {
+    "type": "wings",
+    "color": "#e8403a",
+    "color2": "#3a8ae0"
+   },
+   {
+    "type": "scarf",
+    "color": "#5a5a66"
+   },
+   {
+    "type": "rainbowHair",
+    "color": "#ffffff",
+    "color2": "#f2d040"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#f2d040",
+    "color2": "#4cbf5a",
+    "bands": 6
+   },
+   "sleeves": {
+    "color": "#9a4ac8"
+   },
+   "legs": {
+    "color": "#2a2a30",
+    "length": 0.8,
+    "shoes": "#e2a83c",
+    "sole": "#e2a83c"
+   }
+  }
+ }
+}

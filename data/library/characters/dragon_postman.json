@@ -1,0 +1,51 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "postman who flies a dragon kite around town",
+  "names": {
+   "jp": "郵便屋さん",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/kite-commute",
+  "used_in": [
+   "jp/kite-commute"
+  ],
+  "tags": [
+   "town",
+   "kite"
+  ]
+ },
+ "dragon_postman": {
+  "skin": "#d4a07a",
+  "hair": {
+   "style": "cap",
+   "color": "#2a2a2e"
+  },
+  "face": {
+   "eyeColor": "#3a2a1a",
+   "brows": "#2a2018"
+  },
+  "accessories": [
+   {
+    "type": "backpack",
+    "color": "#c8302a"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "jacket",
+    "color": "#2a5aa8",
+    "inner": "#f4f2ee",
+    "trim": "#f6c83a"
+   },
+   "sleeves": {
+    "color": "#2a5aa8"
+   },
+   "legs": {
+    "color": "#2a2a34",
+    "shoes": "#1a1a1e"
+   }
+  }
+ }
+}

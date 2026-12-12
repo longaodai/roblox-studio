@@ -1,0 +1,322 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 3.57,
+  "line": "Ở thị trấn này, nhà không ai xây. Nhà mọc lên từ hạt giống.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 2,
+  "id": "02_gift",
+  "t": 3.57,
+  "dur": 3.57,
+  "line": "Năm mười hai tuổi, mỗi đứa trẻ được Ông Túi Hạt tặng một hạt giống.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 3,
+  "id": "03_overnight",
+  "t": 7.13,
+  "dur": 2.43,
+  "line": "Trồng xuống tối nay, sáng mai đã có nhà.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 4,
+  "id": "04_mansion",
+  "t": 9.57,
+  "dur": 2.9,
+  "line": "Hạt của Bin mọc thành biệt thự ba tầng, có cả cầu trượt.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 17 %"
+ },
+ {
+  "n": 5,
+  "id": "05_name",
+  "t": 12.47,
+  "dur": 4.3,
+  "line": "Tớ là Đậu Hũ. Hạt của tớ nằm dưới đất một năm rồi. Không mọc gì cả.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium"
+ },
+ {
+  "n": 6,
+  "id": "06_water",
+  "t": 16.77,
+  "dur": 1.3,
+  "line": "Tớ tưới nước mỗi sáng,",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 11 %"
+ },
+ {
+  "n": 7,
+  "id": "07_sing",
+  "t": 18.07,
+  "dur": 2.8,
+  "line": "hát cho nó nghe mỗi tối. Đất vẫn phẳng lì.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium"
+ },
+ {
+  "n": 8,
+  "id": "08_dud",
+  "t": 20.87,
+  "dur": 2.07,
+  "line": "Bin bảo: chắc cậu được phát hạt lép.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 9,
+  "id": "09_roots",
+  "t": 22.93,
+  "dur": 4.63,
+  "line": "Ông Túi Hạt chỉ gãi bộ râu bằng rễ cây, cười bí ẩn: hạt nào cũng biết lúc nào nên mọc.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 10,
+  "id": "10_rattle",
+  "t": 27.57,
+  "dur": 2.87,
+  "line": "Rồi một đêm, bầu trời kêu rào rào như mưa đá.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "very wide, push-in 16 %, shake"
+ },
+ {
+  "n": 11,
+  "id": "11_termites",
+  "t": 30.43,
+  "dur": 3.87,
+  "line": "Không phải mưa. Là Mối Đá. Hàng triệu con, bay ra từ trong núi.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 12,
+  "id": "12_eat_one",
+  "t": 34.3,
+  "dur": 2.43,
+  "line": "Mối Đá chỉ ăn một thứ: nhà mọc từ hạt.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 13,
+  "id": "13_eat_mansion",
+  "t": 36.73,
+  "dur": 2.93,
+  "line": "Chúng ăn biệt thự của Bin trong ba phút. Cả cầu trượt.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 11 %, shake"
+ },
+ {
+  "n": 14,
+  "id": "14_morning",
+  "t": 39.67,
+  "dur": 2.7,
+  "line": "Đến sáng, cả thị trấn không còn một ngôi nhà nào.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 15,
+  "id": "15_blankets",
+  "t": 42.37,
+  "dur": 3.2,
+  "line": "Mọi người ngồi giữa bãi đất trống, ôm chăn gối, nhìn nhau.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 16,
+  "id": "16_empty_bag",
+  "t": 45.57,
+  "dur": 3.07,
+  "line": "Ông Túi Hạt lục tung cái túi. Hết sạch hạt rồi.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 17,
+  "id": "17_my_seed",
+  "t": 48.63,
+  "dur": 2.5,
+  "line": "Chỉ còn một hạt chưa mọc. Hạt của tớ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 18,
+  "id": "18_mother_seed",
+  "t": 51.13,
+  "dur": 4.67,
+  "line": "Ông nhìn nó rất lâu, rồi run run nói: trời ơi. Đây là hạt của Cây Mẹ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 19,
+  "id": "19_legend",
+  "t": 55.8,
+  "dur": 3.87,
+  "line": "Cây Mẹ là cây đầu tiên trên đời. Mọi hạt giống đều rơi ra từ nó.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %, rising"
+ },
+ {
+  "n": 20,
+  "id": "20_only_when",
+  "t": 59.67,
+  "dur": 2.63,
+  "line": "Hạt Cây Mẹ chỉ chịu mọc khi không còn ngôi nhà nào khác.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 21,
+  "id": "21_whole_town",
+  "t": 62.3,
+  "dur": 3.1,
+  "line": "Nó không cần nước, không cần hát. Nó cần cả thị trấn.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 22,
+  "id": "22_hands",
+  "t": 65.4,
+  "dur": 3.3,
+  "line": "Thế là tất cả mọi người, kể cả Bin, cùng đặt tay lên mặt đất.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 23,
+  "id": "23_shoot",
+  "t": 68.7,
+  "dur": 5.4,
+  "line": "Đất nứt toác. Một mầm xanh vọt lên, cao bằng cột điện, rồi bằng tháp chuông, rồi cao hơn cả núi.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 20 %, rising, shake"
+ },
+ {
+  "n": 24,
+  "id": "24_bloom",
+  "t": 74.1,
+  "dur": 3.03,
+  "line": "Trên mỗi cành cây, một ngôi nhà nở ra như một bông hoa.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 16 %"
+ },
+ {
+  "n": 25,
+  "id": "25_charge",
+  "t": 77.13,
+  "dur": 2.97,
+  "line": "Mối Đá lại lao tới. Nhưng vỏ Cây Mẹ cứng hơn đá.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 12 %, shake"
+ },
+ {
+  "n": 26,
+  "id": "26_flee",
+  "t": 80.1,
+  "dur": 2.17,
+  "line": "Chúng gãy hết răng, bay về núi.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %, rising"
+ },
+ {
+  "n": 27,
+  "id": "27_tree_town",
+  "t": 82.27,
+  "dur": 2.3,
+  "line": "Bây giờ cả thị trấn sống trên một cái cây.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 28,
+  "id": "28_slide",
+  "t": 84.57,
+  "dur": 4.33,
+  "line": "Bin vẫn có biệt thự. Nhưng cầu trượt của cậu ấy giờ là một cành cây dài hai trăm mét.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 29,
+  "id": "29_top",
+  "t": 88.9,
+  "dur": 3.17,
+  "line": "Còn nhà tớ ở trên cùng, nhỏ nhất, sát ngay các vì sao.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 30,
+  "id": "30_whisper",
+  "t": 92.07,
+  "dur": 1.87,
+  "line": "Đêm nào tớ cũng nghe Cây Mẹ thì thầm.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 31,
+  "id": "31_far_forest",
+  "t": 93.93,
+  "dur": 2.77,
+  "line": "Hình như nó đang kể về khu rừng mà nó đến từ đó.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "very wide, push-in 16 %"
+ },
+ {
+  "n": 32,
+  "id": "32_question",
+  "t": 96.7,
+  "dur": 5.3,
+  "line": "Nếu được trồng một hạt giống, cậu muốn nó mọc thành ngôi nhà thế nào? Kể tớ nghe nhé!",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, whip-in, push-in 33 %"
+ }
+]

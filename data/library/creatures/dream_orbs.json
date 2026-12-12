@@ -1,0 +1,43 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Glowing dreams / wishes / souls (vfx orbs: drift / rise / stream / vortex / release)",
+  "names": {
+   "jp": "",
+   "vn": "Giấc mơ"
+  },
+  "look": "",
+  "origin": "vn/dream-market",
+  "origin_shot": "35_burst",
+  "used_in": [
+   "vn/dream-market"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "orbs",
+  "mode": "release",
+  "centre": [
+   0,
+   8,
+   -16
+  ],
+  "to": [
+   0,
+   34,
+   -16
+  ],
+  "box": [
+   50,
+   26,
+   40
+  ],
+  "f0": 0,
+  "f1": 70,
+  "count": 160,
+  "size": [
+   0.6,
+   1.4
+  ]
+ }
+}

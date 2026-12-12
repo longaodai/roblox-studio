@@ -1,0 +1,54 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "giant child outside the snow globe who shakes it (use scale 14)",
+  "names": {
+   "jp": "",
+   "vn": "Bé Khổng Lồ"
+  },
+  "look": "",
+  "origin": "vn/snow-globe",
+  "used_in": [
+   "vn/snow-globe"
+  ],
+  "tags": [
+   "giant",
+   "child"
+  ]
+ },
+ "giant_child": {
+  "skin": "#f0c8a0",
+  "hair": {
+   "style": "pigtails",
+   "color": "#8a4a2a",
+   "accent": "#ff7aa8"
+  },
+  "face": {
+   "eyeColor": "#4a8a3a",
+   "lashes": true,
+   "freckles": true,
+   "brows": "#6a3a1a"
+  },
+  "accessories": [
+   {
+    "type": "scarf",
+    "color": "#ff7aa8"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "hoodie",
+    "color": "#f8d23a",
+    "trim": "#e8a41a"
+   },
+   "sleeves": {
+    "color": "#f8d23a"
+   },
+   "legs": {
+    "color": "#4a6ab8",
+    "shoes": "#d83a3a",
+    "sole": "#f4f4f4"
+   }
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "the Ink Cloud: a black cloud with a sad face that rains ink; turns white when it gets a letter",
+  "names": {
+   "jp": "墨雲",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/paper-cranes",
+  "origin_shot": "19_ink_face",
+  "used_in": [
+   "jp/paper-cranes"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "inkCloud",
+  "pos": [
+   0,
+   26,
+   -46
+  ],
+  "size": 26,
+  "tears": false
+ }
+}

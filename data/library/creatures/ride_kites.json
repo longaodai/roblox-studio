@@ -1,0 +1,34 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "kites people ride to school and work (diamond, eagle, cushion, dragon; backwards)",
+  "names": {
+   "jp": "通勤凧",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/kite-commute",
+  "origin_shot": "02_flock",
+  "used_in": [
+   "jp/kite-commute"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "kites",
+  "mode": "flock",
+  "count": 30,
+  "centre": [
+   0,
+   16,
+   -34
+  ],
+  "box": [
+   60,
+   12,
+   50
+  ],
+  "shape": "mixed",
+  "size": 2.6
+ }
+}

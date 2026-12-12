@@ -1,0 +1,56 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "kite maker who put Yuki's kite tail on the front by mistake",
+  "names": {
+   "jp": "ハヤテさん",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/kite-commute",
+  "used_in": [
+   "jp/kite-commute"
+  ],
+  "tags": [
+   "shop",
+   "kite"
+  ]
+ },
+ "hayate_kitemaker": {
+  "skin": "#ecc6a4",
+  "hair": {
+   "style": "ponytail",
+   "color": "#5a2a1a",
+   "accent": "#e8483c"
+  },
+  "face": {
+   "eyeColor": "#5a3a1a",
+   "lashes": true,
+   "brows": "#4a2014"
+  },
+  "accessories": [
+   {
+    "type": "headband",
+    "color": "#e8483c"
+   },
+   {
+    "type": "wristband",
+    "color": "#f6c83a"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#f4efe2",
+    "color2": "#3a6ab8"
+   },
+   "sleeves": {
+    "color": "#f4efe2"
+   },
+   "legs": {
+    "color": "#6a4a2a",
+    "shoes": "#2a2420"
+   }
+  }
+ }
+}

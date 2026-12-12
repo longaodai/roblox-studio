@@ -1,0 +1,502 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 2.07,
+  "line": "Ở thế giới này, cá không bơi dưới nước.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 2,
+  "id": "02_sky_full",
+  "t": 2.07,
+  "dur": 1.23,
+  "line": "Cá bơi trên trời.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "wide, push-in 26 %"
+ },
+ {
+  "n": 3,
+  "id": "03_roofs",
+  "t": 3.3,
+  "dur": 2.07,
+  "line": "Mỗi sáng, cả thị trấn trèo lên mái nhà,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 4,
+  "id": "04_cast",
+  "t": 5.37,
+  "dur": 1.7,
+  "line": "thả dây câu ngược lên mây.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 5,
+  "id": "05_red",
+  "t": 7.07,
+  "dur": 0.73,
+  "line": "Cá chuồn đỏ,",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 6,
+  "id": "06_blue",
+  "t": 7.8,
+  "dur": 0.73,
+  "line": "cá mây xanh,",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 7,
+  "id": "07_sunfish",
+  "t": 8.53,
+  "dur": 1.67,
+  "line": "có hôm cả cá mặt trời.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 8,
+  "id": "08_name",
+  "t": 10.2,
+  "dur": 1.53,
+  "line": "Tớ là Đậu Hũ. Và cả thị trấn,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 9,
+  "id": "09_nothing",
+  "t": 11.73,
+  "dur": 2.03,
+  "line": "chỉ có tớ chưa câu được con nào.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 10,
+  "id": "10_no_hook",
+  "t": 13.77,
+  "dur": 2,
+  "line": "Vì dây câu của tớ không có lưỡi câu.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 11,
+  "id": "11_greet",
+  "t": 15.77,
+  "dur": 3.2,
+  "line": "Tớ không nỡ. Sáng nào tụi cá cũng bơi xuống chào tớ mà.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 12,
+  "id": "12_bin_buckets",
+  "t": 18.97,
+  "dur": 1.7,
+  "line": "Bin thì một buổi câu ba thùng.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 13,
+  "id": "13_wind_fisher",
+  "t": 20.67,
+  "dur": 2.13,
+  "line": "Cậu ấy gọi tớ là Đậu Hũ câu gió.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 14,
+  "id": "14_caumay",
+  "t": 22.8,
+  "dur": 2.1,
+  "line": "Chỉ có ông Câu Mây là không cười tớ.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 15,
+  "id": "15_legend",
+  "t": 24.9,
+  "dur": 1.8,
+  "line": "Ông kể, trên tầng mây cao nhất có",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 16,
+  "id": "16_legend_whale",
+  "t": 26.7,
+  "dur": 2.27,
+  "line": "một con cá voi, lưng chở cả bầu trời.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 20 %, rising"
+ },
+ {
+  "n": 17,
+  "id": "17_fall_warn",
+  "t": 28.97,
+  "dur": 2.13,
+  "line": "Nó mà đau, cá trên trời sẽ rơi hết.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 18,
+  "id": "18_fairy_tale",
+  "t": 31.1,
+  "dur": 1.73,
+  "line": "Tớ tưởng đó chỉ là chuyện cổ tích.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 19,
+  "id": "19_dark",
+  "t": 32.83,
+  "dur": 2.93,
+  "line": "Cho đến sáng hôm đó. Cả thị trấn bỗng tối sầm.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 20,
+  "id": "20_shadow",
+  "t": 35.77,
+  "dur": 3.43,
+  "line": "Một cái bóng khổng lồ trôi ngang qua. Dài bằng mười con phố.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 7 %"
+ },
+ {
+  "n": 21,
+  "id": "21_real",
+  "t": 39.2,
+  "dur": 1.13,
+  "line": "Cá voi mây có thật.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 22,
+  "id": "22_shout",
+  "t": 40.33,
+  "dur": 4.13,
+  "line": "Cả thị trấn hét lên: con cá to nhất lịch sử! Và quăng dây lên.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 23,
+  "id": "23_tangle",
+  "t": 44.47,
+  "dur": 1.87,
+  "line": "Cả trăm sợi dây quấn chặt lấy nó.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 15 %"
+ },
+ {
+  "n": 24,
+  "id": "24_bin_pull",
+  "t": 46.33,
+  "dur": 1.27,
+  "line": "Bin kéo mạnh nhất.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %, shake"
+ },
+ {
+  "n": 25,
+  "id": "25_cry",
+  "t": 47.6,
+  "dur": 1.87,
+  "line": "Cá voi kêu lên một tiếng thật buồn.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 15 %"
+ },
+ {
+  "n": 26,
+  "id": "26_falling",
+  "t": 49.47,
+  "dur": 1.87,
+  "line": "Và bầu trời bắt đầu đổ xuống.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 24 %, shake"
+ },
+ {
+  "n": 27,
+  "id": "27_fish_rain",
+  "t": 51.33,
+  "dur": 2.3,
+  "line": "Cá rơi như mưa. Mây rơi bẹp trên mái nhà.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %, shake"
+ },
+ {
+  "n": 28,
+  "id": "28_sun_wobble",
+  "t": 53.63,
+  "dur": 2,
+  "line": "Mặt trời chao đảo như sắp tắt.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 13 %, shake"
+ },
+ {
+  "n": 29,
+  "id": "29_tighter",
+  "t": 55.63,
+  "dur": 2.6,
+  "line": "Càng kéo, dây càng siết, trời càng tối.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %, shake"
+ },
+ {
+  "n": 30,
+  "id": "30_cm_shout",
+  "t": 58.23,
+  "dur": 2.1,
+  "line": "Ông Câu Mây hét: phải có người lên gỡ dây!",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 31,
+  "id": "31_thrash",
+  "t": 60.33,
+  "dur": 1.83,
+  "line": "Nhưng nó không cho ai lại gần.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 13 %, shake"
+ },
+ {
+  "n": 32,
+  "id": "32_trust",
+  "t": 62.17,
+  "dur": 2.6,
+  "line": "Nó chỉ tin người chưa từng làm đau một con cá nào.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 33,
+  "id": "33_look_me",
+  "t": 64.77,
+  "dur": 1.67,
+  "line": "Cả thị trấn quay lại nhìn tớ.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 34,
+  "id": "34_not_bad",
+  "t": 66.43,
+  "dur": 3.17,
+  "line": "Lần đầu tiên, cái tên Đậu Hũ câu gió nghe cũng không tệ lắm.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 35,
+  "id": "35_cast_up",
+  "t": 69.6,
+  "dur": 2.47,
+  "line": "Tớ thả sợi dây không lưỡi câu của mình lên trời.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 36,
+  "id": "36_carried",
+  "t": 72.07,
+  "dur": 2.7,
+  "line": "Tụi cá nhỏ ngậm lấy đầu dây, và kéo tớ bay lên.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, rising"
+ },
+ {
+  "n": 37,
+  "id": "37_fly",
+  "t": 74.77,
+  "dur": 1.8,
+  "line": "Tớ bay qua cá rơi, qua mây vỡ,",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 38,
+  "id": "38_on_back",
+  "t": 76.57,
+  "dur": 1.5,
+  "line": "tới tận lưng cá voi.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 39,
+  "id": "39_eye",
+  "t": 78.07,
+  "dur": 2.73,
+  "line": "Mắt nó to bằng cái cửa sổ. Và nó đang khóc.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 40,
+  "id": "40_untie",
+  "t": 80.8,
+  "dur": 3.23,
+  "line": "Tớ gỡ từng sợi dây một. Nó nằm im, để tớ gỡ.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 41,
+  "id": "41_last_line",
+  "t": 84.03,
+  "dur": 1.37,
+  "line": "Sợi cuối cùng vừa tuột ra,",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 42,
+  "id": "42_sing",
+  "t": 85.4,
+  "dur": 1.4,
+  "line": "cá voi cất tiếng hát.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 20 %"
+ },
+ {
+  "n": 43,
+  "id": "43_sky_back",
+  "t": 86.8,
+  "dur": 4.1,
+  "line": "Tiếng hát kéo cả bầu trời trở lại. Cá bơi ngược lên, mây trôi về chỗ cũ.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 19 %, rising"
+ },
+ {
+  "n": 44,
+  "id": "44_bright_town",
+  "t": 90.9,
+  "dur": 2.33,
+  "line": "Mặt trời sáng lại, còn sáng hơn cả trước.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 45,
+  "id": "45_set_down",
+  "t": 93.23,
+  "dur": 2.17,
+  "line": "Cá voi thả tớ xuống mái nhà, kèm một chiếc",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 46,
+  "id": "46_scale",
+  "t": 95.4,
+  "dur": 1,
+  "line": "vảy phát sáng.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 47,
+  "id": "47_mornings",
+  "t": 96.4,
+  "dur": 2.53,
+  "line": "Giờ sáng nào tớ cũng thả dây không lưỡi lên trời.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 48,
+  "id": "48_visit",
+  "t": 98.93,
+  "dur": 3.17,
+  "line": "Không phải để câu cá. Mà để cá voi biết đường ghé chơi.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 14 %, rising"
+ },
+ {
+  "n": 49,
+  "id": "49_bin_hook",
+  "t": 102.1,
+  "dur": 2.67,
+  "line": "Còn Bin? Bin đang lén tháo lưỡi câu của mình ra.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 50,
+  "id": "50_question",
+  "t": 104.77,
+  "dur": 3.27,
+  "line": "Cậu muốn câu con cá gì? Kể tớ nghe nhé!",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 31 %"
+ }
+]

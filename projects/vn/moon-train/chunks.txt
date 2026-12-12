@@ -1,0 +1,143 @@
+  0  L1     0.00  Ở thế giới này,
+  1  L1     0.75  mặt trăng là
+  2  L1     1.37  một nhà ga.
+  3  L2     2.22  Mỗi đêm rằm,
+  4  L2     2.83  một đoàn tàu
+  5  L2     3.47  bằng ánh trăng
+  6  L2     4.19  chạy xuống tận
+  7  L2     4.92  mái nhà,
+  8  L2     5.32  đón người có
+  9  L2     5.96  điều ước.
+ 10  L3     6.70  Ai hét điều
+ 11  L3     7.29  ước to nhất,
+ 12  L3     7.88  tàu sẽ dừng
+ 13  L3     8.47  trước nhà người đó.
+ 14  L4     9.67  Tớ là Đậu Hũ.
+ 15  L4    10.41  Và giọng tớ
+ 16  L4    11.07  nhỏ nhất thị trấn.
+ 17  L5    12.32  Tớ hét hết sức,
+ 18  L5    13.07  người đứng cạnh
+ 19  L5    13.82  vẫn tưởng tớ
+ 20  L5    14.45  đang thở.
+ 21  L6    15.18  Mười hai đêm
+ 22  L6    15.84  rằm rồi,
+ 23  L6    16.25  tàu chưa từng
+ 24  L6    16.94  dừng ở nhà tớ.
+ 25  L7    17.98  Bin thì hét
+ 26  L7    18.61  to đến mức
+ 27  L7    19.21  chim rơi khỏi cành.
+ 28  L7    20.18  Năm nào cậu
+ 29  L7    20.82  ấy cũng được
+ 30  L7    21.50  đi tàu.
+ 31  L8    22.18  Đêm rằm năm nay,
+ 32  L8    22.95  cả thị trấn
+ 33  L8    23.52  lại trèo lên
+ 34  L8    24.14  mái nhà mà hét.
+ 35  L9    25.17  Đoàn tàu lao xuống,
+ 36  L9    26.20  rồi phanh gấp
+ 37  L9    26.96  giữa trời.
+ 38  L10   27.80  Mặt trăng đang
+ 39  L10   28.53  tắt dần,
+ 40  L10   28.94  như ngọn đèn
+ 41  L10   29.59  hết dầu.
+ 42  L11   30.30  Từ toa cuối,
+ 43  L11   30.91  một bác soát
+ 44  L11   31.55  vé có cái
+ 45  L11   32.07  đầu là chiếc
+ 46  L11   32.71  đèn lồng bước ra.
+ 47  L12   33.85  Bác kể:
+ 48  L12   34.21  Bà Trăng đã
+ 49  L12   34.80  ba trăm năm
+ 50  L12   35.39  không ngủ được,
+ 51  L12   36.11  vì đêm rằm
+ 52  L12   36.66  nào cả thế
+ 53  L12   37.21  giới cũng hét.
+ 54  L13   38.19  Nếu bà kiệt sức,
+ 55  L13   39.07  mặt trăng sẽ
+ 56  L13   39.77  tắt mãi mãi.
+ 57  L14   40.73  Bác cần một
+ 58  L14   41.39  người lên ga
+ 59  L14   42.09  trăng hát ru
+ 60  L14   42.80  cho bà ngủ.
+ 61  L14   43.41  Nhưng phải hát
+ 62  L14   44.20  thật nhỏ.
+ 63  L15   44.99  Cả thị trấn
+ 64  L15   45.70  đẩy Bin ra.
+ 65  L15   46.37  Bin hắng giọng,
+ 66  L15   47.23  và hát.
+ 67  L16   47.96  Ba con chim
+ 68  L16   48.64  rơi khỏi cành.
+ 69  L16   49.40  Mặt trăng tối
+ 70  L16   50.17  thêm một nửa.
+ 71  L17   51.19  Bác soát vé
+ 72  L17   51.94  quay sang tớ.
+ 73  L17   52.75  Cậu,
+ 74  L17   53.00  người có giọng
+ 75  L17   53.91  nhỏ nhất.
+ 76  L17   54.47  Lên tàu đi.
+ 77  L18   55.47  Lần đầu tiên
+ 78  L18   56.13  trong đời,
+ 79  L18   56.63  tớ được lên tàu.
+ 80  L19   57.75  Đoàn tàu chạy
+ 81  L19   58.40  ngược lên trời,
+ 82  L19   59.08  qua những ngôi
+ 83  L19   59.76  sao treo lủng
+ 84  L19   60.41  lẳng như chuông gió.
+ 85  L20   61.62  Ga trăng trắng
+ 86  L20   62.37  xóa và im
+ 87  L20   62.91  phăng phắc.
+ 88  L20   63.45  Tụi thỏ gác
+ 89  L20   64.07  ga đi bằng
+ 90  L20   64.65  đầu ngón chân.
+ 91  L21   65.66  Giữa ga là
+ 92  L21   66.29  Bà Trăng,
+ 93  L21   66.78  to bằng cả
+ 94  L21   67.41  quả đồi,
+ 95  L21   67.86  mắt thâm quầng
+ 96  L21   68.67  như hai cái hố.
+ 97  L22   69.82  Tớ ngồi xuống
+ 98  L22   70.72  cạnh tai bà,
+ 99  L22   71.51  và hát.
+100  L22   71.98  Nhỏ xíu.
+101  L23   72.81  Bài ru mẹ
+102  L23   73.34  vẫn hát cho
+103  L23   73.97  tớ hồi bé.
+104  L24   74.80  Mắt bà khép
+105  L24   75.42  lại từng chút một.
+106  L24   76.34  Mặt trăng sáng
+107  L24   77.08  lên từng chút một.
+108  L25   78.30  Rồi Bà Trăng
+109  L25   78.97  ngáy một tiếng.
+110  L25   79.72  Cả bầu trời
+111  L25   80.35  rung lên,
+112  L25   80.81  và mặt trăng
+113  L25   81.48  sáng rực như
+114  L25   82.15  ban ngày.
+115  L26   82.91  Dưới kia,
+116  L26   83.37  cả thị trấn
+117  L26   84.01  ngước nhìn lên,
+118  L26   84.77  im lặng lần
+119  L26   85.41  đầu tiên.
+120  L27   86.17  Từ hôm đó,
+121  L27   86.76  đêm rằm không
+122  L27   87.52  ai hét nữa.
+123  L27   88.15  Người ta thì
+124  L27   88.88  thầm điều ước.
+125  L28   89.94  Và đoàn tàu
+126  L28   90.55  dừng ở mọi
+127  L28   91.12  mái nhà.
+128  L29   91.83  Còn tớ được
+129  L29   92.50  phát một tấm
+130  L29   93.22  vé vàng,
+131  L29   93.66  ghi:
+132  L29   93.89  nhân viên hát ru.
+133  L30   95.13  Bin thì đang
+134  L30   95.83  tập nói thì thầm.
+135  L30   96.75  Nghe như con
+136  L30   97.45  gấu bị cảm.
+137  L31   98.36  Nếu đi tàu
+138  L31   99.01  lên trăng,
+139  L31   99.58  cậu sẽ thì
+140  L31  100.23  thầm điều ước gì?
+141  L31  101.21  Kể tớ nghe nhé!
+142 phrases from 418 syllables -> projects/vn/moon-train/words.json

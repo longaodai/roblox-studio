@@ -1,0 +1,146 @@
+{
+ "dauhu": {
+  "skin": "#e8b994",
+  "hair": {
+   "style": "feathered",
+   "color": "#e4e8ee"
+  },
+  "face": {
+   "eyeColor": "#3a9ad8",
+   "brows": "#b4bcc8"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#16171b",
+    "strip": "#b9bec7",
+    "trim": "#4dd6a8"
+   },
+   "sleeves": {
+    "color": "#4dd6a8",
+    "cuff": "#16171b",
+    "stripe": "#16171b"
+   },
+   "legs": {
+    "color": "#1b1d22",
+    "shoes": "#f5f5f5",
+    "sole": "#4dd6a8"
+   }
+  }
+ },
+ "bin": {
+  "skin": "#d8a47e",
+  "hair": {
+   "style": "molded",
+   "color": "#1a1820"
+  },
+  "face": {
+   "eyeColor": "#c0392b",
+   "brows": "#1c1a1e"
+  },
+  "accessories": [
+   {
+    "type": "capBack",
+    "color": "#c8302a",
+    "color2": "#f2c94a"
+   },
+   {
+    "type": "wristband",
+    "color": "#1c1a20",
+    "color2": "#1c1a20"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "jersey",
+    "color": "#c8302a",
+    "trim": "#f2c94a",
+    "number": "1"
+   },
+   "sleeves": {
+    "color": "#c8302a",
+    "length": 0.42,
+    "stripe": "#f2c94a"
+   },
+   "legs": {
+    "color": "#1f1f26",
+    "length": 0.62,
+    "shoes": "#c8302a",
+    "sole": "#f2f2f2"
+   }
+  }
+ },
+ "snowman": {
+  "skin": "#f4f6fa",
+  "hair": {
+   "style": "beanie",
+   "color": "#2a2a34"
+  },
+  "face": {
+   "eyeColor": "#1a1a20",
+   "brows": "#2a2a34"
+  },
+  "accessories": [
+   {
+    "type": "beak",
+    "color": "#ff8a2a"
+   },
+   {
+    "type": "scarf",
+    "color": "#d83a3a",
+    "color2": "#f4f6fa"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f4f6fa",
+    "print": "snowflake",
+    "printColor": "#9ac8f0"
+   },
+   "sleeves": {
+    "color": "#7a5a3a"
+   },
+   "legs": {
+    "color": "#eef2f8",
+    "shoes": "#2a2a34",
+    "sole": "#1a1a20"
+   }
+  }
+ },
+ "giant": {
+  "skin": "#f0c8a0",
+  "hair": {
+   "style": "pigtails",
+   "color": "#8a4a2a",
+   "accent": "#ff7aa8"
+  },
+  "face": {
+   "eyeColor": "#4a8a3a",
+   "lashes": true,
+   "freckles": true,
+   "brows": "#6a3a1a"
+  },
+  "accessories": [
+   {
+    "type": "scarf",
+    "color": "#ff7aa8"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "hoodie",
+    "color": "#f8d23a",
+    "trim": "#e8a41a"
+   },
+   "sleeves": {
+    "color": "#f8d23a"
+   },
+   "legs": {
+    "color": "#4a6ab8",
+    "shoes": "#d83a3a",
+    "sole": "#f4f4f4"
+   }
+  }
+ }
+}

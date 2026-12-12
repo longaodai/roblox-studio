@@ -1,0 +1,722 @@
+[
+ {
+  "n": 1,
+  "id": "01_world",
+  "t": 0,
+  "dur": 1.07,
+  "line": "この 世界では",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 2,
+  "id": "02_worry",
+  "t": 1.07,
+  "dur": 3,
+  "line": "心配ごとが 頭の 上で 雨雲になる",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 34 %"
+ },
+ {
+  "n": 3,
+  "id": "03_drizzle",
+  "t": 4.07,
+  "dur": 2.23,
+  "line": "小さな 心配は 小雨",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 4,
+  "id": "04_downpour",
+  "t": 6.3,
+  "dur": 1.97,
+  "line": "大きな 心配は 土砂降り",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 34 %"
+ },
+ {
+  "n": 5,
+  "id": "05_howto",
+  "t": 8.27,
+  "dur": 1.83,
+  "line": "消し方は 簡単",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 6,
+  "id": "06_tell",
+  "t": 10.1,
+  "dur": 1.87,
+  "line": "心配を 誰かに 話せば",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 7,
+  "id": "07_gone",
+  "t": 11.97,
+  "dur": 1.17,
+  "line": "雲は 消える",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 8,
+  "id": "08_chatter",
+  "t": 13.13,
+  "dur": 1.53,
+  "line": "だから この 町の 人は",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 33 %"
+ },
+ {
+  "n": 9,
+  "id": "09_talky",
+  "t": 14.67,
+  "dur": 2,
+  "line": "何でも すぐ 話す",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 10,
+  "id": "10_test",
+  "t": 16.67,
+  "dur": 1.07,
+  "line": "テストのことも",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 32 %"
+ },
+ {
+  "n": 11,
+  "id": "11_bangs",
+  "t": 17.73,
+  "dur": 1.3,
+  "line": "前髪のことも",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 12,
+  "id": "12_me",
+  "t": 19.03,
+  "dur": 1.47,
+  "line": "ぼくは ユキ",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 33 %"
+ },
+ {
+  "n": 13,
+  "id": "13_noone",
+  "t": 20.5,
+  "dur": 1.5,
+  "line": "誰にも 話さない",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 14,
+  "id": "14_biggest",
+  "t": 22,
+  "dur": 1.7,
+  "line": "だから ぼくの 雲は 町で",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 33 %"
+ },
+ {
+  "n": 15,
+  "id": "15_low",
+  "t": 23.7,
+  "dur": 1.33,
+  "line": "いちばん 大きい",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 16,
+  "id": "16_morning",
+  "t": 25.03,
+  "dur": 1.33,
+  "line": "毎朝 制服は",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 17,
+  "id": "17_soaked",
+  "t": 26.37,
+  "dur": 0.97,
+  "line": "びしょぬれ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 18,
+  "id": "18_brock",
+  "t": 27.33,
+  "dur": 1,
+  "line": "ブロックは ぼくを",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 35 %"
+ },
+ {
+  "n": 19,
+  "id": "19_walking",
+  "t": 28.33,
+  "dur": 1.43,
+  "line": "歩く 梅雨と 呼ぶ",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 20,
+  "id": "20_pip",
+  "t": 29.77,
+  "dur": 1.63,
+  "line": "妹の ピップは ぼくの",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 45 %"
+ },
+ {
+  "n": 21,
+  "id": "21_puddle",
+  "t": 31.4,
+  "dur": 1.13,
+  "line": "水たまりで 金魚を",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 22,
+  "id": "22_goldfish",
+  "t": 32.53,
+  "dur": 1.23,
+  "line": "飼おうと している",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 23,
+  "id": "23_mom",
+  "t": 33.77,
+  "dur": 2.4,
+  "line": "ママは 傘を 三本くれた",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 24,
+  "id": "24_blown",
+  "t": 36.17,
+  "dur": 1.87,
+  "line": "全部 風で 飛んだ",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 25,
+  "id": "25_grandma",
+  "t": 38.03,
+  "dur": 2.03,
+  "line": "おばあちゃんだけ は 言った",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 26,
+  "id": "26_saying",
+  "t": 40.07,
+  "dur": 1.33,
+  "line": "雨を ためる 人は",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 27,
+  "id": "27_well",
+  "t": 41.4,
+  "dur": 1.77,
+  "line": "いつか 誰かの 井戸になる",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 28,
+  "id": "28_huh",
+  "t": 43.17,
+  "dur": 1.9,
+  "line": "意味は わから なかった",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 29,
+  "id": "29_summer",
+  "t": 45.07,
+  "dur": 1.43,
+  "line": "そして 町で いちばん",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 14 %"
+ },
+ {
+  "n": 30,
+  "id": "30_heat",
+  "t": 46.5,
+  "dur": 1.43,
+  "line": "暑い 夏が 来た",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 33 %"
+ },
+ {
+  "n": 31,
+  "id": "31_forty",
+  "t": 47.93,
+  "dur": 1.37,
+  "line": "四十度",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 32,
+  "id": "32_sportsday",
+  "t": 49.3,
+  "dur": 1.3,
+  "line": "運動会の 日",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 33 %"
+ },
+ {
+  "n": 33,
+  "id": "33_talkedout",
+  "t": 50.6,
+  "dur": 2.97,
+  "line": "みんな 朝のうちに 心配を 全部話したから",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 32 %"
+ },
+ {
+  "n": 34,
+  "id": "34_nocloud",
+  "t": 53.57,
+  "dur": 1.77,
+  "line": "空には 雲ひとつない",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "very wide, push-in 8 %, rising"
+ },
+ {
+  "n": 35,
+  "id": "35_tap",
+  "t": 55.33,
+  "dur": 2.2,
+  "line": "しかも 水道が 止まった",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 36,
+  "id": "36_pump",
+  "t": 57.53,
+  "dur": 1.57,
+  "line": "ポンプが 壊れたんだ",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 10 %, shake"
+ },
+ {
+  "n": 37,
+  "id": "37_relay",
+  "t": 59.1,
+  "dur": 0.87,
+  "line": "リレーの アンカーは",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 31 %"
+ },
+ {
+  "n": 38,
+  "id": "38_anchor",
+  "t": 59.97,
+  "dur": 1.73,
+  "line": "ブロック いちばん",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 49 %"
+ },
+ {
+  "n": 39,
+  "id": "39_run",
+  "t": 61.7,
+  "dur": 1.13,
+  "line": "速くて いちばん",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 40,
+  "id": "40_loud",
+  "t": 62.83,
+  "dur": 1.2,
+  "line": "声が 大きい",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %, shake"
+ },
+ {
+  "n": 41,
+  "id": "41_lastlap",
+  "t": 64.03,
+  "dur": 1.13,
+  "line": "最後の 一周で",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 42,
+  "id": "42_fall",
+  "t": 65.17,
+  "dur": 1.4,
+  "line": "ブロックが 倒れた",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 25 %, shake"
+ },
+ {
+  "n": 43,
+  "id": "43_teacher",
+  "t": 66.57,
+  "dur": 1.8,
+  "line": "次に 先生が 倒れた",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 24 %, shake"
+ },
+ {
+  "n": 44,
+  "id": "44_quiet",
+  "t": 68.37,
+  "dur": 2.17,
+  "line": "応援席が 静かに なった",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 33 %"
+ },
+ {
+  "n": 45,
+  "id": "45_nobody",
+  "t": 70.53,
+  "dur": 1.93,
+  "line": "誰も 心配しない",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 46,
+  "id": "46_empty",
+  "t": 72.47,
+  "dur": 2.7,
+  "line": "心配は もう 話してしまっ たから",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 47,
+  "id": "47_onlyme",
+  "t": 75.17,
+  "dur": 0.8,
+  "line": "ぼくだけが",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 30 %"
+ },
+ {
+  "n": 48,
+  "id": "48_worried",
+  "t": 75.97,
+  "dur": 1.33,
+  "line": "心配していた",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 49,
+  "id": "49_forbrock",
+  "t": 77.3,
+  "dur": 1.63,
+  "line": "ブロックのこと",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 50,
+  "id": "50_forpip",
+  "t": 78.93,
+  "dur": 1.53,
+  "line": "ピップのこと",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 51,
+  "id": "51_fortown",
+  "t": 80.47,
+  "dur": 1.3,
+  "line": "町じゅうのこと",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, rising"
+ },
+ {
+  "n": 52,
+  "id": "52_silent",
+  "t": 81.77,
+  "dur": 2.33,
+  "line": "だから ぼくは 話さなかった",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 53,
+  "id": "53_cast",
+  "t": 84.1,
+  "dur": 2.2,
+  "line": "心配を ぜんぶ 雲に した",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium"
+ },
+ {
+  "n": 54,
+  "id": "54_grow1",
+  "t": 86.3,
+  "dur": 1.93,
+  "line": "雲は 大きくなった",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 27 %"
+ },
+ {
+  "n": 55,
+  "id": "55_grow2",
+  "t": 88.23,
+  "dur": 1.8,
+  "line": "家より 大きく",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 56,
+  "id": "56_grow3",
+  "t": 90.03,
+  "dur": 1.63,
+  "line": "グラウンドより 大きく",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, pull-back x1.8, rising"
+ },
+ {
+  "n": 57,
+  "id": "57_shadow",
+  "t": 91.67,
+  "dur": 0.8,
+  "line": "影が 落ちて",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 58,
+  "id": "58_rain",
+  "t": 92.47,
+  "dur": 1.2,
+  "line": "雨が 降った",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 33 %"
+ },
+ {
+  "n": 59,
+  "id": "59_cool",
+  "t": 93.67,
+  "dur": 0.83,
+  "line": "冷たくて",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 44 %"
+ },
+ {
+  "n": 60,
+  "id": "60_perfect",
+  "t": 94.5,
+  "dur": 1.23,
+  "line": "ちょうどいい 雨",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 61,
+  "id": "61_flash",
+  "t": 95.73,
+  "dur": 1.8,
+  "line": "雨を ためる 人は 誰かの",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 62,
+  "id": "62_well2",
+  "t": 97.53,
+  "dur": 1.4,
+  "line": "井戸になる",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 63,
+  "id": "63_sothat",
+  "t": 98.93,
+  "dur": 1.33,
+  "line": "そういうことか",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 64,
+  "id": "64_wakes",
+  "t": 100.27,
+  "dur": 1.97,
+  "line": "ブロックが 目を 開けた",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 65,
+  "id": "65_why",
+  "t": 102.23,
+  "dur": 1.17,
+  "line": "なんで 雨が",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 66,
+  "id": "66_because",
+  "t": 103.4,
+  "dur": 1.33,
+  "line": "心配してたから",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 26 %"
+ },
+ {
+  "n": 67,
+  "id": "67_station",
+  "t": 104.73,
+  "dur": 1.83,
+  "line": "今では ぼくのあだ 名は",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 45 %"
+ },
+ {
+  "n": 68,
+  "id": "68_queue",
+  "t": 106.57,
+  "dur": 1.43,
+  "line": "歩く 給水所",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 69,
+  "id": "69_brockcloud",
+  "t": 108,
+  "dur": 3.7,
+  "line": "ブロックの 頭に 初めて 小さな 雲が 出た",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 32 %"
+ },
+ {
+  "n": 70,
+  "id": "70_you",
+  "t": 111.7,
+  "dur": 1.67,
+  "line": "お前が 心配だ",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 71,
+  "id": "71_pipcoda",
+  "t": 113.37,
+  "dur": 1.17,
+  "line": "ピップの 金魚は",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 44 %"
+ },
+ {
+  "n": 72,
+  "id": "72_fishcoda",
+  "t": 114.53,
+  "dur": 1.97,
+  "line": "今日も 元気だ",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 6 %"
+ }
+]

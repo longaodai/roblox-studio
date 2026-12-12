@@ -1,0 +1,101 @@
+{
+ "_meta": {
+  "kind": "place",
+  "role": "Japanese street at night, dim windows",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/shadow-out",
+  "origin_shot": "11_newmoon",
+  "used_in": [
+   "jp/shadow-out"
+  ],
+  "tags": [
+   "town",
+   "japan",
+   "night"
+  ]
+ },
+ "shot": {
+  "set": "japanStreet",
+  "setParams": {
+   "night": true,
+   "lit": 0.35
+  },
+  "look": "DAY_SUN",
+  "lookOverrides": {
+   "sky": {
+    "top": "#04050c",
+    "horizon": "#121628",
+    "gradientHeight": 0.5,
+    "haze": "#1a1e34",
+    "hazeHeight": 0.08,
+    "cloudLight": "#2a2e48",
+    "cloudDark": "#0a0c18",
+    "cloudCover": 0.2,
+    "cloudScale": 1.2,
+    "cloudSeed": 6
+   },
+   "fog": {
+    "color": "#121830",
+    "density": 0.011
+   },
+   "post": {
+    "toneMapping": "none",
+    "exposure": 0.95,
+    "bloom": {
+     "strength": 0.36,
+     "radius": 0.7,
+     "threshold": 0.88
+    },
+    "ao": {
+     "radius": 1.2,
+     "intensity": 1
+    },
+    "grade": {
+     "saturation": 1.08,
+     "contrast": 1.02,
+     "lift": [
+      0,
+      0,
+      0.012
+     ],
+     "gain": [
+      0.97,
+      1.0,
+      1.06
+     ],
+     "gamma": 1,
+     "vignette": 0
+    }
+   },
+   "lights": {
+    "hemi": {
+     "sky": "#6a74a8",
+     "ground": "#22222e",
+     "intensity": 1.35
+    },
+    "key": {
+     "color": "#c8d2ff",
+     "intensity": 1.9,
+     "from": [
+      0.4,
+      0.7,
+      0.7
+     ],
+     "shadow": true
+    }
+   }
+  },
+  "shadow": {
+   "focus": [
+    0,
+    0,
+    -8
+   ],
+   "extent": 44
+  }
+ }
+}

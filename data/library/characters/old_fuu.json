@@ -1,0 +1,59 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Old Fuu, the wind god: lets the day's wind out of a big bag; sneezes",
+  "names": {
+   "jp": "フウじい",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/kite-commute",
+  "used_in": [
+   "jp/kite-commute"
+  ],
+  "tags": [
+   "god",
+   "wind",
+   "sky"
+  ]
+ },
+ "old_fuu": {
+  "skin": "#d8a880",
+  "hair": {
+   "style": "bunUp",
+   "color": "#f2f2ee"
+  },
+  "face": {
+   "eyeColor": "#2a6a5a",
+   "brows": "#f2f2ee"
+  },
+  "accessories": [
+   {
+    "type": "beard",
+    "color": "#f4f4f0"
+   },
+   {
+    "type": "wings",
+    "color": "#f4f6fa"
+   },
+   {
+    "type": "obi",
+    "color": "#f4f0e2"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#3a8a6a",
+    "trim": "#f4f0e2"
+   },
+   "sleeves": {
+    "color": "#3a8a6a"
+   },
+   "legs": {
+    "color": "#2a6a50",
+    "shoes": "#f4f0e2"
+   }
+  }
+ }
+}

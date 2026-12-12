@@ -1,0 +1,60 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "keeper of the lightning farm, goggles and bolt jacket",
+  "names": {
+   "jp": "",
+   "vn": "Bà Trại Sét"
+  },
+  "look": "",
+  "origin": "vn/thunder-pets",
+  "used_in": [
+   "vn/thunder-pets"
+  ],
+  "tags": [
+   "elder",
+   "storm"
+  ]
+ },
+ "bolt_granny": {
+  "skin": "#d8a882",
+  "hair": {
+   "style": "bunUp",
+   "color": "#b8b8c4"
+  },
+  "face": {
+   "eyeColor": "#6a3aa8",
+   "lashes": true,
+   "brows": "#9a9aa8"
+  },
+  "accessories": [
+   {
+    "type": "roundGlasses",
+    "color": "#f8d23a"
+   },
+   {
+    "type": "headband",
+    "color": "#6a3aa8"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "jacket",
+    "color": "#4a3a7a",
+    "inner": "#f8d23a",
+    "trim": "#f8d23a",
+    "print": "bolt",
+    "printColor": "#f8d23a"
+   },
+   "sleeves": {
+    "color": "#4a3a7a",
+    "cuff": "#f8d23a"
+   },
+   "legs": {
+    "color": "#2a2440",
+    "shoes": "#f8d23a",
+    "sole": "#2a2a2a"
+   }
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "books that fly by flapping their covers; land on the shoulder of whoever needs them",
+  "names": {
+   "jp": "",
+   "vn": "Sách bay"
+  },
+  "look": "",
+  "origin": "vn/flying-books",
+  "origin_shot": "01_law",
+  "used_in": [
+   "vn/flying-books"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "books",
+  "mode": "school",
+  "centre": [
+   0,
+   7,
+   -4
+  ],
+  "radius": [
+   8,
+   4
+  ],
+  "height": 4,
+  "count": 26,
+  "seed": 1
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "_meta": {
+  "kind": "place",
+  "role": "open sea with the herd of walking islands",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "vn/walking-islands",
+  "origin_shot": "01_law",
+  "used_in": [
+   "vn/walking-islands"
+  ],
+  "tags": [
+   "sea",
+   "day"
+  ]
+ },
+ "shot": {
+  "set": "nightField",
+  "setParams": {
+   "houses": {
+    "count": 0
+   },
+   "ground": {
+    "dark": "#2a7ab0",
+    "light": "#4ab0d8",
+    "straw": "#8ad8f0",
+    "strawCount": 700
+   }
+  },
+  "look": "DAY_SUN",
+  "lookOverrides": {
+   "sky": {
+    "top": "#4f86d8",
+    "horizon": "#b4d2f4",
+    "gradientHeight": 0.5,
+    "haze": "#e2edf9",
+    "hazeHeight": 0.06,
+    "cloudLight": "#ffffff",
+    "cloudDark": "#aebcd8",
+    "cloudCover": 0.36,
+    "cloudScale": 1.3,
+    "cloudSeed": 5
+   },
+   "fog": {
+    "color": "#bcd8ec",
+    "density": 0.003
+   },
+   "post": {
+    "toneMapping": "none",
+    "exposure": 1,
+    "bloom": {
+     "strength": 0.3,
+     "radius": 0.6,
+     "threshold": 0.9
+    },
+    "ao": {
+     "radius": 1.2,
+     "intensity": 1.0
+    },
+    "grade": {
+     "saturation": 1.05,
+     "contrast": 1.0,
+     "lift": [
+      0,
+      0,
+      0
+     ],
+     "gain": [
+      1,
+      1,
+      1
+     ],
+     "gamma": 1,
+     "vignette": 0
+    }
+   },
+   "lights": {
+    "hemi": {
+     "sky": "#dfe6ff",
+     "ground": "#9a948c",
+     "intensity": 0.95
+    },
+    "key": {
+     "color": "#fff0d8",
+     "intensity": 3.2,
+     "from": [
+      0.55,
+      0.62,
+      0.6
+     ],
+     "shadow": true
+    }
+   }
+  },
+  "shadow": {
+   "focus": [
+    0,
+    0,
+    -20
+   ],
+   "extent": 80
+  }
+ }
+}

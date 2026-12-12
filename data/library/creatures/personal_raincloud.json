@@ -1,0 +1,33 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Small rain cloud that follows one person",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "vn/rain-cloud",
+  "origin_shot": "01_sunny",
+  "used_in": [
+   "vn/rain-cloud"
+  ],
+  "tags": [
+   "magic",
+   "weather"
+  ]
+ },
+ "vfx": {
+  "type": "cloud",
+  "pos": [
+   0,
+   7.3,
+   0
+  ],
+  "size": 3.0,
+  "rain": 0.8,
+  "dark": 0.35,
+  "follow": 0,
+  "lag": 6
+ }
+}

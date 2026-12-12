@@ -1,0 +1,56 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "bearded caravan trader in a striped shirt",
+  "names": {
+   "jp": "",
+   "vn": "Chú Lái Buôn"
+  },
+  "look": "",
+  "origin": "vn/singing-desert",
+  "used_in": [
+   "vn/singing-desert"
+  ],
+  "tags": [
+   "desert",
+   "extra"
+  ]
+ },
+ "desert_trader": {
+  "skin": "#b07a52",
+  "hair": {
+   "style": "beanie",
+   "color": "#c8503a"
+  },
+  "face": {
+   "eyeColor": "#2a1a10",
+   "brows": "#2a1a10"
+  },
+  "accessories": [
+   {
+    "type": "scarf",
+    "color": "#e8c04a"
+   },
+   {
+    "type": "beard",
+    "color": "#3a2a1a"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#e8d8b0",
+    "color2": "#c8503a",
+    "bands": 5
+   },
+   "sleeves": {
+    "color": "#e8d8b0"
+   },
+   "legs": {
+    "color": "#7a5a3a",
+    "shoes": "#4a3020",
+    "sole": "#2a1a10"
+   }
+  }
+ }
+}

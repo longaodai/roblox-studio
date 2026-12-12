@@ -1,0 +1,31 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Giant white spider with a painted mask",
+  "names": {
+   "jp": "糸姫",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/voice-butterfly",
+  "origin_shot": "22_spider",
+  "used_in": [
+   "jp/voice-butterfly"
+  ],
+  "tags": [
+   "myth",
+   "yokai",
+   "wow"
+  ]
+ },
+ "vfx": {
+  "type": "spider",
+  "pos": [
+   0,
+   0,
+   -40
+  ],
+  "size": 1.7,
+  "appear": 0
+ }
+}

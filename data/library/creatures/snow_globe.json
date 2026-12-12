@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "glass dome sky of a town inside a snow globe; cracks, ice heal, tilt, shake",
+  "names": {
+   "jp": "",
+   "vn": "Quả Cầu Tuyết"
+  },
+  "look": "",
+  "origin": "vn/snow-globe",
+  "origin_shot": "01_law",
+  "used_in": [
+   "vn/snow-globe"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "snowGlobe",
+  "pos": [
+   0,
+   0,
+   -20
+  ],
+  "r": 60,
+  "base": false
+ }
+}

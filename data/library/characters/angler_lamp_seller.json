@@ -1,0 +1,55 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "anglerfish-headed lamp seller of the sea-floor town; knows the old warnings",
+  "names": {
+   "jp": "チョウチンさん",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/square-bubbles",
+  "used_in": [
+   "jp/square-bubbles"
+  ],
+  "tags": [
+   "sea",
+   "shop"
+  ]
+ },
+ "angler_lamp_seller": {
+  "skin": "#5a6a7a",
+  "hair": {
+   "style": "bald",
+   "color": "#2a3440"
+  },
+  "face": {
+   "eyeColor": "#e8e070",
+   "brows": "#2a3440"
+  },
+  "accessories": [
+   {
+    "type": "lanternHead",
+    "color": "#9af0ff",
+    "color2": "#1a2a3a"
+   },
+   {
+    "type": "scarf",
+    "color": "#e8a03a"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#2a3a4a",
+    "trim": "#e8a03a"
+   },
+   "sleeves": {
+    "color": "#2a3a4a"
+   },
+   "legs": {
+    "color": "#1e2a34",
+    "shoes": "#0e141a"
+   }
+  }
+ }
+}

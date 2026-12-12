@@ -1,0 +1,151 @@
+  0  L1     0.00  Ở thế giới này,
+  1  L1     0.85  đảo có chân.
+  2  L1     1.52  Mỗi mùa xuân,
+  3  L1     2.24  cả đàn đảo
+  4  L1     2.86  lội qua biển
+  5  L1     3.58  để đi tìm nắng.
+  6  L2     4.73  Đảo to đi trước,
+  7  L2     5.79  đảo nhỏ đi sau.
+  8  L2     6.80  Nhà cửa,
+  9  L2     7.33  cây dừa,
+ 10  L2     7.86  chuồng gà,
+ 11  L2     8.49  tất cả đi theo.
+ 12  L3     9.80  Đứng đầu đàn
+ 13  L3    10.53  là Đảo Mẹ,
+ 14  L3    11.13  to bằng cả
+ 15  L3    11.77  thành phố.
+ 16  L3    12.32  Trên vách đá
+ 17  L3    13.05  của bà có
+ 18  L3    13.65  hai con mắt,
+ 19  L3    14.33  mỗi năm chỉ
+ 20  L3    15.02  mở một lần.
+ 21  L4    15.96  Tớ là Đậu Hũ.
+ 22  L4    16.75  Tớ đi chậm
+ 23  L4    17.41  nhất thị trấn.
+ 24  L4    18.20  Đi học muộn,
+ 25  L4    18.90  đến hắt hơi
+ 26  L4    19.60  cũng muộn.
+ 27  L5    20.45  Hòn đảo của
+ 28  L5    21.13  tớ cũng vậy.
+ 29  L5    21.81  Nó bé bằng
+ 30  L5    22.45  cái sân,
+ 31  L5    22.90  và năm nào
+ 32  L5    23.53  cũng về cuối.
+ 33  L6    24.55  Bin sống trên
+ 34  L6    25.30  đảo nhanh nhất.
+ 35  L6    26.08  Năm nào cậu
+ 36  L6    26.73  ấy cũng vẫy
+ 37  L6    27.38  tay chào tớ
+ 38  L6    28.04  từ đằng xa.
+ 39  L7    28.95  Ông Hoa Tiêu
+ 40  L7    29.70  già cầm tấm
+ 41  L7    30.41  bản đồ vẽ
+ 42  L7    31.02  trên mai rùa.
+ 43  L7    31.77  Ông bảo:
+ 44  L7    32.24  năm nay,
+ 45  L7    32.71  đường tắt đi
+ 46  L7    33.47  qua Biển Mật.
+ 47  L8    34.52  Biển Mật vàng óng,
+ 48  L8    35.55  thơm như bánh
+ 49  L8    36.34  mới nướng.
+ 50  L8    36.90  Đảo nào cũng
+ 51  L8    37.64  háo hức,
+ 52  L8    38.11  chạy ào xuống.
+ 53  L9    39.20  Rồi từng hòn
+ 54  L9    39.85  đảo một khựng lại.
+ 55  L9    40.74  Chân chúng dính chặt.
+ 56  L10   42.06  Càng giãy,
+ 57  L10   42.63  chúng càng lún.
+ 58  L10   43.48  Đảo của Bin
+ 59  L10   44.19  lún tới tận
+ 60  L10   44.90  mái nhà.
+ 61  L11   45.68  Biển Mật không
+ 62  L11   46.48  phải là biển.
+ 63  L11   47.20  Đó là lưng
+ 64  L11   47.83  của Bà Sứa Mật,
+ 65  L11   48.68  con sứa to
+ 66  L11   49.31  nhất đại dương,
+ 67  L11   50.12  đang ngủ.
+ 68  L12   50.91  Ai chạy trên
+ 69  L12   51.58  lưng bà là
+ 70  L12   52.16  bà thấy nhột.
+ 71  L12   52.83  Và bà nhột
+ 72  L12   53.41  thì bà dính.
+ 73  L13   54.34  Đảo Mẹ mở mắt.
+ 74  L13   55.07  Đây là lần
+ 75  L13   55.65  đầu tiên bà
+ 76  L13   56.26  mở mắt hai
+ 77  L13   56.83  lần trong một năm.
+ 78  L14   58.03  Bà thử bước,
+ 79  L14   58.71  rồi cũng dính.
+ 80  L14   59.48  Cả đàn mắc kẹt,
+ 81  L14   60.35  mặt trời thì
+ 82  L14   61.08  đang lặn.
+ 83  L15   61.88  Rồi hòn đảo
+ 84  L15   62.57  bé của tớ
+ 85  L15   63.18  đến nơi.
+ 86  L15   63.64  Muộn như mọi năm.
+ 87  L16   64.92  Nó bước lên
+ 88  L16   65.66  Biển Mật.
+ 89  L16   66.20  Thật chậm.
+ 90  L16   66.80  Một bước.
+ 91  L16   67.34  Rồi nghỉ.
+ 92  L16   67.88  Rồi một bước nữa.
+ 93  L17   69.22  Và nó không dính.
+ 94  L18   70.40  Ông Hoa Tiêu
+ 95  L18   71.02  hét lên:
+ 96  L18   71.42  chậm thì không nhột.
+ 97  L18   72.36  Tất cả đi
+ 98  L18   72.87  theo nhịp của
+ 99  L18   73.53  thằng bé kia.
+100  L19   74.46  Thế là tớ
+101  L19   74.98  đứng trên mỏm đá,
+102  L19   75.82  làm thứ tớ
+103  L19   76.38  giỏi nhất:
+104  L19   76.86  đi thật chậm.
+105  L20   77.80  Một bước.
+106  L20   78.34  Nghỉ.
+107  L20   78.64  Một bước.
+108  L20   79.18  Cả đàn đảo
+109  L20   79.87  nhấc chân theo tớ,
+110  L20   80.96  từng chút,
+111  L20   81.56  từng chút.
+112  L21   82.45  Bà Sứa Mật
+113  L21   83.11  ngáy khò khò,
+114  L21   83.87  không nhột tí nào.
+115  L21   84.91  Đến nửa đêm,
+116  L21   85.62  hòn đảo cuối
+117  L21   86.38  cùng thoát ra.
+118  L22   87.48  Bà Sứa Mật
+119  L22   88.05  lật mình,
+120  L22   88.51  nhả ra một
+121  L22   89.08  bong bóng vàng,
+122  L22   89.82  rồi ngủ tiếp.
+123  L23   90.78  Năm đó,
+124  L23   91.25  lần đầu tiên,
+125  L23   92.09  đảo của tớ
+126  L23   92.82  về tới bờ
+127  L23   93.50  nắng đầu tiên.
+128  L23   94.39  Bin về cuối,
+129  L23   95.17  mặt dính đầy mật.
+130  L24   96.57  Đảo Mẹ nhìn tớ,
+131  L24   97.49  nháy mắt một cái.
+132  L24   98.51  Lần thứ ba
+133  L24   99.19  trong năm.
+134  L25  100.08  Mùa xuân năm nay,
+135  L25  101.08  sau lưng đàn
+136  L25  101.85  đảo có một
+137  L25  102.52  hòn đảo mới
+138  L25  103.24  đi theo.
+139  L25  103.72  Nó nhỏ xíu,
+140  L25  104.39  bé hơn cả
+141  L25  105.02  đảo của tớ.
+142  L26  105.99  Và nó đi
+143  L26  106.51  chậm y hệt tớ.
+144  L27  107.60  Nếu cậu được
+145  L27  108.27  sống trên một
+146  L27  108.99  hòn đảo biết đi,
+147  L27  109.83  cậu muốn nó
+148  L27  110.45  đi tới đâu?
+149  L27  111.04  Kể tớ nghe nhé!
+150 phrases from 446 syllables -> projects/vn/walking-islands/words.json

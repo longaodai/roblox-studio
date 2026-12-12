@@ -1,0 +1,44 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "mountain-sized storm cloud with a face and a crown of lightning; shrinks",
+  "names": {
+   "jp": "",
+   "vn": "Vua Bão"
+  },
+  "look": "",
+  "origin": "vn/thunder-pets",
+  "origin_shot": "09_king",
+  "used_in": [
+   "vn/thunder-pets"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "stormKing",
+  "pos": [
+   0,
+   34,
+   -62
+  ],
+  "open": 0.1,
+  "strikes": [
+   {
+    "f": 20,
+    "to": [
+     -12,
+     0,
+     -40
+    ]
+   },
+   {
+    "f": 64,
+    "to": [
+     14,
+     0,
+     -46
+    ]
+   }
+  ]
+ }
+}

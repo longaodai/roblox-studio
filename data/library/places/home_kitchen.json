@@ -1,0 +1,186 @@
+{
+ "_meta": {
+  "kind": "place",
+  "role": "Home kitchen",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/steam-mood",
+  "origin_shot": "15_dad",
+  "used_in": [
+   "jp/steam-mood"
+  ],
+  "tags": [
+   "home"
+  ]
+ },
+ "shot": {
+  "set": "kitchen",
+  "setParams": {
+   "chairs": [],
+   "table": null
+  },
+  "look": "INTERIOR_NEUTRAL",
+  "lookOverrides": {
+   "lights": {
+    "hemi": {
+     "sky": "#e6ddd2",
+     "ground": "#8a7a6a",
+     "intensity": 1.55
+    },
+    "key": {
+     "color": "#ffe6c0",
+     "intensity": 2.5,
+     "from": [
+      0.5,
+      0.6,
+      0.7
+     ],
+     "shadow": true
+    }
+   }
+  },
+  "shadow": {
+   "focus": [
+    -4,
+    3,
+    -3
+   ],
+   "extent": 26
+  },
+  "vfx": [
+   {
+    "type": "props",
+    "items": [
+     {
+      "shape": "box",
+      "pos": [
+       -9.5,
+       3.1,
+       -8.5
+      ],
+      "size": [
+       3,
+       6.2,
+       2.4
+      ],
+      "color": "#eef0f2"
+     },
+     {
+      "shape": "box",
+      "pos": [
+       -9.5,
+       4.4,
+       -7.25
+      ],
+      "size": [
+       2.8,
+       0.06,
+       0.1
+      ],
+      "color": "#b8bcc4"
+     },
+     {
+      "shape": "box",
+      "pos": [
+       -8.4,
+       3.2,
+       -7.2
+      ],
+      "size": [
+       0.15,
+       1.4,
+       0.15
+      ],
+      "color": "#9aa0a8"
+     },
+     {
+      "shape": "box",
+      "pos": [
+       3,
+       1.6,
+       -9.8
+      ],
+      "size": [
+       3.4,
+       3.2,
+       2
+      ],
+      "color": "#3a3a40"
+     },
+     {
+      "shape": "cyl",
+      "pos": [
+       2.4,
+       3.55,
+       -9.8
+      ],
+      "size": [
+       0.6,
+       0.7
+      ],
+      "color": "#b0b4ba"
+     },
+     {
+      "shape": "box",
+      "pos": [
+       8.5,
+       4.6,
+       -10.6
+      ],
+      "size": [
+       4.2,
+       0.2,
+       0.9
+      ],
+      "color": "#6a4a30"
+     },
+     {
+      "shape": "cyl",
+      "pos": [
+       7.4,
+       5.1,
+       -10.6
+      ],
+      "size": [
+       0.4,
+       0.8
+      ],
+      "color": "#4a7a9a"
+     },
+     {
+      "shape": "box",
+      "pos": [
+       -2,
+       0.03,
+       -4
+      ],
+      "size": [
+       11,
+       0.06,
+       7
+      ],
+      "color": "#9a3a34"
+     },
+     {
+      "shape": "cyl",
+      "pos": [
+       -2,
+       9.1,
+       -5
+      ],
+      "size": [
+       0.35,
+       0.7,
+       1.0
+      ],
+      "color": "#e8b83a",
+      "glow": 0.5
+     }
+    ]
+   }
+  ]
+ }
+}

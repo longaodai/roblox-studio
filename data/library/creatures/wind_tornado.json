@@ -1,0 +1,29 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "tornado made of a year's wind; unravels when the bag is tied",
+  "names": {
+   "jp": "風の竜巻",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/kite-commute",
+  "origin_shot": "20_twister",
+  "used_in": [
+   "jp/kite-commute"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "tornado",
+  "pos": [
+   -20,
+   0,
+   -130
+  ],
+  "height": 90,
+  "radius": 30,
+  "form0": 0,
+  "form1": 103
+ }
+}

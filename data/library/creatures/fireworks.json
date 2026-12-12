@@ -1,0 +1,34 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Fireworks over the sky",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/laugh-float",
+  "origin_shot": "25_night",
+  "used_in": [
+   "jp/laugh-float"
+  ],
+  "tags": [
+   "festival",
+   "wow"
+  ]
+ },
+ "vfx": {
+  "type": "fireworks",
+  "centre": [
+   0,
+   40,
+   -60
+  ],
+  "box": [
+   90,
+   18,
+   20
+  ],
+  "every": 9
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Shrine priest",
+  "names": {
+   "jp": "宮司さん",
+   "vn": ""
+  },
+  "look": "white robe, pale purple hakama, black eboshi cap, grey buzz cut",
+  "origin": "jp/laugh-float",
+  "used_in": [
+   "jp/laugh-float"
+  ],
+  "tags": [
+   "shrine",
+   "myth",
+   "adult"
+  ]
+ },
+ "priest": {
+  "skin": "#e2b493",
+  "hair": {
+   "style": "buzz",
+   "color": "#5a5a5e"
+  },
+  "face": {
+   "eyeColor": "#4a3a2a",
+   "brows": "#3a3a3a"
+  },
+  "accessories": [
+   {
+    "type": "eboshi",
+    "color": "#141416",
+    "color2": "#f4f2ea"
+   },
+   {
+    "type": "obi",
+    "color": "#8a6aa8",
+    "color2": "#f4f2ea"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f4f2ea"
+   },
+   "sleeves": {
+    "color": "#f4f2ea"
+   },
+   "legs": {
+    "color": "#8a6aa8",
+    "shoes": "#f4f2ea",
+    "sole": "#6a5a4a"
+   }
+  }
+ }
+}

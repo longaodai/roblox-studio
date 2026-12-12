@@ -1,0 +1,65 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Granny Bridgekeeper: combs rainbows out of her seven-coloured hair (keeper_white in the project = after the colours are stolen)",
+  "names": {
+   "jp": "",
+   "vn": "Bà Giữ Cầu"
+  },
+  "look": "",
+  "origin": "vn/rainbow-bridge",
+  "used_in": [
+   "vn/rainbow-bridge"
+  ],
+  "tags": [
+   "spirit",
+   "elder",
+   "sky"
+  ]
+ },
+ "bridgekeeper": {
+  "skin": "#e2b493",
+  "hair": {
+   "style": "bunUp",
+   "color": "#f2f0f8",
+   "accent": "#e2b13c"
+  },
+  "face": {
+   "eyeColor": "#6a4a3a",
+   "lashes": true,
+   "brows": "#b8b0a8"
+  },
+  "accessories": [
+   {
+    "type": "scarf",
+    "color": "#e8d8c0",
+    "color2": "#b0607a"
+   },
+   {
+    "type": "brooch",
+    "color": "#f2e6f0",
+    "color2": "#e2b13c"
+   },
+   {
+    "type": "rainbowHair",
+    "color": "#ffffff",
+    "color2": "#e2b13c"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#f4f0ff",
+    "trim": "#9a4ac8"
+   },
+   "sleeves": {
+    "color": "#f4f0ff"
+   },
+   "legs": {
+    "color": "#5a4048",
+    "shoes": "#2a2224",
+    "sole": "#4a3a3a"
+   }
+  }
+ }
+}

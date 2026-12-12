@@ -1,0 +1,87 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Rival (recurring)",
+  "names": {
+   "jp": "ブロック (Brock)",
+   "vn": "Bin"
+  },
+  "look": "Recurring cast: the rival. Black moulded hair (style molded) under a red cap worn backwards, red number-1 jersey.",
+  "origin": "jp/steam-mood",
+  "used_in": [
+   "jp/steam-mood",
+   "jp/worry-clouds",
+   "jp/liar-hair",
+   "jp/word-budget",
+   "jp/laugh-float",
+   "jp/shadow-out",
+   "jp/voice-butterfly",
+   "vn/shadow-ahead",
+   "vn/grandma-doors",
+   "vn/rain-cloud",
+   "vn/tied-bin",
+   "vn/health-bars",
+   "vn/sky-fish",
+   "vn/dream-market",
+   "vn/moon-train",
+   "vn/flying-books",
+   "vn/seed-houses",
+   "vn/hiccup-dragon",
+   "vn/rainbow-bridge",
+   "vn/lantern-forest",
+   "vn/singing-desert",
+   "vn/mirror-city",
+   "vn/snow-globe",
+   "vn/thunder-pets",
+   "vn/walking-islands",
+   "jp/paper-cranes",
+   "jp/square-bubbles",
+   "jp/kite-commute"
+  ],
+  "tags": [
+   "recurring"
+  ]
+ },
+ "rival": {
+  "skin": "#d8a47e",
+  "hair": {
+   "style": "molded",
+   "color": "#1a1820"
+  },
+  "face": {
+   "eyeColor": "#c0392b",
+   "brows": "#1c1a1e"
+  },
+  "accessories": [
+   {
+    "type": "capBack",
+    "color": "#c8302a",
+    "color2": "#f2c94a"
+   },
+   {
+    "type": "wristband",
+    "color": "#1c1a20",
+    "color2": "#1c1a20"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "jersey",
+    "color": "#c8302a",
+    "trim": "#f2c94a",
+    "number": "1"
+   },
+   "sleeves": {
+    "color": "#c8302a",
+    "length": 0.42,
+    "stripe": "#f2c94a"
+   },
+   "legs": {
+    "color": "#1f1f26",
+    "length": 0.62,
+    "shoes": "#c8302a",
+    "sole": "#f2f2f2"
+   }
+  }
+ }
+}

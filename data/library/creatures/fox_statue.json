@@ -1,0 +1,30 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Stone fox guardian statue (can wake)",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/laugh-float",
+  "origin_shot": "07_statue",
+  "used_in": [
+   "jp/laugh-float"
+  ],
+  "tags": [
+   "myth",
+   "shrine"
+  ]
+ },
+ "vfx": {
+  "type": "foxStatue",
+  "pos": [
+   5.5,
+   0,
+   -13
+  ],
+  "yaw": -30,
+  "rope": true
+ }
+}

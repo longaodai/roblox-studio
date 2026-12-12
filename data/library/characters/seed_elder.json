@@ -1,0 +1,59 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Seed-Bag Elder: gives every twelve-year-old the seed of their house; beard of roots",
+  "names": {
+   "jp": "",
+   "vn": "Ông Túi Hạt"
+  },
+  "look": "",
+  "origin": "vn/seed-houses",
+  "used_in": [
+   "vn/seed-houses"
+  ],
+  "tags": [
+   "spirit",
+   "elder",
+   "nature"
+  ]
+ },
+ "seed_elder": {
+  "skin": "#b88a5c",
+  "hair": {
+   "style": "rainHat",
+   "color": "#c8a050"
+  },
+  "face": {
+   "eyeColor": "#3a6a2a",
+   "brows": "#8a6a3a"
+  },
+  "accessories": [
+   {
+    "type": "beard",
+    "color": "#7a5a34",
+    "color2": "#5a8a3a"
+   },
+   {
+    "type": "scarf",
+    "color": "#6aa84a"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#7a8a3a",
+    "trim": "#c8a050"
+   },
+   "sleeves": {
+    "color": "#7a8a3a",
+    "cuff": "#c8a050"
+   },
+   "legs": {
+    "color": "#5a4a2a",
+    "length": 0.8,
+    "shoes": "#3a2a1a",
+    "sole": "#3a2a1a"
+   }
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "wall clock whose hands run backwards",
+  "names": {
+   "jp": "",
+   "vn": "Đồng Hồ Ngược"
+  },
+  "look": "",
+  "origin": "vn/mirror-city",
+  "origin_shot": "18_backwards",
+  "used_in": [
+   "vn/mirror-city"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "clock",
+  "pos": [
+   -4.5,
+   8,
+   -10
+  ],
+  "yaw": 30,
+  "r": 2.0,
+  "speed": -14
+ }
+}

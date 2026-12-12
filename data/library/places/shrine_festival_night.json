@@ -1,0 +1,101 @@
+{
+ "_meta": {
+  "kind": "place",
+  "role": "Shrine festival at night, stalls and lanterns",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/laugh-float",
+  "origin_shot": "25_night",
+  "used_in": [
+   "jp/laugh-float"
+  ],
+  "tags": [
+   "shrine",
+   "myth",
+   "night",
+   "festival"
+  ]
+ },
+ "shot": {
+  "set": "shrine",
+  "setParams": {
+   "stalls": true
+  },
+  "look": "NIGHT_EMBER",
+  "lookOverrides": {
+   "sky": {
+    "top": "#0a1238",
+    "horizon": "#3a3a6a",
+    "gradientHeight": 0.5,
+    "haze": "#4a4070",
+    "hazeHeight": 0.08,
+    "cloudLight": "#5a6090",
+    "cloudDark": "#1a1a3a",
+    "cloudCover": 0.3,
+    "cloudScale": 1.2,
+    "cloudSeed": 3
+   },
+   "fog": {
+    "color": "#2a2a4a",
+    "density": 0.0022
+   },
+   "post": {
+    "toneMapping": "none",
+    "exposure": 1.0,
+    "bloom": {
+     "strength": 0.38,
+     "radius": 0.7,
+     "threshold": 0.88
+    },
+    "ao": {
+     "radius": 1.2,
+     "intensity": 1
+    },
+    "grade": {
+     "saturation": 1.1,
+     "contrast": 1.02,
+     "lift": [
+      0,
+      0,
+      0.01
+     ],
+     "gain": [
+      1.0,
+      0.98,
+      1.02
+     ],
+     "gamma": 1,
+     "vignette": 0
+    }
+   },
+   "lights": {
+    "hemi": {
+     "sky": "#7a80c0",
+     "ground": "#3a2a2a",
+     "intensity": 1.5
+    },
+    "key": {
+     "color": "#ffd8b8",
+     "intensity": 2.4,
+     "from": [
+      0.4,
+      0.7,
+      0.7
+     ],
+     "shadow": true
+    }
+   }
+  },
+  "shadow": {
+   "focus": [
+    0,
+    0,
+    -8
+   ],
+   "extent": 60
+  }
+ }
+}

@@ -1,0 +1,572 @@
+[
+ {
+  "n": 1,
+  "id": "01_world",
+  "t": 0,
+  "dur": 0.93,
+  "line": "この 世界では",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 25 %"
+ },
+ {
+  "n": 2,
+  "id": "02_first",
+  "t": 0.93,
+  "dur": 1.2,
+  "line": "声が 蝶になる",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 3,
+  "id": "03_laugh",
+  "t": 2.13,
+  "dur": 1.67,
+  "line": "笑い 声は 黄色",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, whip-in, push-in 16 %"
+ },
+ {
+  "n": 4,
+  "id": "04_shout",
+  "t": 3.8,
+  "dur": 1.77,
+  "line": "怒鳴り 声は 赤",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 5,
+  "id": "05_confess",
+  "t": 5.57,
+  "dur": 1.73,
+  "line": "告白は ピンクの 蝶",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 6,
+  "id": "06_big",
+  "t": 7.3,
+  "dur": 2.07,
+  "line": "大きな 声ほど 大きな 蝶になる",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 7,
+  "id": "07_weird",
+  "t": 9.37,
+  "dur": 2.1,
+  "line": "でも 変なところがある",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, whip-in, push-in 29 %"
+ },
+ {
+  "n": 8,
+  "id": "08_kura",
+  "t": 11.47,
+  "dur": 3.5,
+  "line": "町はずれの 古い 蔵には 蝶が 一匹も 近づかない",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 9,
+  "id": "09_yuki",
+  "t": 14.97,
+  "dur": 1.63,
+  "line": "ぼくは ユキ 声が",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 10,
+  "id": "10_tiny",
+  "t": 16.6,
+  "dur": 1.23,
+  "line": "小さい",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 11,
+  "id": "11_fingertip",
+  "t": 17.83,
+  "dur": 2.9,
+  "line": "ぼくの 蝶は 灰色で 指先くらいしか ない",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 12,
+  "id": "12_crow",
+  "t": 20.73,
+  "dur": 2.37,
+  "line": "ブロックの 蝶は カラスくらい 大きい",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, whip-in, push-in 25 %"
+ },
+ {
+  "n": 13,
+  "id": "13_moth",
+  "t": 23.1,
+  "dur": 2.23,
+  "line": "ブロックは ぼくを 蛾と 呼ぶ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 14,
+  "id": "14_class",
+  "t": 25.33,
+  "dur": 1.4,
+  "line": "今は クラスじゅうが",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 15,
+  "id": "15_grandma",
+  "t": 26.73,
+  "dur": 1.9,
+  "line": "おばあちゃんは いつも 言う",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 16,
+  "id": "16_saying",
+  "t": 28.63,
+  "dur": 2.4,
+  "line": "小さい 蝶ほど 遠くまで 届く",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 17,
+  "id": "17_bias",
+  "t": 31.03,
+  "dur": 2.67,
+  "line": "声の 小さい 孫への ひいきだと 思ってた",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 18,
+  "id": "18_festival",
+  "t": 33.7,
+  "dur": 0.6,
+  "line": "そして",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 24 %"
+ },
+ {
+  "n": 19,
+  "id": "19_stalls",
+  "t": 34.3,
+  "dur": 1.2,
+  "line": "文化祭の 夜",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 20,
+  "id": "20_door",
+  "t": 35.5,
+  "dur": 1.67,
+  "line": "町はずれの 蔵の 扉が",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 21,
+  "id": "21_creak",
+  "t": 37.17,
+  "dur": 1.07,
+  "line": "ギイと 開いた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 5 %, shake"
+ },
+ {
+  "n": 22,
+  "id": "22_spider",
+  "t": 38.23,
+  "dur": 2.63,
+  "line": "出てきたのは 家ほどの 白い クモ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 11 %, shake"
+ },
+ {
+  "n": 23,
+  "id": "23_mask",
+  "t": 40.87,
+  "dur": 2,
+  "line": "顔には 白い 面",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 24,
+  "id": "24_princess",
+  "t": 42.87,
+  "dur": 0.9,
+  "line": "糸姫だ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 13 %"
+ },
+ {
+  "n": 25,
+  "id": "25_spin",
+  "t": 43.77,
+  "dur": 1.9,
+  "line": "糸姫は 町の 空いっぱいに",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 26,
+  "id": "26_web",
+  "t": 45.67,
+  "dur": 1.2,
+  "line": "銀の 巣を 張った",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 8 %"
+ },
+ {
+  "n": 27,
+  "id": "27_caught",
+  "t": 46.87,
+  "dur": 1,
+  "line": "飛んで いた 蝶が",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 28,
+  "id": "28_all",
+  "t": 47.87,
+  "dur": 1.77,
+  "line": "ひとつ 残らず 巣に かかった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 8 %"
+ },
+ {
+  "n": 29,
+  "id": "29_silent",
+  "t": 49.63,
+  "dur": 1.6,
+  "line": "町から 声が 消えた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 30,
+  "id": "30_brockshout",
+  "t": 51.23,
+  "dur": 1.7,
+  "line": "ブロックが 叫んだ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, whip-in, push-in 18 %"
+ },
+ {
+  "n": 31,
+  "id": "31_crowfly",
+  "t": 52.93,
+  "dur": 2.83,
+  "line": "カラスみたいな 蝶が まっすぐ 巣に 捕まった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 32,
+  "id": "32_aya",
+  "t": 55.77,
+  "dur": 2.6,
+  "line": "委員長の アヤが メガホンで 叫んだ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, whip-in, push-in 19 %"
+ },
+ {
+  "n": 33,
+  "id": "33_bigger",
+  "t": 58.37,
+  "dur": 2.83,
+  "line": "もっと 大きな 蝶が もっと 早く 捕まった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 34,
+  "id": "34_mayor",
+  "t": 61.2,
+  "dur": 3.17,
+  "line": "町長は マイクの 音量を 最大に した",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 35,
+  "id": "35_sag",
+  "t": 64.37,
+  "dur": 2.23,
+  "line": "巣が 少し 重くなっただけ だった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 36,
+  "id": "36_lookup",
+  "t": 66.6,
+  "dur": 1.83,
+  "line": "ぼくは 巣を 見上げた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 37,
+  "id": "37_holes",
+  "t": 68.43,
+  "dur": 1.57,
+  "line": "網の 目は 大きい",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 38,
+  "id": "38_realise",
+  "t": 70,
+  "dur": 1.2,
+  "line": "わかった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, whip-in, push-in 16 %"
+ },
+ {
+  "n": 39,
+  "id": "39_onlybig",
+  "t": 71.2,
+  "dur": 2.07,
+  "line": "捕まるのは 大きな 蝶だけ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 10 %"
+ },
+ {
+  "n": 40,
+  "id": "40_usual",
+  "t": 73.27,
+  "dur": 2.4,
+  "line": "ぼくは いつもの 声で 言った",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 41,
+  "id": "41_um",
+  "t": 75.67,
+  "dur": 0.6,
+  "line": "あの",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 42,
+  "id": "42_greyfly",
+  "t": 76.27,
+  "dur": 1.4,
+  "line": "灰色の 小さな 蝶が",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, push-in 7 %, rising"
+ },
+ {
+  "n": 43,
+  "id": "43_through",
+  "t": 77.67,
+  "dur": 1.67,
+  "line": "網の 目を するりと 抜けた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 44,
+  "id": "44_toher",
+  "t": 79.33,
+  "dur": 1.9,
+  "line": "まっすぐ 糸姫のところへ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 45,
+  "id": "45_more",
+  "t": 81.23,
+  "dur": 2.33,
+  "line": "ぼくは もう 少しだけ 言った",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 46,
+  "id": "46_alone",
+  "t": 83.57,
+  "dur": 1.67,
+  "line": "ずっと ひとりだったの",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 47,
+  "id": "47_reply",
+  "t": 85.23,
+  "dur": 4.27,
+  "line": "糸姫の 口から ぼくと 同じくらい 小さな 灰色の 蝶が 出てきた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 48,
+  "id": "48_lonely",
+  "t": 89.5,
+  "dur": 0.97,
+  "line": "さびしかった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 49,
+  "id": "49_undo",
+  "t": 90.47,
+  "dur": 1.2,
+  "line": "巣が ほどけた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 50,
+  "id": "50_burst",
+  "t": 91.67,
+  "dur": 1.43,
+  "line": "何千匹もの 蝶が",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 7 %"
+ },
+ {
+  "n": 51,
+  "id": "51_sky",
+  "t": 93.1,
+  "dur": 1.67,
+  "line": "いっせいに 空へ 飛び立った",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 52,
+  "id": "52_back",
+  "t": 94.77,
+  "dur": 1.77,
+  "line": "町じゅうに 声が 戻った",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 53,
+  "id": "53_decor",
+  "t": 96.53,
+  "dur": 3.23,
+  "line": "今 糸姫は 文化祭の 飾りの 係だ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 54,
+  "id": "54_pretty",
+  "t": 99.77,
+  "dur": 1.3,
+  "line": "糸が きれいだから",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 55,
+  "id": "55_nomoth",
+  "t": 101.07,
+  "dur": 2.47,
+  "line": "ブロックは もう ぼくを 蛾と 呼ばない",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 56,
+  "id": "56_lesson",
+  "t": 103.53,
+  "dur": 3,
+  "line": "最近は ぼくに 小声の 練習を 頼んでくる",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 57,
+  "id": "57_forconfess",
+  "t": 106.53,
+  "dur": 2,
+  "line": "告白用らしい",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ }
+]

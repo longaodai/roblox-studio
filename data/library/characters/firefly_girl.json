@@ -1,0 +1,64 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "keeper of the lantern forest, a firefly girl with wings",
+  "names": {
+   "jp": "",
+   "vn": "Cô Đom Đóm"
+  },
+  "look": "",
+  "origin": "vn/lantern-forest",
+  "used_in": [
+   "vn/lantern-forest"
+  ],
+  "tags": [
+   "spirit",
+   "forest",
+   "night"
+  ]
+ },
+ "firefly_girl": {
+  "skin": "#e8c49a",
+  "hair": {
+   "style": "twinTails",
+   "color": "#2a4a3a",
+   "accent": "#d8f060"
+  },
+  "face": {
+   "eyeColor": "#3a8a4a",
+   "lashes": true,
+   "brows": "#2a3a2a"
+  },
+  "accessories": [
+   {
+    "type": "wings",
+    "color": "#d8f8b0",
+    "color2": "#a8e070"
+   },
+   {
+    "type": "headband",
+    "color": "#e8ff8a"
+   },
+   {
+    "type": "necklace",
+    "color": "#e8ff8a",
+    "color2": "#c8e040"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#2f5a44",
+    "trim": "#e8ff8a"
+   },
+   "sleeves": {
+    "color": "#2f5a44"
+   },
+   "legs": {
+    "color": "#1f3a2c",
+    "shoes": "#e8ff8a",
+    "sole": "#a8c040"
+   }
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Giant nine-tailed fox spirit with blue fox-fire",
+  "names": {
+   "jp": "お狐さま",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/laugh-float",
+  "origin_shot": "32_fox",
+  "used_in": [
+   "jp/laugh-float"
+  ],
+  "tags": [
+   "myth",
+   "yokai",
+   "wow"
+  ]
+ },
+ "vfx": {
+  "type": "fox",
+  "pos": [
+   0,
+   0,
+   -12
+  ],
+  "size": 3.0,
+  "fire": true,
+  "eyes": -1,
+  "appear": 0
+ }
+}

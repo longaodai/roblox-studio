@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "steam-mood-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["remotion", "studio", "src/index.ts", "--props=projects/jp/steam-mood/final.json", "--port=3000", "--no-open"],
+      "port": 3000
+    }
+  ]
+}

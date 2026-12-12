@@ -1,0 +1,64 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "caravan leader of the singing desert, knows every note",
+  "names": {
+   "jp": "",
+   "vn": "Bà Gió"
+  },
+  "look": "",
+  "origin": "vn/singing-desert",
+  "used_in": [
+   "vn/singing-desert"
+  ],
+  "tags": [
+   "desert",
+   "elder",
+   "wind"
+  ]
+ },
+ "grandma_wind": {
+  "skin": "#c8946a",
+  "hair": {
+   "style": "longSoft",
+   "color": "#e8e4dc",
+   "accent": "#5ab0c8"
+  },
+  "face": {
+   "eyeColor": "#3a6a8a",
+   "lashes": true,
+   "brows": "#c8c0b0"
+  },
+  "accessories": [
+   {
+    "type": "scarf",
+    "color": "#e8d8b8",
+    "color2": "#5ab0c8"
+   },
+   {
+    "type": "hood",
+    "color": "#d8c49a"
+   },
+   {
+    "type": "necklace",
+    "color": "#7ae0f0",
+    "color2": "#3a9ab0"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#d8c49a",
+    "trim": "#5ab0c8"
+   },
+   "sleeves": {
+    "color": "#d8c49a"
+   },
+   "legs": {
+    "color": "#a8885a",
+    "shoes": "#5a4028",
+    "sole": "#3a2a1a"
+   }
+  }
+ }
+}

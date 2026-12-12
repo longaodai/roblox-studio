@@ -1,0 +1,292 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 4.73,
+  "line": "Ở thế giới này, đảo có chân. Mỗi mùa xuân, cả đàn đảo lội qua biển để đi tìm nắng.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 2,
+  "id": "02_herd",
+  "t": 4.73,
+  "dur": 2.07,
+  "line": "Đảo to đi trước, đảo nhỏ đi sau.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 3,
+  "id": "03_cargo",
+  "t": 6.8,
+  "dur": 3,
+  "line": "Nhà cửa, cây dừa, chuồng gà, tất cả đi theo.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 4,
+  "id": "04_mother",
+  "t": 9.8,
+  "dur": 6.17,
+  "line": "Đứng đầu đàn là Đảo Mẹ, to bằng cả thành phố. Trên vách đá của bà có hai con mắt, mỗi năm chỉ mở một lần.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 14 %, rising"
+ },
+ {
+  "n": 5,
+  "id": "05_name",
+  "t": 15.97,
+  "dur": 4.5,
+  "line": "Tớ là Đậu Hũ. Tớ đi chậm nhất thị trấn. Đi học muộn, đến hắt hơi cũng muộn.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 6,
+  "id": "06_last",
+  "t": 20.47,
+  "dur": 4.1,
+  "line": "Hòn đảo của tớ cũng vậy. Nó bé bằng cái sân, và năm nào cũng về cuối.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 14 %"
+ },
+ {
+  "n": 7,
+  "id": "07_bin",
+  "t": 24.57,
+  "dur": 4.37,
+  "line": "Bin sống trên đảo nhanh nhất. Năm nào cậu ấy cũng vẫy tay chào tớ từ đằng xa.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 8,
+  "id": "08_navigator",
+  "t": 28.93,
+  "dur": 5.6,
+  "line": "Ông Hoa Tiêu già cầm tấm bản đồ vẽ trên mai rùa. Ông bảo: năm nay, đường tắt đi qua Biển Mật.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 9,
+  "id": "09_rush",
+  "t": 34.53,
+  "dur": 4.67,
+  "line": "Biển Mật vàng óng, thơm như bánh mới nướng. Đảo nào cũng háo hức, chạy ào xuống.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 10,
+  "id": "10_stuck",
+  "t": 39.2,
+  "dur": 4.27,
+  "line": "Rồi từng hòn đảo một khựng lại. Chân chúng dính chặt. Càng giãy, chúng càng lún.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %, shake"
+ },
+ {
+  "n": 11,
+  "id": "11_bin_sink",
+  "t": 43.47,
+  "dur": 2.2,
+  "line": "Đảo của Bin lún tới tận mái nhà.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 11 %, shake"
+ },
+ {
+  "n": 12,
+  "id": "12_jelly",
+  "t": 45.67,
+  "dur": 5.23,
+  "line": "Biển Mật không phải là biển. Đó là lưng của Bà Sứa Mật, con sứa to nhất đại dương, đang ngủ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 10 %"
+ },
+ {
+  "n": 13,
+  "id": "13_tickle",
+  "t": 50.9,
+  "dur": 3.43,
+  "line": "Ai chạy trên lưng bà là bà thấy nhột. Và bà nhột thì bà dính.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 12 %"
+ },
+ {
+  "n": 14,
+  "id": "14_mother_eyes",
+  "t": 54.33,
+  "dur": 3.7,
+  "line": "Đảo Mẹ mở mắt. Đây là lần đầu tiên bà mở mắt hai lần trong một năm.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 14 %, shake"
+ },
+ {
+  "n": 15,
+  "id": "15_sunset",
+  "t": 58.03,
+  "dur": 3.83,
+  "line": "Bà thử bước, rồi cũng dính. Cả đàn mắc kẹt, mặt trời thì đang lặn.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 12 %"
+ },
+ {
+  "n": 16,
+  "id": "16_arrive",
+  "t": 61.87,
+  "dur": 3.07,
+  "line": "Rồi hòn đảo bé của tớ đến nơi. Muộn như mọi năm.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 17,
+  "id": "17_slow_steps",
+  "t": 64.93,
+  "dur": 4.3,
+  "line": "Nó bước lên Biển Mật. Thật chậm. Một bước. Rồi nghỉ. Rồi một bước nữa.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 18,
+  "id": "18_no_stick",
+  "t": 69.23,
+  "dur": 1.17,
+  "line": "Và nó không dính.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 19,
+  "id": "19_shout",
+  "t": 70.4,
+  "dur": 4.07,
+  "line": "Ông Hoa Tiêu hét lên: chậm thì không nhột. Tất cả đi theo nhịp của thằng bé kia.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 20,
+  "id": "20_lead",
+  "t": 74.47,
+  "dur": 4.7,
+  "line": "Thế là tớ đứng trên mỏm đá, làm thứ tớ giỏi nhất: đi thật chậm. Một bước. Nghỉ. Một bước.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 21,
+  "id": "21_follow",
+  "t": 79.17,
+  "dur": 3.27,
+  "line": "Cả đàn đảo nhấc chân theo tớ, từng chút, từng chút.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 10 %"
+ },
+ {
+  "n": 22,
+  "id": "22_snore",
+  "t": 82.43,
+  "dur": 5.03,
+  "line": "Bà Sứa Mật ngáy khò khò, không nhột tí nào. Đến nửa đêm, hòn đảo cuối cùng thoát ra.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "very wide, push-in 11 %"
+ },
+ {
+  "n": 23,
+  "id": "23_bubble",
+  "t": 87.47,
+  "dur": 3.3,
+  "line": "Bà Sứa Mật lật mình, nhả ra một bong bóng vàng, rồi ngủ tiếp.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 24,
+  "id": "24_first",
+  "t": 90.77,
+  "dur": 3.63,
+  "line": "Năm đó, lần đầu tiên, đảo của tớ về tới bờ nắng đầu tiên.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 25,
+  "id": "25_bin_honey",
+  "t": 94.4,
+  "dur": 2.17,
+  "line": "Bin về cuối, mặt dính đầy mật.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium"
+ },
+ {
+  "n": 26,
+  "id": "26_wink",
+  "t": 96.57,
+  "dur": 3.5,
+  "line": "Đảo Mẹ nhìn tớ, nháy mắt một cái. Lần thứ ba trong năm.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 27,
+  "id": "27_new_island",
+  "t": 100.07,
+  "dur": 5.93,
+  "line": "Mùa xuân năm nay, sau lưng đàn đảo có một hòn đảo mới đi theo. Nó nhỏ xíu, bé hơn cả đảo của tớ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 28,
+  "id": "28_slow_too",
+  "t": 106,
+  "dur": 1.6,
+  "line": "Và nó đi chậm y hệt tớ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 29,
+  "id": "29_question",
+  "t": 107.6,
+  "dur": 5.3,
+  "line": "Nếu cậu được sống trên một hòn đảo biết đi, cậu muốn nó đi tới đâu? Kể tớ nghe nhé!",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, whip-in, push-in 25 %"
+ }
+]

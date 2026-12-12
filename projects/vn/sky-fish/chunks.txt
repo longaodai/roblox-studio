@@ -1,0 +1,148 @@
+  0  L1     0.00  Ở thế giới này,
+  1  L1     0.84  cá không bơi
+  2  L1     1.54  dưới nước.
+  3  L1     2.07  Cá bơi trên trời.
+  4  L2     3.30  Mỗi sáng,
+  5  L2     3.79  cả thị trấn
+  6  L2     4.45  trèo lên mái nhà,
+  7  L2     5.37  thả dây câu
+  8  L2     6.03  ngược lên mây.
+  9  L3     7.08  Cá chuồn đỏ,
+ 10  L3     7.81  cá mây xanh,
+ 11  L3     8.54  có hôm cả
+ 12  L3     9.16  cá mặt trời.
+ 13  L4    10.19  Tớ là Đậu Hũ.
+ 14  L4    10.93  Và cả thị trấn,
+ 15  L4    11.75  chỉ có tớ
+ 16  L4    12.31  chưa câu được
+ 17  L4    13.05  con nào.
+ 18  L5    13.78  Vì dây câu
+ 19  L5    14.30  của tớ không
+ 20  L5    14.90  có lưỡi câu.
+ 21  L6    15.76  Tớ không nỡ.
+ 22  L6    16.41  Sáng nào tụi
+ 23  L6    17.11  cá cũng bơi
+ 24  L6    17.77  xuống chào tớ mà.
+ 25  L7    18.98  Bin thì một
+ 26  L7    19.66  buổi câu ba thùng.
+ 27  L7    20.65  Cậu ấy gọi
+ 28  L7    21.29  tớ là Đậu
+ 29  L7    21.88  Hũ câu gió.
+ 30  L8    22.81  Chỉ có ông
+ 31  L8    23.37  Câu Mây là
+ 32  L8    23.92  không cười tớ.
+ 33  L9    24.90  Ông kể,
+ 34  L9    25.29  trên tầng mây
+ 35  L9    26.03  cao nhất có
+ 36  L9    26.69  một con cá voi,
+ 37  L9    27.52  lưng chở cả
+ 38  L9    28.17  bầu trời.
+ 39  L10   28.95  Nó mà đau,
+ 40  L10   29.52  cá trên trời
+ 41  L10   30.21  sẽ rơi hết.
+ 42  L11   31.11  Tớ tưởng đó
+ 43  L11   31.62  chỉ là chuyện
+ 44  L11   32.20  cổ tích.
+ 45  L12   32.84  Cho đến sáng
+ 46  L12   33.59  hôm đó.
+ 47  L12   34.01  Cả thị trấn
+ 48  L12   34.70  bỗng tối sầm.
+ 49  L13   35.75  Một cái bóng
+ 50  L13   36.45  khổng lồ trôi
+ 51  L13   37.19  ngang qua.
+ 52  L13   37.71  Dài bằng mười
+ 53  L13   38.45  con phố.
+ 54  L14   39.19  Cá voi mây
+ 55  L14   39.68  có thật.
+ 56  L15   40.34  Cả thị trấn
+ 57  L15   41.10  hét lên:
+ 58  L15   41.61  con cá to
+ 59  L15   42.27  nhất lịch sử!
+ 60  L15   43.09  Và quăng dây lên.
+ 61  L16   44.46  Cả trăm sợi
+ 62  L16   45.14  dây quấn chặt
+ 63  L16   45.91  lấy nó.
+ 64  L16   46.32  Bin kéo mạnh nhất.
+ 65  L17   47.61  Cá voi kêu
+ 66  L17   48.22  lên một tiếng
+ 67  L17   48.96  thật buồn.
+ 68  L17   49.48  Và bầu trời
+ 69  L17   50.13  bắt đầu đổ xuống.
+ 70  L18   51.35  Cá rơi như mưa.
+ 71  L18   52.22  Mây rơi bẹp
+ 72  L18   52.91  trên mái nhà.
+ 73  L18   53.64  Mặt trời chao
+ 74  L18   54.42  đảo như sắp tắt.
+ 75  L19   55.64  Càng kéo,
+ 76  L19   56.20  dây càng siết,
+ 77  L19   57.06  trời càng tối.
+ 78  L20   58.22  Ông Câu Mây hét:
+ 79  L20   59.05  phải có người
+ 80  L20   59.76  lên gỡ dây!
+ 81  L20   60.33  Nhưng nó không
+ 82  L20   61.08  cho ai lại gần.
+ 83  L21   62.16  Nó chỉ tin
+ 84  L21   62.68  người chưa từng
+ 85  L21   63.38  làm đau một
+ 86  L21   63.94  con cá nào.
+ 87  L22   64.75  Cả thị trấn
+ 88  L22   65.33  quay lại nhìn tớ.
+ 89  L23   66.45  Lần đầu tiên,
+ 90  L23   67.07  cái tên Đậu
+ 91  L23   67.66  Hũ câu gió
+ 92  L23   68.21  nghe cũng không
+ 93  L23   68.95  tệ lắm.
+ 94  L24   69.60  Tớ thả sợi
+ 95  L24   70.12  dây không lưỡi
+ 96  L24   70.78  câu của mình
+ 97  L24   71.36  lên trời.
+ 98  L25   72.07  Tụi cá nhỏ
+ 99  L25   72.65  ngậm lấy đầu dây,
+100  L25   73.52  và kéo tớ
+101  L25   74.06  bay lên.
+102  L26   74.78  Tớ bay qua
+103  L26   75.45  cá rơi,
+104  L26   75.88  qua mây vỡ,
+105  L26   76.55  tới tận lưng
+106  L26   77.32  cá voi.
+107  L27   78.06  Mắt nó to
+108  L27   78.66  bằng cái cửa sổ.
+109  L27   79.58  Và nó đang khóc.
+110  L28   80.80  Tớ gỡ từng
+111  L28   81.56  sợi dây một.
+112  L28   82.38  Nó nằm im,
+113  L28   83.08  để tớ gỡ.
+114  L29   84.03  Sợi cuối cùng
+115  L29   84.75  vừa tuột ra,
+116  L29   85.39  cá voi cất
+117  L29   85.98  tiếng hát.
+118  L30   86.79  Tiếng hát kéo
+119  L30   87.53  cả bầu trời
+120  L30   88.19  trở lại.
+121  L30   88.62  Cá bơi ngược lên,
+122  L30   89.54  mây trôi về
+123  L30   90.20  chỗ cũ.
+124  L31   90.89  Mặt trời sáng lại,
+125  L31   91.81  còn sáng hơn
+126  L31   92.47  cả trước.
+127  L32   93.23  Cá voi thả
+128  L32   93.81  tớ xuống mái nhà,
+129  L32   94.68  kèm một chiếc
+130  L32   95.39  vảy phát sáng.
+131  L33   96.39  Giờ sáng nào
+132  L33   96.99  tớ cũng thả
+133  L33   97.55  dây không lưỡi
+134  L33   98.23  lên trời.
+135  L34   98.94  Không phải để
+136  L34   99.67  câu cá.
+137  L34  100.05  Mà để cá
+138  L34  100.56  voi biết đường
+139  L34  101.33  ghé chơi.
+140  L35  102.10  Còn Bin?
+141  L35  102.51  Bin đang lén
+142  L35  103.16  tháo lưỡi câu
+143  L35  103.86  của mình ra.
+144  L36  104.77  Cậu muốn câu
+145  L36  105.50  con cá gì?
+146  L36  106.10  Kể tớ nghe nhé!
+147 phrases from 437 syllables -> projects/vn/sky-fish/words.json

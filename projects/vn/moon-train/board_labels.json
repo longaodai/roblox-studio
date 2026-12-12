@@ -1,0 +1,372 @@
+[
+ {
+  "n": 1,
+  "id": "01_station_moon",
+  "t": 0,
+  "dur": 2.83,
+  "line": "Ở thế giới này, mặt trăng là một nhà ga. Mỗi đêm rằm,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 13 %, rising"
+ },
+ {
+  "n": 2,
+  "id": "02_train_down",
+  "t": 2.83,
+  "dur": 3.87,
+  "line": "một đoàn tàu bằng ánh trăng chạy xuống tận mái nhà, đón người có điều ước.",
+  "look": "NIGHT_EMBER",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 20 %"
+ },
+ {
+  "n": 3,
+  "id": "03_shout_law",
+  "t": 6.7,
+  "dur": 2.97,
+  "line": "Ai hét điều ước to nhất, tàu sẽ dừng trước nhà người đó.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 4,
+  "id": "04_name",
+  "t": 9.67,
+  "dur": 2.67,
+  "line": "Tớ là Đậu Hũ. Và giọng tớ nhỏ nhất thị trấn.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 5,
+  "id": "05_tiny_shout",
+  "t": 12.33,
+  "dur": 2.83,
+  "line": "Tớ hét hết sức, người đứng cạnh vẫn tưởng tớ đang thở.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 6,
+  "id": "06_never_stops",
+  "t": 15.17,
+  "dur": 2.8,
+  "line": "Mười hai đêm rằm rồi, tàu chưa từng dừng ở nhà tớ.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 7,
+  "id": "07_bin_birds",
+  "t": 17.97,
+  "dur": 2.2,
+  "line": "Bin thì hét to đến mức chim rơi khỏi cành.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %, shake"
+ },
+ {
+  "n": 8,
+  "id": "08_bin_rides",
+  "t": 20.17,
+  "dur": 2,
+  "line": "Năm nào cậu ấy cũng được đi tàu.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 9,
+  "id": "09_everyone",
+  "t": 22.17,
+  "dur": 3,
+  "line": "Đêm rằm năm nay, cả thị trấn lại trèo lên mái nhà mà hét.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 10,
+  "id": "10_brakes",
+  "t": 25.17,
+  "dur": 2.63,
+  "line": "Đoàn tàu lao xuống, rồi phanh gấp giữa trời.",
+  "look": "NIGHT_EMBER",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 14 %, shake"
+ },
+ {
+  "n": 11,
+  "id": "11_fading",
+  "t": 27.8,
+  "dur": 2.5,
+  "line": "Mặt trăng đang tắt dần, như ngọn đèn hết dầu.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 16 %"
+ },
+ {
+  "n": 12,
+  "id": "12_conductor",
+  "t": 30.3,
+  "dur": 3.57,
+  "line": "Từ toa cuối, một bác soát vé có cái đầu là chiếc đèn lồng bước ra.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 13,
+  "id": "13_grandma_moon",
+  "t": 33.87,
+  "dur": 1.53,
+  "line": "Bác kể: Bà Trăng đã ba trăm năm",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 14,
+  "id": "14_tired_moon",
+  "t": 35.4,
+  "dur": 2.8,
+  "line": "không ngủ được, vì đêm rằm nào cả thế giới cũng hét.",
+  "look": "NIGHT_EMBER",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 23 %"
+ },
+ {
+  "n": 15,
+  "id": "15_forever",
+  "t": 38.2,
+  "dur": 2.53,
+  "line": "Nếu bà kiệt sức, mặt trăng sẽ tắt mãi mãi.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 16,
+  "id": "16_lullaby_job",
+  "t": 40.73,
+  "dur": 4.27,
+  "line": "Bác cần một người lên ga trăng hát ru cho bà ngủ. Nhưng phải hát thật nhỏ.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 17,
+  "id": "17_push_bin",
+  "t": 45,
+  "dur": 2.23,
+  "line": "Cả thị trấn đẩy Bin ra. Bin hắng giọng,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 18,
+  "id": "18_bin_sings",
+  "t": 47.23,
+  "dur": 2.17,
+  "line": "và hát. Ba con chim rơi khỏi cành.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %, shake"
+ },
+ {
+  "n": 19,
+  "id": "19_half_dark",
+  "t": 49.4,
+  "dur": 1.8,
+  "line": "Mặt trăng tối thêm một nửa.",
+  "look": "NIGHT_EMBER",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 23 %, shake"
+ },
+ {
+  "n": 20,
+  "id": "20_you",
+  "t": 51.2,
+  "dur": 4.27,
+  "line": "Bác soát vé quay sang tớ. Cậu, người có giọng nhỏ nhất. Lên tàu đi.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 21,
+  "id": "21_on_board",
+  "t": 55.47,
+  "dur": 2.3,
+  "line": "Lần đầu tiên trong đời, tớ được lên tàu.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 22,
+  "id": "22_ride_up",
+  "t": 57.77,
+  "dur": 1.3,
+  "line": "Đoàn tàu chạy ngược lên trời,",
+  "look": "NIGHT_EMBER",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 14 %, rising"
+ },
+ {
+  "n": 23,
+  "id": "23_chimes",
+  "t": 59.07,
+  "dur": 2.57,
+  "line": "qua những ngôi sao treo lủng lẳng như chuông gió.",
+  "look": "NIGHT_EMBER",
+  "set": "aerialKingdoms",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 24,
+  "id": "24_station",
+  "t": 61.63,
+  "dur": 1.8,
+  "line": "Ga trăng trắng xóa và im phăng phắc.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 25,
+  "id": "25_tiptoe",
+  "t": 63.43,
+  "dur": 2.23,
+  "line": "Tụi thỏ gác ga đi bằng đầu ngón chân.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 26,
+  "id": "26_grandma",
+  "t": 65.67,
+  "dur": 2.2,
+  "line": "Giữa ga là Bà Trăng, to bằng cả quả đồi,",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 27,
+  "id": "27_eyes",
+  "t": 67.87,
+  "dur": 1.97,
+  "line": "mắt thâm quầng như hai cái hố.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 28,
+  "id": "28_sing",
+  "t": 69.83,
+  "dur": 2.97,
+  "line": "Tớ ngồi xuống cạnh tai bà, và hát. Nhỏ xíu.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 29,
+  "id": "29_mom_song",
+  "t": 72.8,
+  "dur": 2,
+  "line": "Bài ru mẹ vẫn hát cho tớ hồi bé.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 30,
+  "id": "30_closing",
+  "t": 74.8,
+  "dur": 3.5,
+  "line": "Mắt bà khép lại từng chút một. Mặt trăng sáng lên từng chút một.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 31,
+  "id": "31_snore",
+  "t": 78.3,
+  "dur": 4.6,
+  "line": "Rồi Bà Trăng ngáy một tiếng. Cả bầu trời rung lên, và mặt trăng sáng rực như ban ngày.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 13 %, shake"
+ },
+ {
+  "n": 32,
+  "id": "32_bright_town",
+  "t": 82.9,
+  "dur": 3.27,
+  "line": "Dưới kia, cả thị trấn ngước nhìn lên, im lặng lần đầu tiên.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 13 %, rising"
+ },
+ {
+  "n": 33,
+  "id": "33_whisper",
+  "t": 86.17,
+  "dur": 3.77,
+  "line": "Từ hôm đó, đêm rằm không ai hét nữa. Người ta thì thầm điều ước.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 34,
+  "id": "34_every_roof",
+  "t": 89.93,
+  "dur": 1.9,
+  "line": "Và đoàn tàu dừng ở mọi mái nhà.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 35,
+  "id": "35_ticket",
+  "t": 91.83,
+  "dur": 3.3,
+  "line": "Còn tớ được phát một tấm vé vàng, ghi: nhân viên hát ru.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 36,
+  "id": "36_bin_whisper",
+  "t": 95.13,
+  "dur": 3.23,
+  "line": "Bin thì đang tập nói thì thầm. Nghe như con gấu bị cảm.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 37,
+  "id": "37_question",
+  "t": 98.37,
+  "dur": 4.8,
+  "line": "Nếu đi tàu lên trăng, cậu sẽ thì thầm điều ước gì? Kể tớ nghe nhé!",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 29 %"
+ }
+]

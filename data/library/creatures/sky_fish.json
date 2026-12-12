@@ -1,0 +1,46 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Fish that swim in the sky (vfx skyFish: school / stream / fall / gather)",
+  "names": {
+   "jp": "",
+   "vn": "Cá trời"
+  },
+  "look": "",
+  "origin": "vn/sky-fish",
+  "origin_shot": "02_sky_full",
+  "used_in": [
+   "vn/sky-fish"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "skyFish",
+  "mode": "stream",
+  "centre": [
+   0,
+   34,
+   -30
+  ],
+  "colors": [
+   "#ff6a3c",
+   "#ffd24a",
+   "#4ac8ff",
+   "#ff5a8a",
+   "#7aff9a",
+   "#b08aff",
+   "#ff9a5a"
+  ],
+  "count": 60,
+  "yaw": 95,
+  "box": [
+   70,
+   18,
+   40
+  ],
+  "size": [
+   1.2,
+   2.4
+  ]
+ }
+}

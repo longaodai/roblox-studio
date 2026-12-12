@@ -1,0 +1,57 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "conductor of the moonlight train; head is a glowing paper lantern",
+  "names": {
+   "jp": "",
+   "vn": "Bác Soát Vé Đèn Lồng"
+  },
+  "look": "",
+  "origin": "vn/moon-train",
+  "used_in": [
+   "vn/moon-train"
+  ],
+  "tags": [
+   "moon",
+   "train",
+   "spirit"
+  ]
+ },
+ "lantern_conductor": {
+  "skin": "#e0b48a",
+  "hair": {
+   "style": "bald",
+   "color": "#2a1a14"
+  },
+  "face": {
+   "eyeColor": "#3a2a1a"
+  },
+  "accessories": [
+   {
+    "type": "lanternHead",
+    "color": "#ffb24a",
+    "color2": "#2a1a3a"
+   },
+   {
+    "type": "badge",
+    "color": "#e2b13c"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#2a2f5a",
+    "trim": "#e2b13c"
+   },
+   "sleeves": {
+    "color": "#2a2f5a",
+    "cuff": "#e2b13c"
+   },
+   "legs": {
+    "color": "#22264a",
+    "shoes": "#14141c",
+    "sole": "#14141c"
+   }
+  }
+ }
+}

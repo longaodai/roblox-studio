@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "giant hermit crab that sleeps on the sea plug; spiral, square or no shell",
+  "names": {
+   "jp": "栓のヤドカリ",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/square-bubbles",
+  "origin_shot": "12_plug",
+  "used_in": [
+   "jp/square-bubbles"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "hermitCrab",
+  "pos": [
+   34,
+   -62
+  ],
+  "size": 1.6,
+  "yaw": -40,
+  "sleep": true
+ }
+}

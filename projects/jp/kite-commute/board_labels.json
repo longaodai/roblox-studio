@@ -1,0 +1,412 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 1.87,
+  "line": "この 世界では みんな 凧に 乗って",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 2,
+  "id": "02_flock",
+  "t": 1.87,
+  "dur": 1.03,
+  "line": "空を 通う",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 16 %"
+ },
+ {
+  "n": 3,
+  "id": "03_fuu",
+  "t": 2.9,
+  "dur": 2.47,
+  "line": "朝になると 風の 神さまの フウじいが",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 4,
+  "id": "04_bag",
+  "t": 5.37,
+  "dur": 1.77,
+  "line": "大きな 袋から 風を 出す",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 5,
+  "id": "05_kids",
+  "t": 7.13,
+  "dur": 2.27,
+  "line": "子どもは 小さい 凧で 学校へ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 6,
+  "id": "06_granny",
+  "t": 9.4,
+  "dur": 2.8,
+  "line": "おばあちゃんは ざぶとんみたいな 凧で 買い物へ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, pan/whip"
+ },
+ {
+  "n": 7,
+  "id": "07_postman",
+  "t": 12.2,
+  "dur": 3.07,
+  "line": "郵便屋さんは 竜の 凧で 町じゅうを 飛ぶ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 8,
+  "id": "08_jam",
+  "t": 15.27,
+  "dur": 2.4,
+  "line": "朝は 糸が からまって 渋滞する",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 9,
+  "id": "09_name",
+  "t": 17.67,
+  "dur": 2.53,
+  "line": "ぼくは ユキ ぼくの 凧は うしろ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 10,
+  "id": "10_backwards",
+  "t": 20.2,
+  "dur": 0.93,
+  "line": "向きに 飛ぶ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 11,
+  "id": "11_arrive",
+  "t": 21.13,
+  "dur": 2.93,
+  "line": "だから 毎朝 うしろ 向きで 学校に 着く",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 12,
+  "id": "12_never",
+  "t": 24.07,
+  "dur": 1.43,
+  "line": "前を 見たことがない",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 13,
+  "id": "13_eagle",
+  "t": 25.5,
+  "dur": 3.3,
+  "line": "ブロックの 凧は ワシの 形で 町で いちばん 速い",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 14,
+  "id": "14_hayate",
+  "t": 28.8,
+  "dur": 3.93,
+  "line": "凧職人の ハヤテさんは ぼくの 凧を 見るたびに 目を そらす",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 15,
+  "id": "15_tail",
+  "t": 32.73,
+  "dur": 2.47,
+  "line": "しっぽを 前に つけたのは ハヤテさんだ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 16,
+  "id": "16_festival",
+  "t": 35.2,
+  "dur": 1.7,
+  "line": "そして 凧祭りの 日",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 24 %"
+ },
+ {
+  "n": 17,
+  "id": "17_sneeze",
+  "t": 36.9,
+  "dur": 1.7,
+  "line": "フウじいが くしゃみを した",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, push-in 3 %, shake"
+ },
+ {
+  "n": 18,
+  "id": "18_rip",
+  "t": 38.6,
+  "dur": 2.1,
+  "line": "風の 袋が びりっと やぶれた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 19,
+  "id": "19_burst",
+  "t": 40.7,
+  "dur": 2.5,
+  "line": "一年ぶんの 風が いっぺんに 飛びだした",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 12 %, shake"
+ },
+ {
+  "n": 20,
+  "id": "20_twister",
+  "t": 43.2,
+  "dur": 3.47,
+  "line": "風は 空の 上で ぐるぐる 回って 巨大な 竜巻に なった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 11 %"
+ },
+ {
+  "n": 21,
+  "id": "21_pulled",
+  "t": 46.67,
+  "dur": 3.07,
+  "line": "町じゅうの 凧が 竜巻のほうへ 引っぱられていく",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 10 %"
+ },
+ {
+  "n": 22,
+  "id": "22_brock_sucked",
+  "t": 49.73,
+  "dur": 2.8,
+  "line": "ブロックの ワシの 凧が まっさきに 吸いこまれた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 23,
+  "id": "23_others",
+  "t": 52.53,
+  "dur": 2.93,
+  "line": "郵便屋さんの 竜の 凧も ハヤテさんの 凧も",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 10 %"
+ },
+ {
+  "n": 24,
+  "id": "24_panic",
+  "t": 55.47,
+  "dur": 3.9,
+  "line": "フウじいは やぶれた 袋を かかえて 雲の 上で おろおろしていた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 25,
+  "id": "25_tie_or",
+  "t": 59.37,
+  "dur": 2.7,
+  "line": "袋の 口を しばらないと 風は 止まらない",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 26,
+  "id": "26_cant",
+  "t": 62.07,
+  "dur": 2.4,
+  "line": "でも だれも 風に さからって 飛べない",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 14 %, shake"
+ },
+ {
+  "n": 27,
+  "id": "27_away",
+  "t": 64.47,
+  "dur": 3.23,
+  "line": "ぼくの 凧だけが ゆっくりと 竜巻から 離れていった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 28,
+  "id": "28_rule",
+  "t": 67.7,
+  "dur": 2.5,
+  "line": "うしろ 向きの 凧は 風と 反対に 飛ぶ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 29,
+  "id": "29_into_wind",
+  "t": 70.2,
+  "dur": 3.1,
+  "line": "ぼくは 風のくる 方へ まっすぐ 飛んだ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 30,
+  "id": "30_that_is",
+  "t": 73.3,
+  "dur": 1.57,
+  "line": "つまり うしろ 向きに",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 31,
+  "id": "31_cloud_seen",
+  "t": 74.87,
+  "dur": 1.47,
+  "line": "フウじいの 雲が 見えた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 32,
+  "id": "32_tie",
+  "t": 76.33,
+  "dur": 3.73,
+  "line": "ぼくは 凧の 糸を ほどいて 袋の 口を ぐるぐるしばった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 33,
+  "id": "33_undo",
+  "t": 80.07,
+  "dur": 1.5,
+  "line": "竜巻が ほどけた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 10 %"
+ },
+ {
+  "n": 34,
+  "id": "34_float_back",
+  "t": 81.57,
+  "dur": 2.83,
+  "line": "ばらばらの 凧が ゆっくりと 空に うかびなおした",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 16 %"
+ },
+ {
+  "n": 35,
+  "id": "35_roof",
+  "t": 84.4,
+  "dur": 3.77,
+  "line": "ブロックは ワシの 凧ごと ぼくの 家の 屋根に ひっかかっていた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 36,
+  "id": "36_thanks",
+  "t": 88.17,
+  "dur": 2.07,
+  "line": "フウじいは ぼくに お礼を くれた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 37,
+  "id": "37_one_day",
+  "t": 90.23,
+  "dur": 2.97,
+  "line": "一年に 一日だけ 風が うしろ 向きに ふく 日",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 38,
+  "id": "38_brock_back",
+  "t": 93.2,
+  "dur": 3.07,
+  "line": "今 その 日だけは 町じゅうが うしろ 向きに 飛ぶ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 39,
+  "id": "39_forward",
+  "t": 96.27,
+  "dur": 1.8,
+  "line": "ぼくだけが 前を 向いて 飛ぶ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 40,
+  "id": "40_school",
+  "t": 98.07,
+  "dur": 2.03,
+  "line": "初めて 見た 学校は 思っていたより",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 41,
+  "id": "41_small",
+  "t": 100.1,
+  "dur": 1.8,
+  "line": "小さかった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, whip-in, push-in 7 %"
+ }
+]

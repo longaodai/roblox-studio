@@ -1,0 +1,26 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Grandma Moon: the moon with a sleepy face; fades when tired, snores the sky bright",
+  "names": {
+   "jp": "",
+   "vn": "Bà Trăng"
+  },
+  "look": "",
+  "origin": "vn/moon-train",
+  "origin_shot": "01_station_moon",
+  "used_in": [
+   "vn/moon-train"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "moonFace",
+  "pos": [
+   0,
+   52,
+   -170
+  ],
+  "size": 28
+ }
+}

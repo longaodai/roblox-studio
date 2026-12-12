@@ -1,0 +1,55 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Shrine maiden, classmate (shrine stories)",
+  "names": {
+   "jp": "ミコト",
+   "vn": ""
+  },
+  "look": "miko: white top with red cuffs, red hakama, long black hair",
+  "origin": "jp/laugh-float",
+  "used_in": [
+   "jp/laugh-float"
+  ],
+  "tags": [
+   "shrine",
+   "myth",
+   "classmate"
+  ]
+ },
+ "mikoto": {
+  "skin": "#f2d2b6",
+  "hair": {
+   "style": "longSoft",
+   "color": "#1c1418"
+  },
+  "face": {
+   "eyeColor": "#5a2a2a",
+   "lashes": true,
+   "brows": "#2a1a1a"
+  },
+  "accessories": [
+   {
+    "type": "obi",
+    "color": "#c8202a",
+    "color2": "#f8f6f2"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f8f6f2",
+    "yoke": "#f8f6f2"
+   },
+   "sleeves": {
+    "color": "#f8f6f2",
+    "cuff": "#c8202a"
+   },
+   "legs": {
+    "color": "#c8202a",
+    "shoes": "#f6f4ee",
+    "sole": "#8a6a48"
+   }
+  }
+ }
+}

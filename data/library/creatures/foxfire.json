@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Floating blue fox-fire (kitsune-bi)",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/laugh-float",
+  "origin_shot": "35_yukiblue",
+  "used_in": [
+   "jp/laugh-float"
+  ],
+  "tags": [
+   "magic",
+   "particles"
+  ]
+ },
+ "vfx": {
+  "type": "flame",
+  "pos": [
+   3.5,
+   6,
+   3
+  ],
+  "size": 0.6,
+  "palette": "fox",
+  "gain": 1.0,
+  "light": 4
+ }
+}

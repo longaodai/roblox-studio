@@ -1,0 +1,912 @@
+[
+ {
+  "n": 1,
+  "id": "01_world",
+  "t": 0,
+  "dur": 0.93,
+  "line": "この 世界では",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 28 %"
+ },
+ {
+  "n": 2,
+  "id": "02_pipup",
+  "t": 0.93,
+  "dur": 1.33,
+  "line": "笑うと 体が 浮く",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, whip-in, push-in 19 %"
+ },
+ {
+  "n": 3,
+  "id": "03_giggle",
+  "t": 2.27,
+  "dur": 1.93,
+  "line": "くすっと 笑えば 5センチ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 4,
+  "id": "04_roar",
+  "t": 4.2,
+  "dur": 0.9,
+  "line": "大笑いなら",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, pan/whip, rising"
+ },
+ {
+  "n": 5,
+  "id": "05_roof",
+  "t": 5.1,
+  "dur": 0.9,
+  "line": "屋根の 上",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 6,
+  "id": "06_shrine",
+  "t": 6,
+  "dur": 0.63,
+  "line": "神社の 石の",
+  "look": "DAY_SUN",
+  "set": "shrine",
+  "camera": "wide, push-in 25 %, rising"
+ },
+ {
+  "n": 7,
+  "id": "07_statue",
+  "t": 6.63,
+  "dur": 1.5,
+  "line": "キツネが 百年前に くれた",
+  "look": "DAY_SUN",
+  "set": "shrine",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 8,
+  "id": "08_blessing",
+  "t": 8.13,
+  "dur": 0.73,
+  "line": "力だ",
+  "look": "DAY_SUN",
+  "set": "shrine",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 9,
+  "id": "09_weird",
+  "t": 8.87,
+  "dur": 2,
+  "line": "でも 変なところがある",
+  "look": "DAY_SUN",
+  "set": "shrine",
+  "camera": "medium, whip-in, push-in 29 %"
+ },
+ {
+  "n": 10,
+  "id": "10_rope",
+  "t": 10.87,
+  "dur": 2.1,
+  "line": "キツネの 首には 赤い 縄",
+  "look": "DAY_SUN",
+  "set": "shrine",
+  "camera": "close-up, push-in 11 %"
+ },
+ {
+  "n": 11,
+  "id": "11_shrug",
+  "t": 12.97,
+  "dur": 1.5,
+  "line": "理由は 誰も 知らない",
+  "look": "DAY_SUN",
+  "set": "shrine",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 12,
+  "id": "12_yuki",
+  "t": 14.47,
+  "dur": 2.6,
+  "line": "ぼくは ユキ 笑わない",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, whip-in, push-in 32 %"
+ },
+ {
+  "n": 13,
+  "id": "13_feet",
+  "t": 17.07,
+  "dur": 1.43,
+  "line": "一度も 浮いたことがない",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 14,
+  "id": "14_brockceil",
+  "t": 18.5,
+  "dur": 2.37,
+  "line": "ブロックは ぼくを 石と 呼ぶ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 15,
+  "id": "15_class",
+  "t": 20.87,
+  "dur": 1.37,
+  "line": "今は 学校じゅうが",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 16,
+  "id": "16_mikoto",
+  "t": 22.23,
+  "dur": 2.93,
+  "line": "神社の 娘の ミコトは なんでも 笑う",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, whip-in, push-in 20 %"
+ },
+ {
+  "n": 17,
+  "id": "17_myface",
+  "t": 25.17,
+  "dur": 0.83,
+  "line": "特に ぼくの",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 18,
+  "id": "18_mikotoup",
+  "t": 26,
+  "dur": 0.87,
+  "line": "顔を 見て",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 19,
+  "id": "19_pipstring",
+  "t": 26.87,
+  "dur": 1.73,
+  "line": "妹の ピップは 笑いすぎて",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 20,
+  "id": "20_momstring",
+  "t": 28.6,
+  "dur": 1.57,
+  "line": "ママに ひもでつなが れている",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 21,
+  "id": "21_grandma",
+  "t": 30.17,
+  "dur": 1.87,
+  "line": "おばあちゃんは いつも 言う",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 22,
+  "id": "22_saying",
+  "t": 32.03,
+  "dur": 1.37,
+  "line": "笑わない 子は キツネに",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 23,
+  "id": "23_glint",
+  "t": 33.4,
+  "dur": 0.87,
+  "line": "化か されない",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium"
+ },
+ {
+  "n": 24,
+  "id": "24_joke",
+  "t": 34.27,
+  "dur": 1.73,
+  "line": "ぼくへの 冗談だと 思ってた",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 25,
+  "id": "25_night",
+  "t": 36,
+  "dur": 0.5,
+  "line": "そして",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 26,
+  "id": "26_fest",
+  "t": 36.5,
+  "dur": 1.17,
+  "line": "秋祭りの 夜",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 27,
+  "id": "27_stream",
+  "t": 37.67,
+  "dur": 1.63,
+  "line": "ブロックの 配信",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, whip-in, push-in 34 %"
+ },
+ {
+  "n": 28,
+  "id": "28_likes",
+  "t": 39.3,
+  "dur": 1.83,
+  "line": "一万いいねで 縄を 切る",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 29,
+  "id": "29_counter",
+  "t": 41.13,
+  "dur": 1.47,
+  "line": "一万いいね",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "close-up"
+ },
+ {
+  "n": 30,
+  "id": "30_snip",
+  "t": 42.6,
+  "dur": 0.67,
+  "line": "チョキン",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "close-up, push-in 12 %, shake"
+ },
+ {
+  "n": 31,
+  "id": "31_eyes",
+  "t": 43.27,
+  "dur": 1.4,
+  "line": "石の 目が 青く 光り",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 32,
+  "id": "32_fox",
+  "t": 44.67,
+  "dur": 0.87,
+  "line": "バスほどの キツネが",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "wide, push-in 11 %, shake"
+ },
+ {
+  "n": 33,
+  "id": "33_brockshock",
+  "t": 45.53,
+  "dur": 1.17,
+  "line": "出てきた",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium"
+ },
+ {
+  "n": 34,
+  "id": "34_tails",
+  "t": 46.7,
+  "dur": 1,
+  "line": "九本のしっぽに",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "wide, push-in 18 %"
+ },
+ {
+  "n": 35,
+  "id": "35_yukiblue",
+  "t": 47.7,
+  "dur": 0.8,
+  "line": "青い 火",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 3 %"
+ },
+ {
+  "n": 36,
+  "id": "36_speaks",
+  "t": 48.5,
+  "dur": 1.37,
+  "line": "百年ぶりだ",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 37,
+  "id": "37_wink",
+  "t": 49.87,
+  "dur": 1.1,
+  "line": "さあ 笑え",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 38,
+  "id": "38_lanterns",
+  "t": 50.97,
+  "dur": 0.77,
+  "line": "ちょうちんは 踊る",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 39,
+  "id": "39_tanuki",
+  "t": 51.73,
+  "dur": 0.77,
+  "line": "タヌキに",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 40,
+  "id": "40_fireworks",
+  "t": 52.5,
+  "dur": 0.4,
+  "line": "花火は",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "very wide, push-in 13 %, rising"
+ },
+ {
+  "n": 41,
+  "id": "41_pun",
+  "t": 52.9,
+  "dur": 1.3,
+  "line": "ギャグの 文字に なった",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 42,
+  "id": "42_laughall",
+  "t": 54.2,
+  "dur": 1.2,
+  "line": "祭りじゅうが 笑って",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 43,
+  "id": "43_liftoff",
+  "t": 55.4,
+  "dur": 1,
+  "line": "浮いた",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "wide, pan/whip, rising"
+ },
+ {
+  "n": 44,
+  "id": "44_mompip",
+  "t": 56.4,
+  "dur": 1.63,
+  "line": "ピップのひもを 握った ママも",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium"
+ },
+ {
+  "n": 45,
+  "id": "45_sky",
+  "t": 58.03,
+  "dur": 0.67,
+  "line": "空へ",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 46,
+  "id": "46_police",
+  "t": 58.7,
+  "dur": 0.9,
+  "line": "おまわりさんも",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 47,
+  "id": "47_fireman",
+  "t": 59.6,
+  "dur": 0.87,
+  "line": "消防士も",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 48,
+  "id": "48_priest",
+  "t": 60.47,
+  "dur": 1.37,
+  "line": "宮司さんも 笑わされて",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 49,
+  "id": "49_allup",
+  "t": 61.83,
+  "dur": 0.63,
+  "line": "浮いた",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 50,
+  "id": "50_shout",
+  "t": 62.47,
+  "dur": 2,
+  "line": "ミコトが 空から 叫んだ",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 51,
+  "id": "51_bell",
+  "t": 64.47,
+  "dur": 1.1,
+  "line": "鈴を 三回",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium"
+ },
+ {
+  "n": 52,
+  "id": "52_realise",
+  "t": 65.57,
+  "dur": 2.1,
+  "line": "わかった 笑わない 子は",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 53,
+  "id": "53_grandmaecho",
+  "t": 67.67,
+  "dur": 1.33,
+  "line": "化か されない",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 54,
+  "id": "54_resolve",
+  "t": 69,
+  "dur": 1.43,
+  "line": "冗談じゃなかっ たんだ",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, whip-in, push-in 16 %"
+ },
+ {
+  "n": 55,
+  "id": "55_steps",
+  "t": 70.43,
+  "dur": 0.8,
+  "line": "ぼくは 百段の",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 56,
+  "id": "56_climb",
+  "t": 71.23,
+  "dur": 1.17,
+  "line": "石段を のぼった",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium"
+ },
+ {
+  "n": 57,
+  "id": "57_dragonup",
+  "t": 72.4,
+  "dur": 1.17,
+  "line": "キツネは 青い 炎の",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "wide, push-in 13 %, shake"
+ },
+ {
+  "n": 58,
+  "id": "58_charge",
+  "t": 73.57,
+  "dur": 1.37,
+  "line": "竜に なった",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 8 %, shake"
+ },
+ {
+  "n": 59,
+  "id": "59_through",
+  "t": 74.93,
+  "dur": 1.73,
+  "line": "ぼくは 通り抜けた",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 60,
+  "id": "60_onlylight",
+  "t": 76.67,
+  "dur": 1.03,
+  "line": "ただの 光だ",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 61,
+  "id": "61_fakegran",
+  "t": 77.7,
+  "dur": 1.53,
+  "line": "次は おばあちゃん",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, whip-in, push-in 14 %"
+ },
+ {
+  "n": 62,
+  "id": "62_glasses",
+  "t": 79.23,
+  "dur": 1.53,
+  "line": "メガネ 忘れてるよ",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 63,
+  "id": "63_smaller",
+  "t": 80.77,
+  "dur": 1.23,
+  "line": "化か すたびに キツネは",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 64,
+  "id": "64_shrink",
+  "t": 82,
+  "dur": 1.07,
+  "line": "小さくなった",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 65,
+  "id": "65_ring1",
+  "t": 83.07,
+  "dur": 1.03,
+  "line": "カラン",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 66,
+  "id": "66_ring2",
+  "t": 84.1,
+  "dur": 1.07,
+  "line": "カラン",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "close-up"
+ },
+ {
+  "n": 67,
+  "id": "67_ring3",
+  "t": 85.17,
+  "dur": 0.6,
+  "line": "カラン",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 10 %, shake"
+ },
+ {
+  "n": 68,
+  "id": "68_fireout",
+  "t": 85.77,
+  "dur": 0.9,
+  "line": "青い 火が 消え",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 69,
+  "id": "69_cat",
+  "t": 86.67,
+  "dur": 1.63,
+  "line": "キツネは 猫くらいに なった",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "close-up"
+ },
+ {
+  "n": 70,
+  "id": "70_stop",
+  "t": 88.3,
+  "dur": 0.97,
+  "line": "術が とけて",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 71,
+  "id": "71_faces",
+  "t": 89.27,
+  "dur": 1.67,
+  "line": "空の 上の 笑いが 止まった",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 72,
+  "id": "72_fall",
+  "t": 90.93,
+  "dur": 1.17,
+  "line": "そして 落ちた",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "wide, shake"
+ },
+ {
+  "n": 73,
+  "id": "73_brockfall",
+  "t": 92.1,
+  "dur": 1.07,
+  "line": "ゆっくり 落ちるには",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 74,
+  "id": "74_think",
+  "t": 93.17,
+  "dur": 1.4,
+  "line": "くすっと 笑うしかない",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, whip-in, push-in 32 %"
+ },
+ {
+  "n": 75,
+  "id": "75_mic",
+  "t": 94.57,
+  "dur": 1,
+  "line": "マイクで いちばん",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 76,
+  "id": "76_flat",
+  "t": 95.57,
+  "dur": 1.3,
+  "line": "平らな 声を 出した",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 77,
+  "id": "77_announce",
+  "t": 96.87,
+  "dur": 1.23,
+  "line": "こちら ユキ",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium"
+ },
+ {
+  "n": 78,
+  "id": "78_falling",
+  "t": 98.1,
+  "dur": 1.97,
+  "line": "みなさん 落ちています",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "wide, push-in 14 %, shake"
+ },
+ {
+  "n": 79,
+  "id": "79_over",
+  "t": 100.07,
+  "dur": 0.73,
+  "line": "以上",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium"
+ },
+ {
+  "n": 80,
+  "id": "80_mikotolaugh",
+  "t": 100.8,
+  "dur": 2,
+  "line": "最初に 笑ったのは ミコト",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 81,
+  "id": "81_ofcourse",
+  "t": 102.8,
+  "dur": 0.77,
+  "line": "やっぱり",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 3 %"
+ },
+ {
+  "n": 82,
+  "id": "82_brocklaugh",
+  "t": 103.57,
+  "dur": 1.43,
+  "line": "次に ブロック",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 83,
+  "id": "83_momlaugh",
+  "t": 105,
+  "dur": 1,
+  "line": "ママ",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 84,
+  "id": "84_everyone",
+  "t": 106,
+  "dur": 1.23,
+  "line": "そして みんな",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 85,
+  "id": "85_drift",
+  "t": 107.23,
+  "dur": 1.2,
+  "line": "5センチずつ 町は",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 86,
+  "id": "86_land",
+  "t": 108.43,
+  "dur": 1.3,
+  "line": "木の葉みたいに 降りた",
+  "look": "NIGHT_EMBER",
+  "set": "shrine",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 87,
+  "id": "87_kitchen",
+  "t": 109.73,
+  "dur": 1.33,
+  "line": "今 キツネは うちで",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 88,
+  "id": "88_tricks",
+  "t": 111.07,
+  "dur": 1.9,
+  "line": "毎朝ぼくを 笑わせようと する",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 13 %"
+ },
+ {
+  "n": 89,
+  "id": "89_school",
+  "t": 112.97,
+  "dur": 2.37,
+  "line": "ミコトは 今も ぼくの 顔を 見て 浮く",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 90,
+  "id": "90_me",
+  "t": 115.33,
+  "dur": 1.97,
+  "line": "昨日は ぼくも 浮いた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 91,
+  "id": "91_fivecm",
+  "t": 117.3,
+  "dur": 1.87,
+  "line": "5センチだけ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up"
+ }
+]

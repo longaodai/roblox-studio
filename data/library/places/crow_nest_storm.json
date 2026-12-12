@@ -1,0 +1,567 @@
+{
+ "_meta": {
+  "kind": "place",
+  "role": "the Grey Crow's nest on top of a storm",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "vn/rainbow-bridge",
+  "origin_shot": "22_crying",
+  "used_in": [
+   "vn/rainbow-bridge"
+  ],
+  "tags": [
+   "sky",
+   "storm",
+   "night"
+  ]
+ },
+ "shot": {
+  "set": "aerialKingdoms",
+  "look": "NIGHT_EMBER",
+  "lookOverrides": {
+   "sky": {
+    "top": "#1a1c24",
+    "horizon": "#4a4e5a",
+    "gradientHeight": 0.5,
+    "haze": "#5a5e6a",
+    "hazeHeight": 0.08,
+    "cloudLight": "#6a6e7a",
+    "cloudDark": "#1a1c24",
+    "cloudCover": 0.9,
+    "cloudScale": 1.1,
+    "cloudSeed": 9
+   },
+   "fog": {
+    "color": "#3a3e4a",
+    "density": 0.006
+   },
+   "post": {
+    "toneMapping": "none",
+    "exposure": 1,
+    "bloom": {
+     "strength": 0.36,
+     "radius": 0.8,
+     "threshold": 0.92
+    },
+    "ao": {
+     "radius": 1.5,
+     "intensity": 1
+    },
+    "grade": {
+     "saturation": 0.35,
+     "contrast": 1.0,
+     "lift": [
+      0,
+      0,
+      0
+     ],
+     "gain": [
+      1.03,
+      0.98,
+      0.94
+     ],
+     "gamma": 1,
+     "vignette": 0
+    }
+   },
+   "lights": {
+    "hemi": {
+     "sky": "#b8c0d8",
+     "ground": "#4a4c56",
+     "intensity": 2.0
+    },
+    "key": {
+     "color": "#e8eef8",
+     "intensity": 2.6,
+     "from": [
+      -0.4,
+      0.7,
+      0.5
+     ],
+     "shadow": true
+    }
+   }
+  },
+  "shadow": {
+   "focus": [
+    0,
+    20,
+    -10
+   ],
+   "extent": 60
+  },
+  "vfx": [
+   {
+    "type": "props",
+    "items": [
+     {
+      "shape": "cyl",
+      "pos": [
+       30,
+       63.4,
+       -150
+      ],
+      "size": [
+       6,
+       1.2
+      ],
+      "color": "#4a3a2a"
+     },
+     {
+      "shape": "box",
+      "pos": [
+       35.6,
+       64.3,
+       -150.0
+      ],
+      "size": [
+       0.5,
+       1.4,
+       3.2
+      ],
+      "color": "#3a2c20",
+      "rotY": 90
+     },
+     {
+      "shape": "box",
+      "pos": [
+       34.84974226119286,
+       64.3,
+       -147.2
+      ],
+      "size": [
+       0.5,
+       1.4,
+       3.2
+      ],
+      "color": "#3a2c20",
+      "rotY": 60
+     },
+     {
+      "shape": "box",
+      "pos": [
+       32.8,
+       64.3,
+       -145.15025773880714
+      ],
+      "size": [
+       0.5,
+       1.4,
+       3.2
+      ],
+      "color": "#3a2c20",
+      "rotY": 30
+     },
+     {
+      "shape": "box",
+      "pos": [
+       30.0,
+       64.3,
+       -144.4
+      ],
+      "size": [
+       0.5,
+       1.4,
+       3.2
+      ],
+      "color": "#3a2c20",
+      "rotY": 0
+     },
+     {
+      "shape": "box",
+      "pos": [
+       27.200000000000003,
+       64.3,
+       -145.15025773880714
+      ],
+      "size": [
+       0.5,
+       1.4,
+       3.2
+      ],
+      "color": "#3a2c20",
+      "rotY": -30
+     },
+     {
+      "shape": "box",
+      "pos": [
+       25.15025773880714,
+       64.3,
+       -147.2
+      ],
+      "size": [
+       0.5,
+       1.4,
+       3.2
+      ],
+      "color": "#3a2c20",
+      "rotY": -60
+     },
+     {
+      "shape": "box",
+      "pos": [
+       24.4,
+       64.3,
+       -150.0
+      ],
+      "size": [
+       0.5,
+       1.4,
+       3.2
+      ],
+      "color": "#3a2c20",
+      "rotY": -90
+     },
+     {
+      "shape": "box",
+      "pos": [
+       25.150257738807145,
+       64.3,
+       -152.8
+      ],
+      "size": [
+       0.5,
+       1.4,
+       3.2
+      ],
+      "color": "#3a2c20",
+      "rotY": -120
+     },
+     {
+      "shape": "box",
+      "pos": [
+       27.199999999999996,
+       64.3,
+       -154.84974226119286
+      ],
+      "size": [
+       0.5,
+       1.4,
+       3.2
+      ],
+      "color": "#3a2c20",
+      "rotY": -150
+     },
+     {
+      "shape": "box",
+      "pos": [
+       30.0,
+       64.3,
+       -155.6
+      ],
+      "size": [
+       0.5,
+       1.4,
+       3.2
+      ],
+      "color": "#3a2c20",
+      "rotY": -180
+     },
+     {
+      "shape": "box",
+      "pos": [
+       32.8,
+       64.3,
+       -154.84974226119286
+      ],
+      "size": [
+       0.5,
+       1.4,
+       3.2
+      ],
+      "color": "#3a2c20",
+      "rotY": -210
+     },
+     {
+      "shape": "box",
+      "pos": [
+       34.84974226119286,
+       64.3,
+       -152.8
+      ],
+      "size": [
+       0.5,
+       1.4,
+       3.2
+      ],
+      "color": "#3a2c20",
+      "rotY": -240
+     },
+     {
+      "shape": "box",
+      "pos": [
+       30,
+       60,
+       -150
+      ],
+      "size": [
+       10,
+       5,
+       10
+      ],
+      "color": "#3a3c46",
+      "rotY": 0
+     },
+     {
+      "shape": "box",
+      "pos": [
+       36,
+       60,
+       -154
+      ],
+      "size": [
+       10,
+       5,
+       10
+      ],
+      "color": "#3a3c46",
+      "rotY": 30
+     },
+     {
+      "shape": "box",
+      "pos": [
+       24,
+       60,
+       -147
+      ],
+      "size": [
+       10,
+       5,
+       10
+      ],
+      "color": "#3a3c46",
+      "rotY": 15
+     },
+     {
+      "shape": "box",
+      "pos": [
+       16.5,
+       80,
+       -176
+      ],
+      "size": [
+       12,
+       5,
+       10
+      ],
+      "color": "#6a6e7a",
+      "opacity": 0.85,
+      "rotY": 0
+     },
+     {
+      "shape": "box",
+      "pos": [
+       25.5,
+       80,
+       -184
+      ],
+      "size": [
+       12,
+       5,
+       10
+      ],
+      "color": "#6a6e7a",
+      "opacity": 0.85,
+      "rotY": 17
+     },
+     {
+      "shape": "box",
+      "pos": [
+       34.5,
+       80,
+       -192
+      ],
+      "size": [
+       12,
+       5,
+       10
+      ],
+      "color": "#6a6e7a",
+      "opacity": 0.85,
+      "rotY": 34
+     },
+     {
+      "shape": "box",
+      "pos": [
+       43.5,
+       80,
+       -176
+      ],
+      "size": [
+       12,
+       5,
+       10
+      ],
+      "color": "#6a6e7a",
+      "opacity": 0.85,
+      "rotY": 51
+     },
+     {
+      "shape": "box",
+      "pos": [
+       16.5,
+       83,
+       -184
+      ],
+      "size": [
+       12,
+       5,
+       10
+      ],
+      "color": "#6a6e7a",
+      "opacity": 0.85,
+      "rotY": 68
+     },
+     {
+      "shape": "box",
+      "pos": [
+       25.5,
+       83,
+       -192
+      ],
+      "size": [
+       12,
+       5,
+       10
+      ],
+      "color": "#6a6e7a",
+      "opacity": 0.85,
+      "rotY": 85
+     },
+     {
+      "shape": "box",
+      "pos": [
+       34.5,
+       83,
+       -176
+      ],
+      "size": [
+       12,
+       5,
+       10
+      ],
+      "color": "#6a6e7a",
+      "opacity": 0.85,
+      "rotY": 102
+     },
+     {
+      "shape": "box",
+      "pos": [
+       43.5,
+       83,
+       -184
+      ],
+      "size": [
+       12,
+       5,
+       10
+      ],
+      "color": "#6a6e7a",
+      "opacity": 0.85,
+      "rotY": 119
+     },
+     {
+      "shape": "box",
+      "pos": [
+       16.5,
+       86,
+       -192
+      ],
+      "size": [
+       12,
+       5,
+       10
+      ],
+      "color": "#6a6e7a",
+      "opacity": 0.85,
+      "rotY": 136
+     },
+     {
+      "shape": "box",
+      "pos": [
+       25.5,
+       86,
+       -176
+      ],
+      "size": [
+       12,
+       5,
+       10
+      ],
+      "color": "#6a6e7a",
+      "opacity": 0.85,
+      "rotY": 153
+     },
+     {
+      "shape": "box",
+      "pos": [
+       34.5,
+       86,
+       -184
+      ],
+      "size": [
+       12,
+       5,
+       10
+      ],
+      "color": "#6a6e7a",
+      "opacity": 0.85,
+      "rotY": 170
+     },
+     {
+      "shape": "box",
+      "pos": [
+       43.5,
+       86,
+       -192
+      ],
+      "size": [
+       12,
+       5,
+       10
+      ],
+      "color": "#6a6e7a",
+      "opacity": 0.85,
+      "rotY": 187
+     }
+    ]
+   },
+   {
+    "type": "props",
+    "items": [
+     {
+      "shape": "box",
+      "pos": [
+       30.6,
+       66.6,
+       -148.6
+      ],
+      "size": [
+       1.6,
+       1.8,
+       1.2
+      ],
+      "color": "#2a2c34"
+     },
+     {
+      "shape": "box",
+      "pos": [
+       30.6,
+       67.6,
+       -148.6
+      ],
+      "size": [
+       0.9,
+       0.3,
+       0.7
+      ],
+      "color": "#4a4c56"
+     }
+    ]
+   }
+  ]
+ }
+}

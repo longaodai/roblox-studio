@@ -1,0 +1,64 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Mirror Queen who rises from fountains, guardian of the Great Mirror",
+  "names": {
+   "jp": "",
+   "vn": "Nữ Hoàng Gương"
+  },
+  "look": "",
+  "origin": "vn/mirror-city",
+  "used_in": [
+   "vn/mirror-city"
+  ],
+  "tags": [
+   "mirror",
+   "royal",
+   "spirit"
+  ]
+ },
+ "mirror_queen": {
+  "skin": "#e8d4dc",
+  "hair": {
+   "style": "longSoft",
+   "color": "#cfe6f8",
+   "accent": "#9ad0f0"
+  },
+  "face": {
+   "eyeColor": "#5a9ad0",
+   "lashes": true,
+   "brows": "#a8c0d8"
+  },
+  "accessories": [
+   {
+    "type": "brooch",
+    "color": "#e8f4ff",
+    "color2": "#7ac0f0"
+   },
+   {
+    "type": "necklace",
+    "color": "#cfe6f8",
+    "color2": "#7ac0f0"
+   },
+   {
+    "type": "headband",
+    "color": "#e8f4ff"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#dceaf6",
+    "trim": "#7ac0f0"
+   },
+   "sleeves": {
+    "color": "#dceaf6"
+   },
+   "legs": {
+    "color": "#a8c0d8",
+    "shoes": "#e8f4ff",
+    "sole": "#7ac0f0"
+   }
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "whirlpool over the open sea plug",
+  "names": {
+   "jp": "大うず",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/square-bubbles",
+  "origin_shot": "18_swirl",
+  "used_in": [
+   "jp/square-bubbles"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "whirlpool",
+  "pos": [
+   34,
+   0,
+   -62
+  ],
+  "radius": 26,
+  "height": 22,
+  "s0": -40,
+  "s1": 64
+ }
+}

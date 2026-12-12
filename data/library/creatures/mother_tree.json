@@ -1,0 +1,31 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "the Mother Tree, first tree in the world; houses bloom on its branches",
+  "names": {
+   "jp": "",
+   "vn": "Cây Mẹ"
+  },
+  "look": "",
+  "origin": "vn/seed-houses",
+  "origin_shot": "24_bloom",
+  "used_in": [
+   "vn/seed-houses"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "motherTree",
+  "pos": [
+   0,
+   0,
+   -40
+  ],
+  "height": 90,
+  "girth": 5,
+  "branches": 12,
+  "seed": 3,
+  "bloom0": 0,
+  "bloom1": 73
+ }
+}

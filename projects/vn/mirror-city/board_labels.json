@@ -1,0 +1,302 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 2.27,
+  "line": "Ở thế giới này, người trong gương là người thật.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 2,
+  "id": "02_other_side",
+  "t": 2.27,
+  "dur": 2.63,
+  "line": "Họ sống ở Thành Phố Gương, ngay bên kia mặt kính.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 3,
+  "id": "03_copy",
+  "t": 4.9,
+  "dur": 3,
+  "line": "Cậu giơ tay, họ giơ tay. Cậu đi ngủ, họ cũng đi ngủ.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 4,
+  "id": "04_keep_right",
+  "t": 7.9,
+  "dur": 2.37,
+  "line": "Họ giữ cho mọi tấm gương luôn đúng.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 5,
+  "id": "05_uses",
+  "t": 10.27,
+  "dur": 3.77,
+  "line": "Chải tóc, tập nhảy, thử áo mới, ai cũng cần người trong gương của mình.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 6,
+  "id": "06_name",
+  "t": 14.03,
+  "dur": 2.97,
+  "line": "Tớ là Đậu Hũ. Và tớ soi gương thì không thấy ai cả.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 7,
+  "id": "07_empty",
+  "t": 17,
+  "dur": 3.73,
+  "line": "Người trong gương của tớ bỏ đi từ hồi tớ năm tuổi, không để lại một lời nhắn.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 8,
+  "id": "08_bin",
+  "t": 20.73,
+  "dur": 3.97,
+  "line": "Bin thì có người trong gương đẹp trai nhất phố. Cậu ấy soi gương cả ngày.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 9,
+  "id": "09_cracks",
+  "t": 24.7,
+  "dur": 3.13,
+  "line": "Rồi một sáng, mọi tấm gương trong thành phố nứt một đường dài.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 10,
+  "id": "10_wrong",
+  "t": 27.83,
+  "dur": 4.13,
+  "line": "Người trong gương bắt đầu làm sai. Bin cười, người trong gương của Bin mếu.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 11,
+  "id": "11_step_out",
+  "t": 31.97,
+  "dur": 3.43,
+  "line": "Đến trưa, họ không thèm làm theo nữa. Họ bước ra khỏi gương.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 12,
+  "id": "12_hundreds",
+  "t": 35.4,
+  "dur": 3.9,
+  "line": "Hàng trăm người giống hệt nhưng ngược trái phải, đi khắp phố, đòi đổi chỗ.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 13,
+  "id": "13_bin_inside",
+  "t": 39.3,
+  "dur": 4.27,
+  "line": "Bin bị chính người trong gương của mình đẩy vào gương, kẹt bên trong, đập tay vào kính.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 10 %, shake"
+ },
+ {
+  "n": 14,
+  "id": "14_queen",
+  "t": 43.57,
+  "dur": 2.7,
+  "line": "Nữ Hoàng Gương hiện lên trong đài phun nước. Bà bảo:",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 15,
+  "id": "15_breaking",
+  "t": 46.27,
+  "dur": 3.67,
+  "line": "Tấm Gương Lớn đang vỡ. Vỡ hẳn thì hai thế giới đổi chỗ mãi mãi.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 16,
+  "id": "16_only_one",
+  "t": 49.93,
+  "dur": 6.47,
+  "line": "Tấm Gương Lớn nằm ở bên kia. Chỉ ai không có người trong gương mới đi qua mà không bị đổi chỗ. Trên đời chỉ có một người như thế.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 17,
+  "id": "17_step_in",
+  "t": 56.4,
+  "dur": 1,
+  "line": "Tớ bước vào gương.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 18,
+  "id": "18_backwards",
+  "t": 57.4,
+  "dur": 4.47,
+  "line": "Bên kia mọi thứ đều ngược. Chữ viết ngược, mưa rơi lên trời, đồng hồ chạy lùi.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 19,
+  "id": "19_great_mirror",
+  "t": 61.87,
+  "dur": 3.43,
+  "line": "Giữa quảng trường là Tấm Gương Lớn, cao bằng tòa tháp, đầy vết nứt.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 14 %, rising"
+ },
+ {
+  "n": 20,
+  "id": "20_holding",
+  "t": 65.3,
+  "dur": 3.33,
+  "line": "Và có một người đang dang tay ôm lấy nó, giữ cho nó khỏi vỡ.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %, shake"
+ },
+ {
+  "n": 21,
+  "id": "21_like_me",
+  "t": 68.63,
+  "dur": 3.4,
+  "line": "Người đó giống hệt tớ. Chỉ khác là tóc rẽ sang bên kia.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 22,
+  "id": "22_seven_years",
+  "t": 72.03,
+  "dur": 4.3,
+  "line": "Là người trong gương của tớ. Cậu ấy đã giữ tấm gương này suốt bảy năm, một mình.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 23,
+  "id": "23_sorry",
+  "t": 76.33,
+  "dur": 3.97,
+  "line": "Cậu ấy bảo: xin lỗi, tớ không về được. Buông tay ra là gương vỡ.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 24,
+  "id": "24_half",
+  "t": 80.3,
+  "dur": 1.8,
+  "line": "Tớ bảo: vậy tớ giữ một nửa.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 25,
+  "id": "25_together",
+  "t": 82.1,
+  "dur": 6.33,
+  "line": "Hai đứa giống hệt nhau, đứng hai bên tấm gương, cùng đặt tay lên. Vết nứt liền lại từ từ, như băng tan ngược.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 10 %"
+ },
+ {
+  "n": 26,
+  "id": "26_pulled_back",
+  "t": 88.43,
+  "dur": 4.87,
+  "line": "Mọi người trong gương bị kéo về đúng chỗ. Bin rơi ra khỏi gương, mặt vẫn còn in hình kính.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 16 %, shake"
+ },
+ {
+  "n": 27,
+  "id": "27_that_night",
+  "t": 93.3,
+  "dur": 4.63,
+  "line": "Tối đó, tớ soi gương. Lần đầu tiên sau bảy năm, có người vẫy tay lại với tớ.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 28,
+  "id": "28_late",
+  "t": 97.93,
+  "dur": 2.73,
+  "line": "Chỉ có điều, cậu ấy luôn vẫy chậm hơn tớ một giây.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 29,
+  "id": "29_on_purpose",
+  "t": 100.67,
+  "dur": 3.5,
+  "line": "Tớ nghĩ cậu ấy cố tình. Để tớ biết cậu ấy vẫn còn ở đó.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 30,
+  "id": "30_question",
+  "t": 104.17,
+  "dur": 5.4,
+  "line": "Nếu người trong gương của cậu bước ra một ngày, cậu sẽ nói gì với họ? Kể tớ nghe nhé!",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 28 %"
+ }
+]

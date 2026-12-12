@@ -1,0 +1,10263 @@
+{
+ "audio": "audio/lantern-forest.vi.wav",
+ "names": [],
+ "sfx": [],
+ "endHoldFrames": 32,
+ "width": 720,
+ "height": 1280,
+ "shots": [
+  {
+   "id": "01_law",
+   "cue": 0,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0,
+      2
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "word": 2,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": 0
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        4
+       ]
+      },
+      {
+       "f": 120,
+       "pos": [
+        0,
+        -4
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3,
+       4,
+       14
+      ],
+      "target": [
+       0,
+       9,
+       -20
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.315,
+       10.975,
+       7.37
+      ],
+      "target": [
+       0,
+       9,
+       -20
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -17,
+      0,
+      -24
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 13
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      16,
+      0,
+      -27
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 14
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      1,
+      0,
+      -32
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 15
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -28,
+      0,
+      -42
+     ],
+     "height": 18,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 16
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      27,
+      0,
+      -45
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 17
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -8,
+      0,
+      -54
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 18
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      11,
+      0,
+      -60
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 19
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -20,
+      0,
+      6
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 20
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      22,
+      0,
+      2
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 21
+    },
+    {
+     "type": "orbs",
+     "mode": "drift",
+     "centre": [
+      0,
+      90,
+      -150
+     ],
+     "box": [
+      220,
+      50,
+      30
+     ],
+     "count": 80,
+     "colors": [
+      "#ffffff",
+      "#dfe8ff"
+     ],
+     "size": [
+      0.3,
+      0.7
+     ],
+     "glow": 0.8,
+     "twinkle": 0.7
+    },
+    {
+     "type": "orbs",
+     "mode": "drift",
+     "centre": [
+      0,
+      5,
+      -12
+     ],
+     "box": [
+      30,
+      10,
+      30
+     ],
+     "count": 50,
+     "colors": [
+      "#e8ff8a",
+      "#c8f060"
+     ],
+     "size": [
+      0.15,
+      0.3
+     ],
+     "glow": 1.0,
+     "twinkle": 0.9
+    }
+   ],
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "riser",
+     "at": 0,
+     "gain": -10
+    },
+    {
+     "type": "bell_pop",
+     "at": 8
+    }
+   ]
+  },
+  {
+   "id": "02_on_trees",
+   "cue": 3,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -3,
+       9,
+       1
+      ],
+      "target": [
+       -9,
+       10,
+       -10
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -5.07,
+       9.195,
+       -1.145
+      ],
+      "target": [
+       -9,
+       10,
+       -10
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -17,
+      0,
+      -24
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 13
+    },
+    {
+     "type": "orbs",
+     "mode": "drift",
+     "centre": [
+      -9,
+      9,
+      -10
+     ],
+     "box": [
+      10,
+      6,
+      10
+     ],
+     "count": 30,
+     "colors": [
+      "#e8ff8a",
+      "#c8f060"
+     ],
+     "size": [
+      0.15,
+      0.3
+     ],
+     "glow": 1.0,
+     "twinkle": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "03_pick",
+   "cue": 5,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "villager",
+     "pos": [
+      -7.4,
+      -7.6
+     ],
+     "yaw": 200,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 8,
+       "v": "laugh"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "reachForward",
+       "word": 7
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -0.6,
+       5.6,
+       -10.4
+      ],
+      "target": [
+       -7.6,
+       5.0,
+       -8.6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.04999999999999993,
+       5.569999999999999,
+       -10.31
+      ],
+      "target": [
+       -7.6,
+       5.0,
+       -8.6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -17,
+      0,
+      -24
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 13
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      16,
+      0,
+      -27
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 14
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -8,
+      6.6,
+      -9.6
+     ],
+     "color": "off",
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -8,
+        6.6,
+        -9.6
+       ]
+      },
+      {
+       "f": 70,
+       "pos": [
+        -8,
+        6.6,
+        -9.6
+       ]
+      },
+      {
+       "f": 88,
+       "pos": [
+        -7.4,
+        3.4,
+        -6.6
+       ]
+      }
+     ],
+     "colorTo": "yellow",
+     "c0": 109,
+     "c1": 124
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_b",
+     "at": 70
+    },
+    {
+     "type": "bell_pop",
+     "at": 109
+    }
+   ]
+  },
+  {
+   "id": "04_colours",
+   "cue": 12,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "villager",
+     "pos": [
+      2,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 13,
+       "v": "angryTalk"
+      },
+      {
+       "word": 14,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "presentPlate",
+       "at": -10
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3.0,
+       4.8,
+       8.4
+      ],
+      "target": [
+       2,
+       4.7,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.0500000000000003,
+       4.795,
+       7.98
+      ],
+      "target": [
+       2,
+       4.7,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      16,
+      0,
+      -27
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 14
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      2.0,
+      3.3000000000000003,
+      1.5
+     ],
+     "color": "yellow",
+     "size": 0.65,
+     "colorTo": "red",
+     "c0": 25,
+     "c1": 33,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        2.0,
+        3.1,
+        1.3
+       ]
+      },
+      {
+       "f": 55,
+       "pos": [
+        2.0,
+        3.1,
+        1.3
+       ]
+      },
+      {
+       "f": 56,
+       "pos": [
+        2,
+        -40,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      2.0,
+      3.3000000000000003,
+      1.5
+     ],
+     "color": "red",
+     "size": 0.65,
+     "glow": 1,
+     "colorTo": "blue",
+     "c0": 56,
+     "c1": 64,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        2,
+        -40,
+        0
+       ]
+      },
+      {
+       "f": 55,
+       "pos": [
+        2,
+        -40,
+        0
+       ]
+      },
+      {
+       "f": 56,
+       "pos": [
+        2.0,
+        3.1,
+        1.3
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_c",
+     "at": 0
+    },
+    {
+     "type": "pop_soft",
+     "at": 29
+    },
+    {
+     "type": "bell_pop",
+     "at": 56
+    }
+   ]
+  },
+  {
+   "id": "05_bin_red",
+   "cue": 16,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "bin",
+     "pos": [
+      -4,
+      6
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 19,
+       "v": "laugh"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "runLeaning",
+       "at": 0
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -8,
+        6
+       ]
+      },
+      {
+       "f": 150,
+       "pos": [
+        8,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -8,
+       5,
+       16
+      ],
+      "target": [
+       -8,
+       3.6,
+       6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       8.0,
+       5.0,
+       16.0
+      ],
+      "target": [
+       8,
+       3.6,
+       6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -20,
+      0,
+      6
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 20
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      22,
+      0,
+      2
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 21
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -7,
+      3.2,
+      7.2
+     ],
+     "color": "red",
+     "glow": 1.4,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -7,
+        3.2,
+        7.2
+       ]
+      },
+      {
+       "f": 150,
+       "pos": [
+        9,
+        3.2,
+        7.2
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_air",
+     "at": 0
+    },
+    {
+     "type": "pop_soft_in",
+     "at": 48
+    }
+   ]
+  },
+  {
+   "id": "06_name",
+   "cue": 22,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 24,
+       "v": "deadpan"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "presentPlate",
+       "at": -10
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.2,
+       4.8,
+       8.0
+      ],
+      "target": [
+       0,
+       4.7,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.23999999999999988,
+       4.795,
+       7.6
+      ],
+      "target": [
+       0,
+       4.7,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0.0,
+      3.3000000000000003,
+      1.5
+     ],
+     "color": "off",
+     "size": 0.65,
+     "glow": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_b",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "07_not_lit",
+   "cue": 25,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "word": 27,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "presentPlate",
+       "at": -10
+      }
+     ],
+     "look": [
+      0,
+      0.2
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.6,
+       4.6,
+       6.2
+      ],
+      "target": [
+       0.0,
+       3.6,
+       1.3
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.47,
+       4.55,
+       5.955
+      ],
+      "target": [
+       0.0,
+       3.6,
+       1.3
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0.0,
+      3.3000000000000003,
+      1.5
+     ],
+     "color": "off",
+     "size": 0.65,
+     "glow": 0.08
+    }
+   ],
+   "sfx": [
+    {
+     "type": "click",
+     "at": 0
+    },
+    {
+     "type": "click",
+     "at": 20
+    },
+    {
+     "type": "click",
+     "at": 37
+    }
+   ]
+  },
+  {
+   "id": "08_firefly",
+   "cue": 28,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "firefly",
+     "pos": [
+      -1.6,
+      -1
+     ],
+     "yaw": 25,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 32,
+       "v": "smug"
+      }
+     ],
+     "lift": 1.2,
+     "bob": 0.25,
+     "talk": true
+    },
+    {
+     "character": "dauhu",
+     "pos": [
+      2,
+      0.4
+     ],
+     "yaw": -40,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "word": 32,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "presentPlate",
+       "at": -10
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.0,
+       5.6,
+       9.4
+      ],
+      "target": [
+       0.2,
+       4.8,
+       -0.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.024800000000000044,
+       5.4752,
+       7.8712
+      ],
+      "target": [
+       0.2,
+       4.8,
+       -0.4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      16,
+      0,
+      -27
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 14
+    },
+    {
+     "type": "orbs",
+     "mode": "drift",
+     "centre": [
+      -1.6,
+      4,
+      -1
+     ],
+     "box": [
+      6,
+      4,
+      6
+     ],
+     "count": 40,
+     "colors": [
+      "#e8ff8a",
+      "#c8f060"
+     ],
+     "size": [
+      0.15,
+      0.3
+     ],
+     "glow": 1.0,
+     "twinkle": 0.9
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      1.4,
+      3.3000000000000003,
+      1.9000000000000001
+     ],
+     "color": "off",
+     "size": 0.65,
+     "glow": 0.08
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "at": 0
+    },
+    {
+     "type": "pop_c",
+     "at": 80
+    }
+   ]
+  },
+  {
+   "id": "09_moonless",
+   "cue": 35,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       6,
+       3,
+       16
+      ],
+      "target": [
+       0,
+       18,
+       -40
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       5.964,
+       7.34,
+       7.263999999999999
+      ],
+      "target": [
+       0,
+       18,
+       -40
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -17,
+      0,
+      -24
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 13
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      16,
+      0,
+      -27
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 14
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      1,
+      0,
+      -32
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 15
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -28,
+      0,
+      -42
+     ],
+     "height": 18,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 16
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      27,
+      0,
+      -45
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 17
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -8,
+      0,
+      -54
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 18
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      11,
+      0,
+      -60
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 19
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -20,
+      0,
+      6
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 20
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      22,
+      0,
+      2
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 21
+    },
+    {
+     "type": "orbs",
+     "mode": "drift",
+     "centre": [
+      0,
+      90,
+      -150
+     ],
+     "box": [
+      220,
+      50,
+      30
+     ],
+     "count": 80,
+     "colors": [
+      "#ffffff",
+      "#dfe8ff"
+     ],
+     "size": [
+      0.3,
+      0.7
+     ],
+     "glow": 0.8,
+     "twinkle": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_air",
+     "at": 0,
+     "gain": -6
+    },
+    {
+     "type": "clock_tick",
+     "at": 10,
+     "dur": 1.2,
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "10_rises",
+   "cue": 39,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "villager",
+     "pos": [
+      -3,
+      6
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "hollowShock"
+      },
+      {
+       "word": 41,
+       "v": "blank"
+      }
+     ],
+     "look": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "character": "dauhu",
+     "pos": [
+      3,
+      7
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "word": 41,
+       "v": "blank"
+      }
+     ],
+     "look": [
+      0,
+      0.3
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       2,
+       4.6,
+       20
+      ],
+      "target": [
+       0,
+       16,
+       -50
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.84,
+       6.082,
+       10.9
+      ],
+      "target": [
+       0,
+       16,
+       -50
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 10,
+      "f1": 70,
+      "ampDeg": [
+       0.25,
+       0.35
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -17,
+      0,
+      -24
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 13
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      16,
+      0,
+      -27
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 14
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      1,
+      0,
+      -32
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 15
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -28,
+      0,
+      -42
+     ],
+     "height": 18,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 16
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      27,
+      0,
+      -45
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 17
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -8,
+      0,
+      -54
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 18
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      11,
+      0,
+      -60
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 19
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -20,
+      0,
+      6
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 20
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      22,
+      0,
+      2
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 21
+    },
+    {
+     "type": "shadowBeast",
+     "pos": [
+      0,
+      0,
+      -78
+     ],
+     "size": 1.6,
+     "seed": 4,
+     "rise0": 0,
+     "rise1": 71,
+     "open": 0.2
+    }
+   ],
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "at": 0
+    },
+    {
+     "type": "thunder",
+     "at": 51,
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "11_eats_light",
+   "cue": 43,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       6,
+       17,
+       -30
+      ],
+      "target": [
+       0,
+       22,
+       -66
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       5.964,
+       17.78,
+       -35.616
+      ],
+      "target": [
+       0,
+       22,
+       -66
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      1,
+      0,
+      -32
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 15
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -8,
+      0,
+      -54
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 18
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      11,
+      0,
+      -60
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 19
+    },
+    {
+     "type": "shadowBeast",
+     "pos": [
+      0,
+      0,
+      -78
+     ],
+     "size": 1.6,
+     "seed": 4,
+     "open0": 0,
+     "open1": 20
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser",
+     "at": 0,
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "12_swallow",
+   "cue": 45,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       24,
+       10,
+       4
+      ],
+      "target": [
+       2,
+       14,
+       -48
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       20.240000000000002,
+       10.52,
+       -2.76
+      ],
+      "target": [
+       2,
+       14,
+       -48
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -17,
+      0,
+      -24
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 13
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      16,
+      0,
+      -27
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 14
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -28,
+      0,
+      -42
+     ],
+     "height": 18,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 16
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      27,
+      0,
+      -45
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 17
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -8,
+      0,
+      -54
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 18
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -20,
+      0,
+      6
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 20
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      22,
+      0,
+      2
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 21
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12,
+     "dark0": 0,
+     "dark1": 75,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ]
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      1,
+      0,
+      -32
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 15,
+     "dark0": 0,
+     "dark1": 75,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ]
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      11,
+      0,
+      -60
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 19,
+     "dark0": 74,
+     "dark1": 113,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ]
+    },
+    {
+     "type": "shadowBeast",
+     "pos": [
+      0,
+      0,
+      -78
+     ],
+     "size": 1.6,
+     "seed": 4,
+     "open": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_short",
+     "at": 22
+    },
+    {
+     "type": "whoosh_air",
+     "at": 45
+    },
+    {
+     "type": "riser",
+     "at": 74,
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "13_fear_purple",
+   "cue": 50,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "villager",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "hollowShock"
+      },
+      {
+       "word": 52,
+       "v": "scream"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "presentPlate",
+       "at": -10
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.2,
+       4.8,
+       8.6
+      ],
+      "target": [
+       0,
+       4.7,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.04,
+       4.795,
+       8.17
+      ],
+      "target": [
+       0,
+       4.7,
+       0
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 30,
+      "ampDeg": [
+       0.25,
+       0.35
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0.0,
+      3.3000000000000003,
+      1.5
+     ],
+     "color": "yellow",
+     "size": 0.65,
+     "colorTo": "purple",
+     "c0": 49,
+     "c1": 89,
+     "glowFrom": 1,
+     "glowTo": 0.35,
+     "g0": 75,
+     "g1": 99
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "water",
+     "count": 14,
+     "area": [
+      -14,
+      -24,
+      14,
+      -8
+     ],
+     "facing": 0,
+     "cheer": 0,
+     "seed": 3,
+     "mood": "panic",
+     "walk": 0.8,
+     "run": true,
+     "bothWays": true
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd_panic",
+     "at": 0,
+     "dur": "shot",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "14_grows",
+   "cue": 55,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -20,
+       8,
+       6
+      ],
+      "target": [
+       0,
+       22,
+       -70
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -16.5,
+       9.82,
+       -3.880000000000001
+      ],
+      "target": [
+       0,
+       22,
+       -70
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11,
+     "purple0": 0,
+     "purple1": 20,
+     "lit": 0.8
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12,
+     "purple0": 0,
+     "purple1": 20,
+     "lit": 0.8
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -17,
+      0,
+      -24
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 13,
+     "purple0": 0,
+     "purple1": 20,
+     "lit": 0.8
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      16,
+      0,
+      -27
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 14,
+     "purple0": 0,
+     "purple1": 20,
+     "lit": 0.8
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      1,
+      0,
+      -32
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 15,
+     "purple0": 0,
+     "purple1": 20,
+     "lit": 0.8
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -28,
+      0,
+      -42
+     ],
+     "height": 18,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 16,
+     "purple0": 0,
+     "purple1": 20,
+     "lit": 0.8
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      27,
+      0,
+      -45
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 17,
+     "purple0": 0,
+     "purple1": 20,
+     "lit": 0.8
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -8,
+      0,
+      -54
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 18,
+     "purple0": 0,
+     "purple1": 20,
+     "lit": 0.8
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      11,
+      0,
+      -60
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 19,
+     "purple0": 0,
+     "purple1": 20,
+     "lit": 0.8
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -20,
+      0,
+      6
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 20,
+     "purple0": 0,
+     "purple1": 20,
+     "lit": 0.8
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      22,
+      0,
+      2
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 21,
+     "purple0": 0,
+     "purple1": 20,
+     "lit": 0.8
+    },
+    {
+     "type": "shadowBeast",
+     "pos": [
+      0,
+      0,
+      -78
+     ],
+     "size": 1.6,
+     "seed": 4,
+     "open": 0.4,
+     "grow0": 48,
+     "grow1": 87,
+     "growTo": 1.35
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "at": 48,
+     "gain": -6
+    },
+    {
+     "type": "crowd_panic",
+     "at": 67,
+     "dur": 1.0,
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "15_bin_scare",
+   "cue": 59,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "bin",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "angryFrown"
+      },
+      {
+       "word": 62,
+       "v": "hollowShock"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "presentPlate",
+       "at": -10
+      },
+      {
+       "clip": "armsUp",
+       "word": 61
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3.8,
+       4.6,
+       14
+      ],
+      "target": [
+       -1.0,
+       6.5,
+       -14
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       4.2008,
+       4.7976,
+       11.088
+      ],
+      "target": [
+       -1.0,
+       6.5,
+       -14
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 53,
+      "f1": 63,
+      "ampDeg": [
+       0.5,
+       0.5
+      ],
+      "mode": "alt",
+      "decay": 0.75
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11,
+     "purple0": 0,
+     "purple1": 1,
+     "lit": 0.6
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12,
+     "purple0": 0,
+     "purple1": 1,
+     "lit": 0.6
+    },
+    {
+     "type": "shadowBeast",
+     "pos": [
+      0,
+      0,
+      -78
+     ],
+     "size": 1.6,
+     "seed": 4,
+     "open": 0.9,
+     "growTo": 1.35,
+     "grow0": -2,
+     "grow1": -1,
+     "burp": [
+      86
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      3.1,
+      -1.3
+     ],
+     "color": "red",
+     "glow": 1.5,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        3.1,
+        -1.3
+       ]
+      },
+      {
+       "f": 40,
+       "pos": [
+        0,
+        5.6,
+        -1.0
+       ]
+      },
+      {
+       "f": 53,
+       "pos": [
+        0,
+        5.6,
+        -1.0
+       ]
+      },
+      {
+       "f": 67,
+       "pos": [
+        0,
+        20.5,
+        -65
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_short",
+     "at": 53
+    },
+    {
+     "type": "pop_b",
+     "at": 86
+    }
+   ]
+  },
+  {
+   "id": "16_ink",
+   "cue": 64,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#05060c",
+     "density": 0.02
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#3a3a5a",
+      "ground": "#101018",
+      "intensity": 0.9
+     },
+     "key": {
+      "color": "#8a8ab0",
+      "intensity": 0.7,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       10,
+       8,
+       20
+      ],
+      "target": [
+       0,
+       10,
+       -30
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       7.799999999999999,
+       8.26,
+       13.5
+      ],
+      "target": [
+       0,
+       10,
+       -30
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11,
+     "dark0": 0,
+     "dark1": 50,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ],
+     "purple0": 0,
+     "purple1": 1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12,
+     "dark0": 0,
+     "dark1": 50,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ],
+     "purple0": 0,
+     "purple1": 1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -17,
+      0,
+      -24
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 13,
+     "dark0": 0,
+     "dark1": 50,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ],
+     "purple0": 0,
+     "purple1": 1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      16,
+      0,
+      -27
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 14,
+     "dark0": 0,
+     "dark1": 50,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ],
+     "purple0": 0,
+     "purple1": 1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      1,
+      0,
+      -32
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 15,
+     "dark0": 0,
+     "dark1": 50,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ],
+     "purple0": 0,
+     "purple1": 1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -28,
+      0,
+      -42
+     ],
+     "height": 18,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 16,
+     "dark0": 0,
+     "dark1": 50,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ],
+     "purple0": 0,
+     "purple1": 1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      27,
+      0,
+      -45
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 17,
+     "dark0": 0,
+     "dark1": 50,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ],
+     "purple0": 0,
+     "purple1": 1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -8,
+      0,
+      -54
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 18,
+     "dark0": 0,
+     "dark1": 50,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ],
+     "purple0": 0,
+     "purple1": 1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      11,
+      0,
+      -60
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 19,
+     "dark0": 0,
+     "dark1": 50,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ],
+     "purple0": 0,
+     "purple1": 1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -20,
+      0,
+      6
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 20,
+     "dark0": 0,
+     "dark1": 50,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ],
+     "purple0": 0,
+     "purple1": 1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      22,
+      0,
+      2
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 21,
+     "dark0": 0,
+     "dark1": 50,
+     "eat": [
+      0,
+      20.5,
+      -65
+     ],
+     "purple0": 0,
+     "purple1": 1
+    },
+    {
+     "type": "shadowBeast",
+     "pos": [
+      0,
+      0,
+      -78
+     ],
+     "size": 1.6,
+     "seed": 4,
+     "open": 0.5,
+     "growTo": 1.35,
+     "grow0": -2,
+     "grow1": -1
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_air",
+     "at": 0
+    },
+    {
+     "type": "hiss",
+     "at": 10,
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "17_notice",
+   "cue": 67,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#05060c",
+     "density": 0.02
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#3a3a5a",
+      "ground": "#101018",
+      "intensity": 0.9
+     },
+     "key": {
+      "color": "#8a8ab0",
+      "intensity": 0.7,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 69,
+       "v": "hollowShock"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "presentPlate",
+       "at": -10
+      }
+     ],
+     "look": [
+      0,
+      0.25
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.2,
+       4.8,
+       8.0
+      ],
+      "target": [
+       0,
+       4.7,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.04,
+       4.795,
+       7.6
+      ],
+      "target": [
+       0,
+       4.7,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lantern",
+     "pos": [
+      0.0,
+      3.3000000000000003,
+      1.5
+     ],
+     "color": "silver",
+     "size": 0.65,
+     "glowFrom": 0.05,
+     "glowTo": 0.6,
+     "g0": 66,
+     "g1": 110
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "at": 81
+    }
+   ]
+  },
+  {
+   "id": "18_silver",
+   "cue": 73,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#05060c",
+     "density": 0.02
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#3a3a5a",
+      "ground": "#101018",
+      "intensity": 0.9
+     },
+     "key": {
+      "color": "#8a8ab0",
+      "intensity": 0.7,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "word": 77,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "presentPlate",
+       "at": -10
+      }
+     ],
+     "look": [
+      0,
+      0.2
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.8,
+       4.4,
+       6.4
+      ],
+      "target": [
+       0.0,
+       3.4,
+       1.3
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.14,
+       4.3500000000000005,
+       6.1450000000000005
+      ],
+      "target": [
+       0.0,
+       3.4,
+       1.3
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lantern",
+     "pos": [
+      0.0,
+      3.3000000000000003,
+      1.5
+     ],
+     "color": "silver",
+     "size": 0.65,
+     "glow": 0.7
+    },
+    {
+     "type": "orbs",
+     "mode": "drift",
+     "centre": [
+      0,
+      3,
+      1
+     ],
+     "box": [
+      4,
+      3,
+      4
+     ],
+     "count": 12,
+     "colors": [
+      "#e8ff8a",
+      "#c8f060"
+     ],
+     "size": [
+      0.15,
+      0.3
+     ],
+     "glow": 1.0,
+     "twinkle": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser",
+     "at": 0,
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "19_whisper",
+   "cue": 80,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#05060c",
+     "density": 0.02
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#3a3a5a",
+      "ground": "#101018",
+      "intensity": 0.9
+     },
+     "key": {
+      "color": "#8a8ab0",
+      "intensity": 0.7,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "firefly",
+     "pos": [
+      -1.6,
+      -0.6
+     ],
+     "yaw": 30,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 83,
+       "v": "dotSmile"
+      }
+     ],
+     "lift": 0.6,
+     "bob": 0.25,
+     "talk": true
+    },
+    {
+     "character": "dauhu",
+     "pos": [
+      1.6,
+      0.4
+     ],
+     "yaw": -30,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "word": 84,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "presentPlate",
+       "at": -10
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.6,
+       5.4,
+       9.2
+      ],
+      "target": [
+       0,
+       4.6,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.47,
+       5.36,
+       8.739999999999998
+      ],
+      "target": [
+       0,
+       4.6,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lantern",
+     "pos": [
+      1.1,
+      3.3000000000000003,
+      1.9000000000000001
+     ],
+     "color": "silver",
+     "size": 0.65,
+     "glow": 0.6
+    },
+    {
+     "type": "orbs",
+     "mode": "drift",
+     "centre": [
+      -1.6,
+      4,
+      -0.6
+     ],
+     "box": [
+      3,
+      3,
+      3
+     ],
+     "count": 14,
+     "colors": [
+      "#e8ff8a",
+      "#c8f060"
+     ],
+     "size": [
+      0.15,
+      0.3
+     ],
+     "glow": 1.0,
+     "twinkle": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_soft",
+     "at": 74
+    }
+   ]
+  },
+  {
+   "id": "20_walk_in",
+   "cue": 87,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#05060c",
+     "density": 0.02
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#3a3a5a",
+      "ground": "#101018",
+      "intensity": 0.9
+     },
+     "key": {
+      "color": "#8a8ab0",
+      "intensity": 0.7,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "word": 89,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": 0
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        6
+       ]
+      },
+      {
+       "f": 160,
+       "pos": [
+        0,
+        -14
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3,
+       4,
+       16
+      ],
+      "target": [
+       0,
+       9,
+       -10
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.0,
+       4.0,
+       4.0
+      ],
+      "target": [
+       0,
+       9,
+       -22
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "shadowBeast",
+     "pos": [
+      0,
+      0,
+      -78
+     ],
+     "size": 1.6,
+     "seed": 4,
+     "open": 1.0,
+     "growTo": 1.35,
+     "grow0": -2,
+     "grow1": -1
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0.9,
+      3.1,
+      4.6
+     ],
+     "color": "silver",
+     "glow": 0.6,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0.9,
+        3.1,
+        4.6
+       ]
+      },
+      {
+       "f": 160,
+       "pos": [
+        0.9,
+        3.1,
+        -15.4
+       ]
+      }
+     ]
+    }
+   ],
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "at": 0,
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "21_inside",
+   "cue": 91,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#14081e",
+     "light": "#2a1438",
+     "straw": "#3a1a4a",
+     "strawCount": 300
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#12061e",
+     "horizon": "#2a0e3a",
+     "gradientHeight": 0.55,
+     "haze": "#2a1040",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#1a0a2a",
+     "density": 0.02
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#8a6ac0",
+      "ground": "#1a0a24",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#d8c0ff",
+      "intensity": 1.4,
+      "from": [
+       0.3,
+       0.8,
+       0.5
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0,
+      2
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 93,
+       "v": "hollowShock"
+      }
+     ],
+     "look": [
+      0,
+      0.3
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       2,
+       3.6,
+       12
+      ],
+      "target": [
+       0,
+       6,
+       -8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.588,
+       3.9744,
+       8.879999999999999
+      ],
+      "target": [
+       0,
+       6,
+       -8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lantern",
+     "pos": [
+      -6,
+      2.5,
+      -6
+     ],
+     "color": "yellow",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 0,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -6,
+        2.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -8,
+        3,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3,
+      9.5,
+      -6
+     ],
+     "color": "red",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 1,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -3,
+        9.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -1,
+        10,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      7.5,
+      -6
+     ],
+     "color": "blue",
+     "glow": 0.8,
+     "bob": 0.6,
+     "seed": 2,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        7.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -2,
+        8,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      3,
+      5.5,
+      -6
+     ],
+     "color": "purple",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 3,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        3,
+        5.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        5,
+        6,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      6,
+      3.5,
+      -6
+     ],
+     "color": "yellow",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 4,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        6,
+        3.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        4,
+        4,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -6,
+      10.5,
+      -11
+     ],
+     "color": "red",
+     "glow": 0.8,
+     "bob": 0.6,
+     "seed": 5,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -6,
+        10.5,
+        -11
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -4,
+        11,
+        -11
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3,
+      8.5,
+      -11
+     ],
+     "color": "blue",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 6,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -3,
+        8.5,
+        -11
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -5,
+        9,
+        -11
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      6.5,
+      -11
+     ],
+     "color": "purple",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 7,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        6.5,
+        -11
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        2,
+        7,
+        -11
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      3,
+      4.5,
+      -11
+     ],
+     "color": "yellow",
+     "glow": 0.8,
+     "bob": 0.6,
+     "seed": 8,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        3,
+        4.5,
+        -11
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        1,
+        5,
+        -11
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      6,
+      2.5,
+      -11
+     ],
+     "color": "red",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 9,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        6,
+        2.5,
+        -11
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        8,
+        3,
+        -11
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -6,
+      9.5,
+      -16
+     ],
+     "color": "blue",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 10,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -6,
+        9.5,
+        -16
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -8,
+        10,
+        -16
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3,
+      7.5,
+      -16
+     ],
+     "color": "purple",
+     "glow": 0.8,
+     "bob": 0.6,
+     "seed": 11,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -3,
+        7.5,
+        -16
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -1,
+        8,
+        -16
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      5.5,
+      -16
+     ],
+     "color": "yellow",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 12,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        5.5,
+        -16
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -2,
+        6,
+        -16
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      3,
+      3.5,
+      -16
+     ],
+     "color": "red",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 13,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        3,
+        3.5,
+        -16
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        5,
+        4,
+        -16
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      6,
+      10.5,
+      -16
+     ],
+     "color": "blue",
+     "glow": 0.8,
+     "bob": 0.6,
+     "seed": 14,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        6,
+        10.5,
+        -16
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        4,
+        11,
+        -16
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -6,
+      8.5,
+      -21
+     ],
+     "color": "purple",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 15,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -6,
+        8.5,
+        -21
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -4,
+        9,
+        -21
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3,
+      6.5,
+      -21
+     ],
+     "color": "yellow",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 16,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -3,
+        6.5,
+        -21
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -5,
+        7,
+        -21
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      4.5,
+      -21
+     ],
+     "color": "red",
+     "glow": 0.8,
+     "bob": 0.6,
+     "seed": 17,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        4.5,
+        -21
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        2,
+        5,
+        -21
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      3,
+      2.5,
+      -21
+     ],
+     "color": "blue",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 18,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        3,
+        2.5,
+        -21
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        1,
+        3,
+        -21
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      6,
+      9.5,
+      -21
+     ],
+     "color": "purple",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 19,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        6,
+        9.5,
+        -21
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        8,
+        10,
+        -21
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0.9,
+      3.1,
+      3.3
+     ],
+     "color": "silver",
+     "glow": 0.6
+    },
+    {
+     "type": "orbs",
+     "mode": "drift",
+     "centre": [
+      0,
+      6,
+      -10
+     ],
+     "box": [
+      26,
+      10,
+      24
+     ],
+     "count": 50,
+     "colors": [
+      "#ffcf4a",
+      "#ff4a3a",
+      "#7ad0ff"
+     ],
+     "size": [
+      0.2,
+      0.4
+     ],
+     "glow": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_air",
+     "at": 0,
+     "gain": -6
+    },
+    {
+     "type": "bell_pop",
+     "at": 102,
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "22_crying",
+   "cue": 98,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#14081e",
+     "light": "#2a1438",
+     "straw": "#3a1a4a",
+     "strawCount": 300
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#12061e",
+     "horizon": "#2a0e3a",
+     "gradientHeight": 0.55,
+     "haze": "#2a1040",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#1a0a2a",
+     "density": 0.02
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#8a6ac0",
+      "ground": "#1a0a24",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#d8c0ff",
+      "intensity": 1.4,
+      "from": [
+       0.3,
+       0.8,
+       0.5
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.8,
+       4.6,
+       1.4000000000000004
+      ],
+      "target": [
+       0,
+       3.6999999999999997,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.14,
+       4.555,
+       1.1300000000000003
+      ],
+      "target": [
+       0,
+       3.6999999999999997,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lantern",
+     "pos": [
+      -6,
+      2.5,
+      -6
+     ],
+     "color": "yellow",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 0,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -6,
+        2.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -8,
+        3,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3,
+      9.5,
+      -6
+     ],
+     "color": "red",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 1,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -3,
+        9.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -1,
+        10,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      7.5,
+      -6
+     ],
+     "color": "blue",
+     "glow": 0.8,
+     "bob": 0.6,
+     "seed": 2,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        7.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -2,
+        8,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      3,
+      5.5,
+      -6
+     ],
+     "color": "purple",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 3,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        3,
+        5.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        5,
+        6,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      6,
+      3.5,
+      -6
+     ],
+     "color": "yellow",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 4,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        6,
+        3.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        4,
+        4,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -6,
+      10.5,
+      -11
+     ],
+     "color": "red",
+     "glow": 0.8,
+     "bob": 0.6,
+     "seed": 5,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -6,
+        10.5,
+        -11
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -4,
+        11,
+        -11
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3,
+      8.5,
+      -11
+     ],
+     "color": "blue",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 6,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -3,
+        8.5,
+        -11
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -5,
+        9,
+        -11
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      6.5,
+      -11
+     ],
+     "color": "purple",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 7,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        6.5,
+        -11
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        2,
+        7,
+        -11
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      3.4,
+      -4
+     ],
+     "color": "#8a6a4a",
+     "glow": 0.25,
+     "size": 1.3,
+     "face": true,
+     "tears": true,
+     "bob": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "type": "drip",
+     "at": 71
+    },
+    {
+     "type": "drip",
+     "at": 82
+    }
+   ]
+  },
+  {
+   "id": "23_never_picked",
+   "cue": 103,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#14081e",
+     "light": "#2a1438",
+     "straw": "#3a1a4a",
+     "strawCount": 300
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#12061e",
+     "horizon": "#2a0e3a",
+     "gradientHeight": 0.55,
+     "haze": "#2a1040",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#1a0a2a",
+     "density": 0.02
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#8a6ac0",
+      "ground": "#1a0a24",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#d8c0ff",
+      "intensity": 1.4,
+      "from": [
+       0.3,
+       0.8,
+       0.5
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       4,
+       6,
+       9
+      ],
+      "target": [
+       0,
+       7,
+       -6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       4.12,
+       6.195,
+       6.074999999999999
+      ],
+      "target": [
+       0,
+       7,
+       -6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "height": 12,
+     "lanterns": 1,
+     "colors": [
+      "#8a6a4a"
+     ],
+     "lit": 0.3,
+     "leaves": "#2a1a34",
+     "seed": 3
+    },
+    {
+     "type": "orbs",
+     "mode": "drift",
+     "centre": [
+      0,
+      8,
+      -10
+     ],
+     "box": [
+      30,
+      12,
+      20
+     ],
+     "count": 30,
+     "colors": [
+      "#c8b8e8"
+     ],
+     "size": [
+      0.2,
+      0.3
+     ],
+     "glow": 0.4,
+     "twinkle": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "type": "clock_tick",
+     "at": 0,
+     "dur": "shot",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "24_it_was",
+   "cue": 110,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#05060c",
+     "density": 0.02
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#3a3a5a",
+      "ground": "#101018",
+      "intensity": 0.9
+     },
+     "key": {
+      "color": "#8a8ab0",
+      "intensity": 0.7,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       6,
+       14,
+       -22
+      ],
+      "target": [
+       0,
+       21,
+       -64
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       4.319999999999999,
+       14.91,
+       -27.46
+      ],
+      "target": [
+       0,
+       21,
+       -64
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "shadowBeast",
+     "pos": [
+      0,
+      0,
+      -78
+     ],
+     "size": 1.6,
+     "seed": 4,
+     "open": 0.1,
+     "growTo": 1.35,
+     "grow0": -2,
+     "grow1": -1
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser",
+     "at": 0,
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "25_pick_down",
+   "cue": 115,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#14081e",
+     "light": "#2a1438",
+     "straw": "#3a1a4a",
+     "strawCount": 300
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#12061e",
+     "horizon": "#2a0e3a",
+     "gradientHeight": 0.55,
+     "haze": "#2a1040",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#1a0a2a",
+     "density": 0.02
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#8a6ac0",
+      "ground": "#1a0a24",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#d8c0ff",
+      "intensity": 1.4,
+      "from": [
+       0.3,
+       0.8,
+       0.5
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0.6,
+      -1.4
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 117,
+       "v": "happyArcs"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "reachForward",
+       "word": 115
+      },
+      {
+       "clip": "presentPlate",
+       "at": -10
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -2.6,
+       5.6,
+       -11
+      ],
+      "target": [
+       0,
+       4,
+       -3
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.37,
+       5.52,
+       -10.6
+      ],
+      "target": [
+       0,
+       4,
+       -3
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lantern",
+     "pos": [
+      -6,
+      2.5,
+      -6
+     ],
+     "color": "yellow",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 0,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -6,
+        2.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -8,
+        3,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3,
+      9.5,
+      -6
+     ],
+     "color": "red",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 1,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -3,
+        9.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -1,
+        10,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      7.5,
+      -6
+     ],
+     "color": "blue",
+     "glow": 0.8,
+     "bob": 0.6,
+     "seed": 2,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        7.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -2,
+        8,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      3,
+      5.5,
+      -6
+     ],
+     "color": "purple",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 3,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        3,
+        5.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        5,
+        6,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      6,
+      3.5,
+      -6
+     ],
+     "color": "yellow",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 4,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        6,
+        3.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        4,
+        4,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -6,
+      10.5,
+      -11
+     ],
+     "color": "red",
+     "glow": 0.8,
+     "bob": 0.6,
+     "seed": 5,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -6,
+        10.5,
+        -11
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -4,
+        11,
+        -11
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      3.4,
+      -4
+     ],
+     "color": "#8a6a4a",
+     "glow": 0.3,
+     "size": 1.0,
+     "face": true,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        3.4,
+        -4
+       ]
+      },
+      {
+       "f": 30,
+       "pos": [
+        0.0,
+        3.1,
+        -2.8
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      1.6,
+      3.1,
+      -2.8
+     ],
+     "color": "silver",
+     "glow": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "at": 10
+    },
+    {
+     "type": "pop_soft_in",
+     "at": 30
+    }
+   ]
+  },
+  {
+   "id": "26_burst",
+   "cue": 118,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#14081e",
+     "light": "#2a1438",
+     "straw": "#3a1a4a",
+     "strawCount": 300
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#12061e",
+     "horizon": "#2a0e3a",
+     "gradientHeight": 0.55,
+     "haze": "#2a1040",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#1a0a2a",
+     "density": 0.02
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#8a6ac0",
+      "ground": "#1a0a24",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#d8c0ff",
+      "intensity": 1.4,
+      "from": [
+       0.3,
+       0.8,
+       0.5
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0.6,
+      -1.4
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "hollowShock"
+      },
+      {
+       "word": 120,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "presentPlate",
+       "at": -10
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.6,
+       4.6,
+       -9
+      ],
+      "target": [
+       0.6,
+       3.6,
+       -2.8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.59,
+       4.55,
+       -8.69
+      ],
+      "target": [
+       0.6,
+       3.6,
+       -2.8
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 35,
+      "f1": 45,
+      "ampDeg": [
+       0.5,
+       0.5
+      ],
+      "mode": "alt",
+      "decay": 0.75
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lantern",
+     "pos": [
+      -6,
+      2.5,
+      -6
+     ],
+     "color": "yellow",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 0,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -6,
+        2.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -8,
+        3,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3,
+      9.5,
+      -6
+     ],
+     "color": "red",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 1,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -3,
+        9.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -1,
+        10,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      7.5,
+      -6
+     ],
+     "color": "blue",
+     "glow": 0.8,
+     "bob": 0.6,
+     "seed": 2,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        7.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -2,
+        8,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      3,
+      5.5,
+      -6
+     ],
+     "color": "purple",
+     "glow": 0.6,
+     "bob": 0.6,
+     "seed": 3,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        3,
+        5.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        5,
+        6,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      6,
+      3.5,
+      -6
+     ],
+     "color": "yellow",
+     "glow": 0.7,
+     "bob": 0.6,
+     "seed": 4,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        6,
+        3.5,
+        -6
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        4,
+        4,
+        -6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -6,
+      10.5,
+      -11
+     ],
+     "color": "red",
+     "glow": 0.8,
+     "bob": 0.6,
+     "seed": 5,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -6,
+        10.5,
+        -11
+       ]
+      },
+      {
+       "f": 400,
+       "pos": [
+        -4,
+        11,
+        -11
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0.0,
+      3.1,
+      -2.8
+     ],
+     "color": "#8a6a4a",
+     "colorTo": "#fff0c8",
+     "c0": 35,
+     "c1": 41,
+     "glowFrom": 0.3,
+     "glowTo": 2.4,
+     "g0": 35,
+     "g1": 41,
+     "face": true,
+     "wobble": [
+      22
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      1.6,
+      3.1,
+      -2.8
+     ],
+     "color": "silver",
+     "glow": 0.6
+    }
+   ],
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "riser_burst",
+     "at": 29
+    }
+   ]
+  },
+  {
+   "id": "27_shatter",
+   "cue": 121,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#05060c",
+     "density": 0.02
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#3a3a5a",
+      "ground": "#101018",
+      "intensity": 0.9
+     },
+     "key": {
+      "color": "#8a8ab0",
+      "intensity": 0.7,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       8,
+       8,
+       -10
+      ],
+      "target": [
+       0,
+       18,
+       -70
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       7.86,
+       9.3,
+       -17.8
+      ],
+      "target": [
+       0,
+       18,
+       -70
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "shadowBeast",
+     "pos": [
+      0,
+      0,
+      -78
+     ],
+     "size": 1.6,
+     "seed": 4,
+     "open": 0.4,
+     "growTo": 1.35,
+     "grow0": -2,
+     "grow1": -1,
+     "shatter": 4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_air",
+     "at": 4
+    },
+    {
+     "type": "bell_pop",
+     "at": 10
+    },
+    {
+     "type": "bell_pop",
+     "at": 24,
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "28_return",
+   "cue": 124,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#2a3458",
+     "density": 0.006
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#c8d4ff",
+      "ground": "#3a4a54",
+      "intensity": 2.0
+     },
+     "key": {
+      "color": "#e8eeff",
+      "intensity": 2.2,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       14,
+       8,
+       12
+      ],
+      "target": [
+       0,
+       12,
+       -30
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       10.915999999999999,
+       8.624,
+       5.448
+      ],
+      "target": [
+       0,
+       12,
+       -30
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11,
+     "silver0": 57,
+     "silver1": 101
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12,
+     "silver0": 57,
+     "silver1": 101
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -17,
+      0,
+      -24
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 13,
+     "silver0": 57,
+     "silver1": 101
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      16,
+      0,
+      -27
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 14,
+     "silver0": 57,
+     "silver1": 101
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      1,
+      0,
+      -32
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 15,
+     "silver0": 57,
+     "silver1": 101
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -28,
+      0,
+      -42
+     ],
+     "height": 18,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 16,
+     "silver0": 57,
+     "silver1": 101
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      27,
+      0,
+      -45
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 17,
+     "silver0": 57,
+     "silver1": 101
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -8,
+      0,
+      -54
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 18,
+     "silver0": 57,
+     "silver1": 101
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      11,
+      0,
+      -60
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 19,
+     "silver0": 57,
+     "silver1": 101
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -20,
+      0,
+      6
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 20,
+     "silver0": 57,
+     "silver1": 101
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      22,
+      0,
+      2
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 21,
+     "silver0": 57,
+     "silver1": 101
+    },
+    {
+     "type": "orbs",
+     "mode": "rise",
+     "fall": true,
+     "centre": [
+      0,
+      18,
+      -30
+     ],
+     "box": [
+      60,
+      30,
+      50
+     ],
+     "count": 70,
+     "colors": [
+      "#ffcf4a",
+      "#ff4a3a",
+      "#7ad0ff",
+      "#e8f0ff"
+     ],
+     "size": [
+      0.4,
+      0.7
+     ],
+     "glow": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "at": 0
+    },
+    {
+     "type": "bell_pop",
+     "at": 57
+    },
+    {
+     "type": "riser",
+     "at": 57,
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "29_silver_forest",
+   "cue": 127,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#2a3458",
+     "density": 0.006
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#c8d4ff",
+      "ground": "#3a4a54",
+      "intensity": 2.0
+     },
+     "key": {
+      "color": "#e8eeff",
+      "intensity": 2.2,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0,
+      4
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 129,
+       "v": "laugh"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "presentPlate",
+       "at": -10
+      }
+     ]
+    },
+    {
+     "character": "villager",
+     "pos": [
+      -4,
+      2
+     ],
+     "yaw": 160,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "word": 129,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "armsUp",
+       "word": 128
+      }
+     ]
+    },
+    {
+     "character": "bin",
+     "pos": [
+      4,
+      3
+     ],
+     "yaw": 200,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "word": 129,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "armsUp",
+       "word": 128
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       2,
+       6,
+       18
+      ],
+      "target": [
+       0,
+       10,
+       -24
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.588,
+       9.623999999999999,
+       11.448
+      ],
+      "target": [
+       0,
+       10,
+       -24
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -17,
+      0,
+      -24
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 13,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      16,
+      0,
+      -27
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 14,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      1,
+      0,
+      -32
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 15,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -28,
+      0,
+      -42
+     ],
+     "height": 18,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 16,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      27,
+      0,
+      -45
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 17,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -8,
+      0,
+      -54
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 18,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      11,
+      0,
+      -60
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 19,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -20,
+      0,
+      6
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 20,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      22,
+      0,
+      2
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 21,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "orbs",
+     "mode": "drift",
+     "centre": [
+      0,
+      90,
+      -150
+     ],
+     "box": [
+      220,
+      50,
+      30
+     ],
+     "count": 80,
+     "colors": [
+      "#ffffff",
+      "#dfe8ff"
+     ],
+     "size": [
+      0.3,
+      0.7
+     ],
+     "glow": 0.8,
+     "twinkle": 0.7
+    },
+    {
+     "type": "orbs",
+     "mode": "drift",
+     "centre": [
+      0,
+      6,
+      -10
+     ],
+     "box": [
+      40,
+      10,
+      30
+     ],
+     "count": 60,
+     "colors": [
+      "#e8ff8a",
+      "#c8f060"
+     ],
+     "size": [
+      0.15,
+      0.3
+     ],
+     "glow": 1.0,
+     "twinkle": 0.9
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "water",
+     "count": 12,
+     "area": [
+      -16,
+      -20,
+      16,
+      -6
+     ],
+     "facing": 0,
+     "cheer": 0.6,
+     "seed": 5,
+     "mood": "cheer"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd_cheer",
+     "at": 6,
+     "dur": "shot",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "30_two_lanterns",
+   "cue": 130,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#3a5a3a",
+     "light": "#5a8a4a",
+     "straw": "#8aa85a",
+     "strawCount": 700
+    }
+   },
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "sky": {
+     "top": "#4f86d8",
+     "horizon": "#b4d2f4",
+     "gradientHeight": 0.5,
+     "haze": "#e2edf9",
+     "hazeHeight": 0.06,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#aebcd8",
+     "cloudCover": 0.36,
+     "cloudScale": 1.3,
+     "cloudSeed": 5
+    },
+    "fog": {
+     "color": "#cfe0e8",
+     "density": 0.006
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.3,
+      "radius": 0.6,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.2,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.05,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1,
+       1,
+       1
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#dfe6ff",
+      "ground": "#9a948c",
+      "intensity": 0.95
+     },
+     "key": {
+      "color": "#fff0d8",
+      "intensity": 3.2,
+      "from": [
+       0.55,
+       0.62,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0,
+      2
+     ],
+     "yaw": 20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 132,
+       "v": "dotSmile"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": 0
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -3,
+        4
+       ]
+      },
+      {
+       "f": 120,
+       "pos": [
+        3,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6,
+       5.4,
+       15
+      ],
+      "target": [
+       -3,
+       4.4,
+       4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       5.4,
+       11.0
+      ],
+      "target": [
+       3,
+       4.4,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11,
+     "lit": 0.3
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12,
+     "lit": 0.3
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -20,
+      0,
+      6
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 20,
+     "lit": 0.3
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      22,
+      0,
+      2
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 21,
+     "lit": 0.3
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -2.1,
+      3.1,
+      5.3
+     ],
+     "color": "silver",
+     "glow": 0.5,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -2.1,
+        3.1,
+        5.3
+       ]
+      },
+      {
+       "f": 120,
+       "pos": [
+        3.9,
+        3.1,
+        1.3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -3.9,
+      3.1,
+      5.3
+     ],
+     "color": "#fff0c8",
+     "glow": 0.5,
+     "face": true,
+     "size": 0.8,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -3.9,
+        3.1,
+        5.3
+       ]
+      },
+      {
+       "f": 120,
+       "pos": [
+        2.1,
+        3.1,
+        1.3
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "at": 6
+    }
+   ]
+  },
+  {
+   "id": "31_new_moon",
+   "cue": 133,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#141c34",
+     "density": 0.009
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#7a88c0",
+      "ground": "#24302a",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#c8d4ff",
+      "intensity": 1.8,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0,
+      4
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 136,
+       "v": "happyArcs"
+      }
+     ],
+     "look": [
+      0,
+      0.4
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3,
+       3.8,
+       14
+      ],
+      "target": [
+       0,
+       26,
+       -50
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.5879999999999996,
+       8.1088,
+       7.343999999999999
+      ],
+      "target": [
+       0,
+       26,
+       -50
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11,
+     "silver0": -2,
+     "silver1": -1,
+     "lit": 0.7
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12,
+     "silver0": -2,
+     "silver1": -1,
+     "lit": 0.7
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -17,
+      0,
+      -24
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 13,
+     "silver0": -2,
+     "silver1": -1,
+     "lit": 0.7
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      16,
+      0,
+      -27
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 14,
+     "silver0": -2,
+     "silver1": -1,
+     "lit": 0.7
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      1,
+      0,
+      -32
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 15,
+     "silver0": -2,
+     "silver1": -1,
+     "lit": 0.7
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -28,
+      0,
+      -42
+     ],
+     "height": 18,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 16,
+     "silver0": -2,
+     "silver1": -1,
+     "lit": 0.7
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      27,
+      0,
+      -45
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 17,
+     "silver0": -2,
+     "silver1": -1,
+     "lit": 0.7
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -8,
+      0,
+      -54
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 18,
+     "silver0": -2,
+     "silver1": -1,
+     "lit": 0.7
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      11,
+      0,
+      -60
+     ],
+     "height": 15,
+     "lanterns": 12,
+     "colors": [
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow",
+      "red"
+     ],
+     "seed": 19,
+     "silver0": -2,
+     "silver1": -1,
+     "lit": 0.7
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      -20,
+      0,
+      6
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 20,
+     "silver0": -2,
+     "silver1": -1,
+     "lit": 0.7
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      22,
+      0,
+      2
+     ],
+     "height": 17,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 21,
+     "silver0": -2,
+     "silver1": -1,
+     "lit": 0.7
+    },
+    {
+     "type": "orbs",
+     "mode": "drift",
+     "centre": [
+      0,
+      90,
+      -150
+     ],
+     "box": [
+      220,
+      50,
+      30
+     ],
+     "count": 80,
+     "colors": [
+      "#ffffff",
+      "#dfe8ff"
+     ],
+     "size": [
+      0.3,
+      0.7
+     ],
+     "glow": 0.8,
+     "twinkle": 0.7
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      6,
+      -10
+     ],
+     "color": "#fff0c8",
+     "face": true,
+     "size": 1.0,
+     "glow": 1.2,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        6,
+        -10
+       ]
+      },
+      {
+       "f": 84,
+       "pos": [
+        0,
+        40,
+        -60
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0,
+      40,
+      -60
+     ],
+     "color": "#fff6d8",
+     "size": 7,
+     "glow": 0.0,
+     "glowFrom": 0,
+     "glowTo": 1.6,
+     "g0": 89,
+     "g1": 109,
+     "bob": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_air",
+     "at": 4
+    },
+    {
+     "type": "riser",
+     "at": 74,
+     "gain": -8
+    },
+    {
+     "type": "bell_pop",
+     "at": 89
+    }
+   ]
+  },
+  {
+   "id": "32_pocket",
+   "cue": 139,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#3a5a3a",
+     "light": "#5a8a4a",
+     "straw": "#8aa85a",
+     "strawCount": 700
+    }
+   },
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "sky": {
+     "top": "#4f86d8",
+     "horizon": "#b4d2f4",
+     "gradientHeight": 0.5,
+     "haze": "#e2edf9",
+     "hazeHeight": 0.06,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#aebcd8",
+     "cloudCover": 0.36,
+     "cloudScale": 1.3,
+     "cloudSeed": 5
+    },
+    "fog": {
+     "color": "#cfe0e8",
+     "density": 0.006
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.3,
+      "radius": 0.6,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.2,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.05,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1,
+       1,
+       1
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#dfe6ff",
+      "ground": "#9a948c",
+      "intensity": 0.95
+     },
+     "key": {
+      "color": "#fff0d8",
+      "intensity": 3.2,
+      "from": [
+       0.55,
+       0.62,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 141,
+       "v": "dotSmile"
+      }
+     ],
+     "look": [
+      0,
+      0.3
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.4,
+       4.8,
+       8.0
+      ],
+      "target": [
+       0,
+       4.7,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.4299999999999998,
+       4.795,
+       7.6
+      ],
+      "target": [
+       0,
+       4.7,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lantern",
+     "pos": [
+      -0.55,
+      4.0,
+      0.62
+     ],
+     "color": "#fff0c8",
+     "size": 0.35,
+     "glow": 0.4,
+     "face": true,
+     "bob": 0.03
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_soft",
+     "at": 13
+    }
+   ]
+  },
+  {
+   "id": "33_question",
+   "cue": 143,
+   "set": "nightField",
+   "setParams": {
+    "houses": {
+     "count": 0
+    },
+    "ground": {
+     "dark": "#1a2a22",
+     "light": "#2e4a3a",
+     "straw": "#4a6a4a",
+     "strawCount": 700
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#070a1c",
+     "horizon": "#1a2244",
+     "gradientHeight": 0.55,
+     "haze": "#1a2a44",
+     "hazeHeight": 0.05,
+     "cloudLight": "#2a3460",
+     "cloudDark": "#070a1c",
+     "cloudCover": 0.15,
+     "cloudScale": 1.3,
+     "cloudSeed": 3
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1,
+     "bloom": {
+      "strength": 0.36,
+      "radius": 0.8,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1
+     },
+     "grade": {
+      "saturation": 1.0,
+      "contrast": 1.0,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       0.98,
+       0.94
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    },
+    "fog": {
+     "color": "#2a3458",
+     "density": 0.006
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#c8d4ff",
+      "ground": "#3a4a54",
+      "intensity": 2.0
+     },
+     "key": {
+      "color": "#e8eeff",
+      "intensity": 2.2,
+      "from": [
+       -0.3,
+       0.7,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 50
+   },
+   "actors": [
+    {
+     "character": "dauhu",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 145,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 148,
+       "v": "happyArcs"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "presentPlate",
+       "at": -10
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 52.6,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       1.2,
+       4.8,
+       8.0
+      ],
+      "target": [
+       8,
+       4.7,
+       0
+      ]
+     },
+     {
+      "f": 4,
+      "pos": [
+       1.2,
+       4.8,
+       8.0
+      ],
+      "target": [
+       0,
+       4.7,
+       0
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.04,
+       4.795,
+       7.6
+      ],
+      "target": [
+       0,
+       4.7,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "lanternTree",
+     "pos": [
+      -9,
+      0,
+      -10
+     ],
+     "height": 13,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 11,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      9,
+      0,
+      -13
+     ],
+     "height": 14,
+     "lanterns": 12,
+     "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red",
+      "yellow"
+     ],
+     "seed": 12,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "lanternTree",
+     "pos": [
+      16,
+      0,
+      -27
+     ],
+     "height": 16,
+     "lanterns": 12,
+     "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "yellow",
+      "yellow",
+      "red"
+     ],
+     "seed": 14,
+     "silver0": -2,
+     "silver1": -1
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      -0.5,
+      3.3000000000000003,
+      1.5
+     ],
+     "color": "silver",
+     "size": 0.65,
+     "glow": 0.6
+    },
+    {
+     "type": "lantern",
+     "pos": [
+      0.5,
+      3.3000000000000003,
+      1.5
+     ],
+     "color": "#fff0c8",
+     "size": 0.8,
+     "glow": 0.7,
+     "face": true
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_short",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

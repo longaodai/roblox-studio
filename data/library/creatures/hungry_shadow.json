@@ -1,0 +1,30 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "shadow beast that eats lantern light, bursts into fireflies",
+  "names": {
+   "jp": "",
+   "vn": "Bóng Đói"
+  },
+  "look": "",
+  "origin": "vn/lantern-forest",
+  "origin_shot": "10_rises",
+  "used_in": [
+   "vn/lantern-forest"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "shadowBeast",
+  "pos": [
+   0,
+   0,
+   -78
+  ],
+  "size": 1.6,
+  "seed": 4,
+  "rise0": 0,
+  "rise1": 71,
+  "open": 0.2
+ }
+}

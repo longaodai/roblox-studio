@@ -1,0 +1,137 @@
+  0  L1     0.00  Ở thị trấn này,
+  1  L1     0.88  nhà không ai xây.
+  2  L1     1.84  Nhà mọc lên
+  3  L1     2.53  từ hạt giống.
+  4  L2     3.57  Năm mười hai tuổi,
+  5  L2     4.54  mỗi đứa trẻ
+  6  L2     5.20  được Ông Túi
+  7  L2     5.90  Hạt tặng một
+  8  L2     6.61  hạt giống.
+  9  L2     7.14  Trồng xuống tối nay,
+ 10  L2     8.19  sáng mai đã
+ 11  L2     8.86  có nhà.
+ 12  L3     9.55  Hạt của Bin
+ 13  L3    10.13  mọc thành biệt
+ 14  L3    10.82  thự ba tầng,
+ 15  L3    11.40  có cả cầu trượt.
+ 16  L4    12.47  Tớ là Đậu Hũ.
+ 17  L4    13.30  Hạt của tớ
+ 18  L4    13.98  nằm dưới đất
+ 19  L4    14.76  một năm rồi.
+ 20  L4    15.49  Không mọc gì cả.
+ 21  L5    16.76  Tớ tưới nước
+ 22  L5    17.54  mỗi sáng,
+ 23  L5    18.08  hát cho nó
+ 24  L5    18.76  nghe mỗi tối.
+ 25  L5    19.54  Đất vẫn phẳng lì.
+ 26  L6    20.86  Bin bảo:
+ 27  L6    21.27  chắc cậu được
+ 28  L6    21.97  phát hạt lép.
+ 29  L7    22.92  Ông Túi Hạt
+ 30  L7    23.55  chỉ gãi bộ
+ 31  L7    24.13  râu bằng rễ cây,
+ 32  L7    24.95  cười bí ẩn:
+ 33  L7    25.54  hạt nào cũng
+ 34  L7    26.20  biết lúc nào
+ 35  L7    26.86  nên mọc.
+ 36  L8    27.58  Rồi một đêm,
+ 37  L8    28.27  bầu trời kêu
+ 38  L8    29.02  rào rào như
+ 39  L8    29.72  mưa đá.
+ 40  L9    30.44  Không phải mưa.
+ 41  L9    31.31  Là Mối Đá.
+ 42  L9    31.94  Hàng triệu con,
+ 43  L9    32.81  bay ra từ
+ 44  L9    33.43  trong núi.
+ 45  L10   34.31  Mối Đá chỉ
+ 46  L10   34.95  ăn một thứ:
+ 47  L10   35.58  nhà mọc từ hạt.
+ 48  L11   36.74  Chúng ăn biệt
+ 49  L11   37.43  thự của Bin
+ 50  L11   38.03  trong ba phút.
+ 51  L11   38.72  Cả cầu trượt.
+ 52  L12   39.67  Đến sáng,
+ 53  L12   40.12  cả thị trấn
+ 54  L12   40.72  không còn một
+ 55  L12   41.41  ngôi nhà nào.
+ 56  L13   42.35  Mọi người ngồi
+ 57  L13   43.12  giữa bãi đất trống,
+ 58  L13   44.11  ôm chăn gối,
+ 59  L13   44.75  nhìn nhau.
+ 60  L14   45.56  Ông Túi Hạt
+ 61  L14   46.29  lục tung cái túi.
+ 62  L14   47.31  Hết sạch hạt rồi.
+ 63  L15   48.63  Chỉ còn một
+ 64  L15   49.36  hạt chưa mọc.
+ 65  L15   50.14  Hạt của tớ.
+ 66  L16   51.13  Ông nhìn nó
+ 67  L16   51.92  rất lâu,
+ 68  L16   52.44  rồi run run nói:
+ 69  L16   53.49  trời ơi.
+ 70  L16   54.02  Đây là hạt
+ 71  L16   54.76  của Cây Mẹ.
+ 72  L17   55.79  Cây Mẹ là
+ 73  L17   56.38  cây đầu tiên
+ 74  L17   57.10  trên đời.
+ 75  L17   57.59  Mọi hạt giống
+ 76  L17   58.36  đều rơi ra
+ 77  L17   58.99  từ nó.
+ 78  L18   59.65  Hạt Cây Mẹ
+ 79  L18   60.13  chỉ chịu mọc
+ 80  L18   60.67  khi không còn
+ 81  L18   61.25  ngôi nhà nào khác.
+ 82  L19   62.30  Nó không cần nước,
+ 83  L19   63.28  không cần hát.
+ 84  L19   64.03  Nó cần cả
+ 85  L19   64.60  thị trấn.
+ 86  L20   65.39  Thế là tất
+ 87  L20   65.96  cả mọi người,
+ 88  L20   66.61  kể cả Bin,
+ 89  L20   67.14  cùng đặt tay
+ 90  L20   67.79  lên mặt đất.
+ 91  L21   68.70  Đất nứt toác.
+ 92  L21   69.42  Một mầm xanh
+ 93  L21   70.14  vọt lên,
+ 94  L21   70.60  cao bằng cột điện,
+ 95  L21   71.59  rồi bằng tháp chuông,
+ 96  L21   72.73  rồi cao hơn
+ 97  L21   73.41  cả núi.
+ 98  L22   74.11  Trên mỗi cành cây,
+ 99  L22   75.01  một ngôi nhà
+100  L22   75.66  nở ra như
+101  L22   76.19  một bông hoa.
+102  L23   77.14  Mối Đá lại
+103  L23   77.85  lao tới.
+104  L23   78.35  Nhưng vỏ Cây
+105  L23   79.15  Mẹ cứng hơn đá.
+106  L23   80.11  Chúng gãy hết răng,
+107  L23   81.26  bay về núi.
+108  L24   82.27  Bây giờ cả
+109  L24   82.81  thị trấn sống
+110  L24   83.47  trên một cái cây.
+111  L25   84.58  Bin vẫn có
+112  L25   85.12  biệt thự.
+113  L25   85.55  Nhưng cầu trượt
+114  L25   86.28  của cậu ấy
+115  L25   86.82  giờ là một
+116  L25   87.36  cành cây dài
+117  L25   87.98  hai trăm mét.
+118  L26   88.90  Còn nhà tớ
+119  L26   89.52  ở trên cùng,
+120  L26   90.18  nhỏ nhất,
+121  L26   90.67  sát ngay các
+122  L26   91.37  vì sao.
+123  L27   92.07  Đêm nào tớ
+124  L27   92.63  cũng nghe Cây
+125  L27   93.32  Mẹ thì thầm.
+126  L27   93.93  Hình như nó
+127  L27   94.53  đang kể về
+128  L27   95.10  khu rừng mà
+129  L27   95.71  nó đến từ đó.
+130  L28   96.69  Nếu được trồng
+131  L28   97.44  một hạt giống,
+132  L28   98.15  cậu muốn nó
+133  L28   98.78  mọc thành ngôi
+134  L28   99.53  nhà thế nào?
+135  L28  100.15  Kể tớ nghe nhé!
+136 phrases from 412 syllables -> projects/vn/seed-houses/words.json

@@ -1,0 +1,53 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Town mayor (VN version)",
+  "names": {
+   "jp": "",
+   "vn": "Ông thị trưởng"
+  },
+  "look": "",
+  "origin": "vn/shadow-ahead",
+  "used_in": [
+   "vn/shadow-ahead"
+  ],
+  "tags": [
+   "town",
+   "adult"
+  ]
+ },
+ "mayor_vn": {
+  "skin": "#e2b493",
+  "hair": {
+   "style": "buzz",
+   "color": "#9a9aa2"
+  },
+  "face": {
+   "eyeColor": "#5a3a2a",
+   "brows": "#8a8a92"
+  },
+  "accessories": [
+   {
+    "type": "necklace",
+    "color": "#e2b13c",
+    "color2": "#e2b13c"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#2c3a6a",
+    "trim": "#e2b13c"
+   },
+   "sleeves": {
+    "color": "#2c3a6a",
+    "cuff": "#e2b13c"
+   },
+   "legs": {
+    "color": "#3a3a44",
+    "shoes": "#2a1c14",
+    "sole": "#2a1c14"
+   }
+  }
+ }
+}

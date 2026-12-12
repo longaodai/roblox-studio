@@ -1,0 +1,63 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Master Turtle, 300-year-old village healer; shell on his back",
+  "names": {
+   "jp": "",
+   "vn": "Thầy Rùa"
+  },
+  "look": "",
+  "origin": "vn/hiccup-dragon",
+  "used_in": [
+   "vn/hiccup-dragon"
+  ],
+  "tags": [
+   "elder",
+   "healer",
+   "animal"
+  ]
+ },
+ "master_turtle": {
+  "skin": "#7ab87a",
+  "hair": {
+   "style": "bald",
+   "color": "#7ab87a"
+  },
+  "face": {
+   "eyeColor": "#2a3a2a",
+   "brows": "#e8e8e0"
+  },
+  "accessories": [
+   {
+    "type": "shell",
+    "color": "#6a5a2a",
+    "color2": "#c8b060"
+   },
+   {
+    "type": "roundGlasses",
+    "color": "#c8962e"
+   },
+   {
+    "type": "beard",
+    "color": "#f4f4f0",
+    "color2": "#e8e8e2"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#d8c8a0",
+    "trim": "#8a6a3a"
+   },
+   "sleeves": {
+    "color": "#7ab87a"
+   },
+   "legs": {
+    "color": "#7ab87a",
+    "length": 0.7,
+    "shoes": "#5a8a5a",
+    "sole": "#5a8a5a"
+   }
+  }
+ }
+}

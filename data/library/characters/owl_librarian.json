@@ -1,0 +1,67 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Madam Owl, librarian of the flying-island library; has read every book",
+  "names": {
+   "jp": "",
+   "vn": "Bà Cú Thủ Thư"
+  },
+  "look": "",
+  "origin": "vn/flying-books",
+  "used_in": [
+   "vn/flying-books"
+  ],
+  "tags": [
+   "library",
+   "owl",
+   "spirit"
+  ]
+ },
+ "owl_librarian": {
+  "skin": "#a8784a",
+  "hair": {
+   "style": "bald",
+   "color": "#7a5434"
+  },
+  "face": {
+   "eyeColor": "#f2b01e",
+   "brows": "#f4e8d0"
+  },
+  "accessories": [
+   {
+    "type": "foxEars",
+    "color": "#7a5434",
+    "color2": "#5a3a22"
+   },
+   {
+    "type": "roundGlasses",
+    "color": "#e2b13c"
+   },
+   {
+    "type": "necklace",
+    "color": "#e2b13c"
+   },
+   {
+    "type": "beak",
+    "color": "#e2a83c",
+    "color2": "#c88a2a"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#8a6038",
+    "color2": "#e8d8b8",
+    "bands": 6
+   },
+   "sleeves": {
+    "color": "#7a5434"
+   },
+   "legs": {
+    "color": "#5a3a22",
+    "shoes": "#e2a83c",
+    "sole": "#e2a83c"
+   }
+  }
+ }
+}

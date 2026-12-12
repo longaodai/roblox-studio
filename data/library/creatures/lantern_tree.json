@@ -1,0 +1,36 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "tree that grows one lantern per person; colour shows the mood",
+  "names": {
+   "jp": "",
+   "vn": "Cây Đèn Lồng"
+  },
+  "look": "",
+  "origin": "vn/lantern-forest",
+  "origin_shot": "01_law",
+  "used_in": [
+   "vn/lantern-forest"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "lanternTree",
+  "pos": [
+   -9,
+   0,
+   -10
+  ],
+  "height": 13,
+  "lanterns": 12,
+  "colors": [
+   "yellow",
+   "red",
+   "blue",
+   "yellow",
+   "yellow",
+   "red"
+  ],
+  "seed": 11
+ }
+}

@@ -1,0 +1,332 @@
+{
+ "_meta": {
+  "kind": "place",
+  "role": "inside a dragon's mouth and throat: red cave, ribs, warm glow",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "vn/hiccup-dragon",
+  "origin_shot": "28_cave",
+  "used_in": [
+   "vn/hiccup-dragon"
+  ],
+  "tags": [
+   "interior",
+   "magic"
+  ]
+ },
+ "shot": {
+  "set": "nightField",
+  "setParams": {
+   "houses": {
+    "count": 0
+   },
+   "ground": {
+    "dark": "#8a2a3a",
+    "light": "#b84a5a"
+   }
+  },
+  "look": "NIGHT_EMBER",
+  "lookOverrides": {
+   "sky": {
+    "top": "#1a0408",
+    "horizon": "#4a1018",
+    "gradientHeight": 0.5,
+    "haze": "#5a1a22",
+    "hazeHeight": 0.1,
+    "cloudLight": "#6a2a30",
+    "cloudDark": "#1a0408",
+    "cloudCover": 0.0,
+    "cloudScale": 1,
+    "cloudSeed": 1
+   },
+   "fog": {
+    "color": "#5a1a24",
+    "density": 0.03
+   },
+   "post": {
+    "toneMapping": "none",
+    "exposure": 1,
+    "bloom": {
+     "strength": 0.4,
+     "radius": 0.8,
+     "threshold": 0.85
+    },
+    "ao": {
+     "radius": 1.5,
+     "intensity": 1
+    },
+    "grade": {
+     "saturation": 1.0,
+     "contrast": 1.0,
+     "lift": [
+      0,
+      0,
+      0
+     ],
+     "gain": [
+      1.03,
+      0.98,
+      0.94
+     ],
+     "gamma": 1,
+     "vignette": 0
+    }
+   },
+   "lights": {
+    "hemi": {
+     "sky": "#ff9a8a",
+     "ground": "#6a1a2a",
+     "intensity": 1.4
+    },
+    "key": {
+     "color": "#ffb090",
+     "intensity": 1.8,
+     "from": [
+      0.3,
+      0.8,
+      0.5
+     ],
+     "shadow": true
+    }
+   }
+  },
+  "shadow": {
+   "focus": [
+    0,
+    0,
+    -8
+   ],
+   "extent": 40
+  },
+  "vfx": [
+   {
+    "type": "props",
+    "items": [
+     {
+      "shape": "box",
+      "pos": [
+       -7,
+       5,
+       -4
+      ],
+      "size": [
+       1.2,
+       12,
+       1.4
+      ],
+      "color": "#c85a6a",
+      "rotZ": 18
+     },
+     {
+      "shape": "box",
+      "pos": [
+       7,
+       5,
+       -4
+      ],
+      "size": [
+       1.2,
+       12,
+       1.4
+      ],
+      "color": "#c85a6a",
+      "rotZ": -18
+     },
+     {
+      "shape": "box",
+      "pos": [
+       -7,
+       5,
+       -12
+      ],
+      "size": [
+       1.2,
+       12,
+       1.4
+      ],
+      "color": "#c85a6a",
+      "rotZ": 18
+     },
+     {
+      "shape": "box",
+      "pos": [
+       7,
+       5,
+       -12
+      ],
+      "size": [
+       1.2,
+       12,
+       1.4
+      ],
+      "color": "#c85a6a",
+      "rotZ": -18
+     },
+     {
+      "shape": "box",
+      "pos": [
+       -7,
+       5,
+       -20
+      ],
+      "size": [
+       1.2,
+       12,
+       1.4
+      ],
+      "color": "#c85a6a",
+      "rotZ": 18
+     },
+     {
+      "shape": "box",
+      "pos": [
+       7,
+       5,
+       -20
+      ],
+      "size": [
+       1.2,
+       12,
+       1.4
+      ],
+      "color": "#c85a6a",
+      "rotZ": -18
+     },
+     {
+      "shape": "box",
+      "pos": [
+       -7,
+       5,
+       -28
+      ],
+      "size": [
+       1.2,
+       12,
+       1.4
+      ],
+      "color": "#c85a6a",
+      "rotZ": 18
+     },
+     {
+      "shape": "box",
+      "pos": [
+       7,
+       5,
+       -28
+      ],
+      "size": [
+       1.2,
+       12,
+       1.4
+      ],
+      "color": "#c85a6a",
+      "rotZ": -18
+     },
+     {
+      "shape": "box",
+      "pos": [
+       -7,
+       5,
+       -36
+      ],
+      "size": [
+       1.2,
+       12,
+       1.4
+      ],
+      "color": "#c85a6a",
+      "rotZ": 18
+     },
+     {
+      "shape": "box",
+      "pos": [
+       7,
+       5,
+       -36
+      ],
+      "size": [
+       1.2,
+       12,
+       1.4
+      ],
+      "color": "#c85a6a",
+      "rotZ": -18
+     },
+     {
+      "shape": "box",
+      "pos": [
+       0,
+       10.6,
+       -4
+      ],
+      "size": [
+       12,
+       1.2,
+       1.4
+      ],
+      "color": "#c85a6a"
+     },
+     {
+      "shape": "box",
+      "pos": [
+       0,
+       10.6,
+       -12
+      ],
+      "size": [
+       12,
+       1.2,
+       1.4
+      ],
+      "color": "#c85a6a"
+     },
+     {
+      "shape": "box",
+      "pos": [
+       0,
+       10.6,
+       -20
+      ],
+      "size": [
+       12,
+       1.2,
+       1.4
+      ],
+      "color": "#c85a6a"
+     },
+     {
+      "shape": "box",
+      "pos": [
+       0,
+       10.6,
+       -28
+      ],
+      "size": [
+       12,
+       1.2,
+       1.4
+      ],
+      "color": "#c85a6a"
+     },
+     {
+      "shape": "box",
+      "pos": [
+       0,
+       10.6,
+       -36
+      ],
+      "size": [
+       12,
+       1.2,
+       1.4
+      ],
+      "color": "#c85a6a"
+     }
+    ]
+   }
+  ]
+ }
+}

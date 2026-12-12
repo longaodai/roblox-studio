@@ -1,0 +1,154 @@
+{
+ "dauhu": {
+  "skin": "#e8b994",
+  "hair": {
+   "style": "feathered",
+   "color": "#e4e8ee"
+  },
+  "face": {
+   "eyeColor": "#3a9ad8",
+   "brows": "#b4bcc8"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#16171b",
+    "strip": "#b9bec7",
+    "trim": "#4dd6a8"
+   },
+   "sleeves": {
+    "color": "#4dd6a8",
+    "cuff": "#16171b",
+    "stripe": "#16171b"
+   },
+   "legs": {
+    "color": "#1b1d22",
+    "shoes": "#f5f5f5",
+    "sole": "#4dd6a8"
+   }
+  }
+ },
+ "bin": {
+  "skin": "#d8a47e",
+  "hair": {
+   "style": "molded",
+   "color": "#1a1820"
+  },
+  "face": {
+   "eyeColor": "#c0392b",
+   "brows": "#1c1a1e"
+  },
+  "accessories": [
+   {
+    "type": "capBack",
+    "color": "#c8302a",
+    "color2": "#f2c94a"
+   },
+   {
+    "type": "wristband",
+    "color": "#1c1a20",
+    "color2": "#1c1a20"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "jersey",
+    "color": "#c8302a",
+    "trim": "#f2c94a",
+    "number": "1"
+   },
+   "sleeves": {
+    "color": "#c8302a",
+    "length": 0.42,
+    "stripe": "#f2c94a"
+   },
+   "legs": {
+    "color": "#1f1f26",
+    "length": 0.62,
+    "shoes": "#c8302a",
+    "sole": "#f2f2f2"
+   }
+  }
+ },
+ "wind": {
+  "skin": "#c8946a",
+  "hair": {
+   "style": "longSoft",
+   "color": "#e8e4dc",
+   "accent": "#5ab0c8"
+  },
+  "face": {
+   "eyeColor": "#3a6a8a",
+   "lashes": true,
+   "brows": "#c8c0b0"
+  },
+  "accessories": [
+   {
+    "type": "scarf",
+    "color": "#e8d8b8",
+    "color2": "#5ab0c8"
+   },
+   {
+    "type": "hood",
+    "color": "#d8c49a"
+   },
+   {
+    "type": "necklace",
+    "color": "#7ae0f0",
+    "color2": "#3a9ab0"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#d8c49a",
+    "trim": "#5ab0c8"
+   },
+   "sleeves": {
+    "color": "#d8c49a"
+   },
+   "legs": {
+    "color": "#a8885a",
+    "shoes": "#5a4028",
+    "sole": "#3a2a1a"
+   }
+  }
+ },
+ "trader": {
+  "skin": "#b07a52",
+  "hair": {
+   "style": "beanie",
+   "color": "#c8503a"
+  },
+  "face": {
+   "eyeColor": "#2a1a10",
+   "brows": "#2a1a10"
+  },
+  "accessories": [
+   {
+    "type": "scarf",
+    "color": "#e8c04a"
+   },
+   {
+    "type": "beard",
+    "color": "#3a2a1a"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#e8d8b0",
+    "color2": "#c8503a",
+    "bands": 5
+   },
+   "sleeves": {
+    "color": "#e8d8b0"
+   },
+   "legs": {
+    "color": "#7a5a3a",
+    "shoes": "#4a3020",
+    "sole": "#2a1a10"
+   }
+  }
+ }
+}

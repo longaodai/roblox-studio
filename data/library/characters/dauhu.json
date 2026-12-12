@@ -1,0 +1,66 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "VN narrator (always). Yuki's head, varsity jacket outfit",
+  "names": {
+   "jp": "",
+   "vn": "Đậu Hũ"
+  },
+  "look": "Đậu Hũ, narrator and hero of every Đậu Hũ Đây video. Head (skin, hair, face) = the base hero silver_hoodie_boy.json unchanged; outfit = the channel's black varsity with mint sleeves over a grey tee, black joggers, white sneakers (owner, 2026-12-08). Cast key dauhu.",
+  "origin": "vn/shadow-ahead",
+  "used_in": [
+   "vn/shadow-ahead",
+   "vn/grandma-doors",
+   "vn/rain-cloud",
+   "vn/tied-bin",
+   "vn/health-bars",
+   "vn/sky-fish",
+   "vn/dream-market",
+   "vn/moon-train",
+   "vn/flying-books",
+   "vn/seed-houses",
+   "vn/hiccup-dragon",
+   "vn/rainbow-bridge",
+   "vn/lantern-forest",
+   "vn/singing-desert",
+   "vn/mirror-city",
+   "vn/snow-globe",
+   "vn/thunder-pets",
+   "vn/walking-islands"
+  ],
+  "tags": [
+   "recurring",
+   "narrator",
+   "vn"
+  ]
+ },
+ "dauhu": {
+  "skin": "#e8b994",
+  "hair": {
+   "style": "feathered",
+   "color": "#e4e8ee"
+  },
+  "face": {
+   "eyeColor": "#3a9ad8",
+   "brows": "#b4bcc8"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#16171b",
+    "strip": "#b9bec7",
+    "trim": "#4dd6a8"
+   },
+   "sleeves": {
+    "color": "#4dd6a8",
+    "cuff": "#16171b",
+    "stripe": "#16171b"
+   },
+   "legs": {
+    "color": "#1b1d22",
+    "shoes": "#f5f5f5",
+    "sole": "#4dd6a8"
+   }
+  }
+ }
+}

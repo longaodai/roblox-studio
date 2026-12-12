@@ -1,0 +1,155 @@
+  0  L1     0.00  Ở thế giới này,
+  1  L1     0.80  sách có cánh.
+  2  L2     1.77  Mỗi cuốn sách
+  3  L2     2.45  tự bay đi
+  4  L2     2.96  tìm người cần
+  5  L2     3.64  đọc nó,
+  6  L2     4.00  rồi đậu lên
+  7  L2     4.60  vai người đó.
+  8  L3     5.54  Người buồn được
+  9  L3     6.29  sách cười.
+ 10  L3     6.77  Người lạc đường
+ 11  L3     7.52  được sách bản đồ.
+ 12  L4     8.66  Tớ là Đậu Hũ.
+ 13  L4     9.38  Và chưa có
+ 14  L4     9.98  cuốn sách nào
+ 15  L4    10.70  chịu đậu lên
+ 16  L4    11.38  vai tớ.
+ 17  L5    12.07  Tớ đứng giữa
+ 18  L5    12.80  thư viện cả
+ 19  L5    13.48  buổi chiều,
+ 20  L5    14.07  giơ tay như
+ 21  L5    14.75  cái cây.
+ 22  L5    15.21  Sách bay vòng
+ 23  L5    15.98  qua tớ.
+ 24  L6    16.69  Bin thì vai
+ 25  L6    17.29  nào cũng có sách,
+ 26  L6    18.12  đi như con công.
+ 27  L7    19.21  Thư viện ở
+ 28  L7    19.80  trên một hòn
+ 29  L7    20.47  đảo bay.
+ 30  L7    20.89  Ở đó có
+ 31  L7    21.36  bà Cú Thủ Thư,
+ 32  L7    22.12  đã đọc hết
+ 33  L7    22.71  mọi cuốn sách
+ 34  L7    23.43  trên đời.
+ 35  L8    24.19  Bà bảo:
+ 36  L8    24.57  sách nào cũng
+ 37  L8    25.28  biết chủ của nó.
+ 38  L8    26.12  Chắc sách của
+ 39  L8    26.84  cháu chưa được viết.
+ 40  L9    28.14  Rồi một đêm,
+ 41  L9    28.71  cuốn sách lớn
+ 42  L9    29.36  nhất thư viện
+ 43  L9    30.00  thức dậy.
+ 44  L10   30.71  Cuốn Sách Tên.
+ 45  L10   31.38  Cuốn sách giữ
+ 46  L10   32.05  tên của tất
+ 47  L10   32.64  cả mọi người.
+ 48  L11   33.56  Nó mở toang bìa,
+ 49  L11   34.41  và hút hết
+ 50  L11   35.01  chữ trên đời
+ 51  L11   35.69  vào trong.
+ 52  L12   36.50  Tên trên biển
+ 53  L12   37.20  hiệu bay đi.
+ 54  L12   37.82  Tên trên cửa
+ 55  L12   38.48  nhà bay đi.
+ 56  L12   39.06  Rồi tên trong
+ 57  L12   39.76  đầu người ta
+ 58  L12   40.42  cũng bay đi.
+ 59  L13   41.34  Sáng hôm sau,
+ 60  L13   42.02  Bin đứng trước
+ 61  L13   42.78  gương hỏi:
+ 62  L13   43.29  cậu là ai thế?
+ 63  L14   44.35  Mẹ gọi tớ là:
+ 64  L14   45.50  ờ,
+ 65  L14   45.70  con.
+ 66  L15   46.34  Cả thị trấn
+ 67  L15   46.98  quên tên nhau.
+ 68  L15   47.72  Không ai biết
+ 69  L15   48.45  mình là ai.
+ 70  L16   49.35  Trừ tớ.
+ 71  L16   49.90  Tớ vẫn nhớ
+ 72  L16   50.73  tên mình.
+ 73  L16   51.39  Đậu Hũ.
+ 74  L17   52.23  Bà Cú bay xuống,
+ 75  L17   53.09  lông dựng đứng.
+ 76  L17   53.85  Cháu không bị
+ 77  L17   54.57  mất tên,
+ 78  L17   55.00  vì tên cháu
+ 79  L17   55.64  chưa nằm trong
+ 80  L17   56.40  cuốn sách nào.
+ 81  L18   57.42  Chỉ có cháu
+ 82  L18   57.95  vào được bên
+ 83  L18   58.51  trong Cuốn Sách Tên.
+ 84  L19   59.66  Tụi sách nhỏ
+ 85  L19   60.37  chở tớ bay
+ 86  L19   60.99  lên đảo.
+ 87  L19   61.44  Lần đầu tiên,
+ 88  L19   62.15  sách chịu chạm
+ 89  L19   62.95  vào tớ.
+ 90  L20   63.65  Cuốn Sách Tên
+ 91  L20   64.33  to bằng ngôi nhà,
+ 92  L20   65.16  trang giấy lật
+ 93  L20   65.87  phần phật như sóng.
+ 94  L21   67.08  Bên trong là
+ 95  L21   67.74  một cơn lốc chữ.
+ 96  L21   68.56  Hàng triệu cái
+ 97  L21   69.30  tên quay tròn,
+ 98  L21   70.00  không tìm được
+ 99  L21   70.73  đường về.
+100  L22   71.49  Tớ chụp lấy
+101  L22   72.35  từng cái tên,
+102  L22   73.27  đọc to lên.
+103  L22   74.07  Bin.
+104  L22   74.36  Na.
+105  L22   74.59  Bác bánh mì.
+106  L23   75.75  Mỗi cái tên
+107  L23   76.29  được đọc lên
+108  L23   76.87  lại bay vụt
+109  L23   77.42  về đúng chủ
+110  L23   77.96  của nó.
+111  L24   78.58  Nhưng còn hàng
+112  L24   79.34  triệu cái tên.
+113  L24   80.06  Tớ đọc đến
+114  L24   80.66  khàn cả giọng.
+115  L25   81.68  Thế là tụi
+116  L25   82.32  sách bay vào,
+117  L25   83.05  mỗi cuốn đọc
+118  L25   83.79  một cái tên.
+119  L25   84.47  Cả thư viện
+120  L25   85.16  đồng thanh.
+121  L26   86.06  Cơn lốc chữ
+122  L26   86.66  vỡ tung,
+123  L26   87.06  bay về khắp
+124  L26   87.66  thị trấn như
+125  L26   88.31  một trận mưa sao.
+126  L27   89.45  Cuốn Sách Tên
+127  L27   90.28  gập bìa lại,
+128  L27   91.01  ngủ tiếp.
+129  L27   91.54  Lần này,
+130  L27   92.03  bà Cú khóa
+131  L27   92.71  nó bằng ba
+132  L27   93.40  ổ khóa.
+133  L28   94.13  Sáng hôm sau,
+134  L28   94.81  Bin gọi tên
+135  L28   95.45  tớ to đến
+136  L28   96.00  mức cả phố
+137  L28   96.60  quay lại.
+138  L29   97.36  Còn trên vai tớ,
+139  L29   98.18  có một cuốn
+140  L29   98.79  sách nhỏ đang đậu.
+141  L30   99.98  Bìa nó ghi:
+142  L30  100.64  Đậu Hũ.
+143  L30  101.07  Trang đầu tiên
+144  L30  101.92  vẫn còn trống.
+145  L31  103.03  Bà Cú bảo:
+146  L31  103.64  cuốn này,
+147  L31  104.16  cháu phải tự viết.
+148  L32  105.51  Nếu có một
+149  L32  106.15  cuốn sách đậu
+150  L32  106.93  lên vai cậu,
+151  L32  107.61  cậu muốn đó
+152  L32  108.30  là sách gì?
+153  L32  108.94  Kể tớ nghe nhé!
+154 phrases from 447 syllables -> projects/vn/flying-books/words.json

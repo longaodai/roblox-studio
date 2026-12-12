@@ -1,0 +1,52 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Town mayor",
+  "names": {
+   "jp": "町長",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/voice-butterfly",
+  "used_in": [
+   "jp/voice-butterfly",
+   "jp/star-fall"
+  ],
+  "tags": [
+   "town",
+   "adult"
+  ]
+ },
+ "mayor": {
+  "skin": "#e0b08c",
+  "hair": {
+   "style": "sidePart",
+   "color": "#b8b8bc"
+  },
+  "face": {
+   "eyeColor": "#4a3a2a",
+   "brows": "#9a9aa0"
+  },
+  "accessories": [
+   {
+    "type": "glasses",
+    "color": "#2a2a2e"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "jacket",
+    "color": "#3a4256",
+    "inner": "#f4f2ee",
+    "trim": "#c8a040"
+   },
+   "sleeves": {
+    "color": "#3a4256"
+   },
+   "legs": {
+    "color": "#2e3444",
+    "shoes": "#1a1a1e"
+   }
+  }
+ }
+}

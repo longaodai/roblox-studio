@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "a sleeping dragon that is the mountain behind the village; breathes seasons, hiccups, sneezes",
+  "names": {
+   "jp": "",
+   "vn": "Rồng Núi"
+  },
+  "look": "",
+  "origin": "vn/hiccup-dragon",
+  "origin_shot": "01_law",
+  "used_in": [
+   "vn/hiccup-dragon"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "sleepDragon",
+  "pos": [
+   0,
+   0,
+   -190
+  ],
+  "size": 3.2,
+  "seed": 2
+ }
+}

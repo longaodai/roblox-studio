@@ -1,0 +1,54 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Teacher",
+  "names": {
+   "jp": "先生",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/liar-hair",
+  "used_in": [
+   "jp/liar-hair"
+  ],
+  "tags": [
+   "school",
+   "adult"
+  ]
+ },
+ "teacher": {
+  "skin": "#d9a37c",
+  "hair": {
+   "style": "buzz",
+   "color": "#2a2420"
+  },
+  "face": {
+   "eyeColor": "#4a3426",
+   "brows": "#2a2420"
+  },
+  "accessories": [
+   {
+    "type": "necklace",
+    "color": "#f2f4f6",
+    "color2": "#c0392b"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "jacket",
+    "color": "#26346a",
+    "inner": "#f2f0ea",
+    "trim": "#f2f0ea"
+   },
+   "sleeves": {
+    "color": "#26346a",
+    "stripe": "#f2f0ea"
+   },
+   "legs": {
+    "color": "#26346a",
+    "shoes": "#f2f2f2",
+    "sole": "#26346a"
+   }
+  }
+ }
+}

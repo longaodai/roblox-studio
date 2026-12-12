@@ -1,0 +1,33 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Sky dragon of blue fire",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/laugh-float",
+  "origin_shot": "57_dragonup",
+  "used_in": [
+   "jp/laugh-float"
+  ],
+  "tags": [
+   "myth",
+   "dragon",
+   "wow"
+  ]
+ },
+ "vfx": {
+  "type": "dragon",
+  "centre": [
+   0,
+   3,
+   2
+  ],
+  "length": 44,
+  "radius": 1.7,
+  "amp": 5,
+  "appear": 0
+ }
+}

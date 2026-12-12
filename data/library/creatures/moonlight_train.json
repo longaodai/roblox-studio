@@ -1,0 +1,39 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "train made of moonlight riding a glowing rail through the sky",
+  "names": {
+   "jp": "",
+   "vn": "Tàu ánh trăng"
+  },
+  "look": "",
+  "origin": "vn/moon-train",
+  "origin_shot": "01_station_moon",
+  "used_in": [
+   "vn/moon-train"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "moonTrain",
+  "path": [
+   [
+    -140,
+    90,
+    -170
+   ],
+   [
+    -60,
+    50,
+    -110
+   ],
+   [
+    -10,
+    24,
+    -50
+   ]
+  ],
+  "f0": 0,
+  "f1": 120
+ }
+}

@@ -1,0 +1,146 @@
+  0  L1     0.00  Ở thế giới này,
+  1  L1     0.81  giấc mơ được
+  2  L1     1.49  bán ở chợ đêm.
+  3  L2     2.56  Mỗi sáng,
+  4  L2     3.01  người ta nhốt
+  5  L2     3.71  giấc mơ đêm
+  6  L2     4.32  qua vào lọ
+  7  L2     4.89  thủy tinh.
+  8  L3     5.68  Mơ bay thì
+  9  L3     6.39  lọ xanh.
+ 10  L3     6.91  Mơ ăn kem
+ 11  L3     7.57  thì lọ hồng.
+ 12  L3     8.33  Ác mộng thì
+ 13  L3     9.09  đen sì.
+ 14  L4     9.85  Tối đến,
+ 15  L4    10.27  cả thị trấn
+ 16  L4    10.90  mang lọ ra
+ 17  L4    11.49  chợ đổi cho nhau.
+ 18  L5    12.67  Tớ là Đậu Hũ.
+ 19  L5    13.43  Và tớ chưa
+ 20  L5    14.05  từng mơ một
+ 21  L5    14.71  lần nào.
+ 22  L6    15.46  Đặt lưng là ngủ,
+ 23  L6    16.40  mở mắt là sáng.
+ 24  L6    17.30  Lọ của tớ
+ 25  L6    17.92  lúc nào cũng
+ 26  L6    18.67  trống trơn.
+ 27  L7    19.59  Bin hay lắc
+ 28  L7    20.24  lọ tớ rao:
+ 29  L7    20.81  lọ không khí đây!
+ 30  L8    22.03  Rồi một đêm,
+ 31  L8    22.66  chợ có một
+ 32  L8    23.24  người bán hàng mới.
+ 33  L9    24.50  Ông ta đeo
+ 34  L9    25.11  mặt nạ cười,
+ 35  L9    25.76  mua mọi giấc
+ 36  L9    26.46  mơ giá gấp đôi.
+ 37  L10   27.59  Ai cũng bán.
+ 38  L10   28.27  Bán sạch.
+ 39  L10   28.76  Bin bán luôn
+ 40  L10   29.48  cả giấc mơ
+ 41  L10   30.11  được làm siêu sao.
+ 42  L11   31.40  Sáng hôm sau,
+ 43  L11   32.06  không ai thức dậy.
+ 44  L12   33.27  Bin ngủ gục
+ 45  L12   33.94  trên xe đạp.
+ 46  L12   34.60  Bác bánh mì
+ 47  L12   35.27  ngủ quên bên lò.
+ 48  L13   36.47  Chỉ có tớ
+ 49  L13   37.06  còn thức.
+ 50  L13   37.56  Vì tớ chẳng
+ 51  L13   38.25  có gì để bán.
+ 52  L14   39.33  Đêm đó,
+ 53  L14   39.74  một con mèo
+ 54  L14   40.43  ba đuôi gõ
+ 55  L14   41.07  cửa sổ phòng tớ.
+ 56  L15   42.28  Nó nói:
+ 57  L15   42.76  tớ là Mướp,
+ 58  L15   43.49  mèo canh chợ.
+ 59  L15   44.33  Gã mặt nạ
+ 60  L15   45.02  là Ông Chủ
+ 61  L15   45.75  Chợ Ngủ.
+ 62  L16   46.58  Hắn gom giấc
+ 63  L16   47.29  mơ để thắp
+ 64  L16   47.91  đèn lồng.
+ 65  L16   48.40  Đèn càng sáng,
+ 66  L16   49.16  người ta càng
+ 67  L16   49.91  không dậy nổi.
+ 68  L17   50.97  Mướp dẫn tớ
+ 69  L17   51.64  băng qua chợ.
+ 70  L17   52.35  Hàng nghìn lọ
+ 71  L17   53.10  trống treo lủng lẳng.
+ 72  L18   54.51  Cuối chợ là
+ 73  L18   55.13  cái đèn lồng
+ 74  L18   55.78  to bằng ngôi nhà,
+ 75  L18   56.64  bên trong giấc
+ 76  L18   57.37  mơ xoay tròn.
+ 77  L19   58.32  Gã mặt nạ
+ 78  L19   58.92  quay lại.
+ 79  L19   59.43  Nhìn khắp nơi,
+ 80  L19   60.21  nhưng không thấy tớ.
+ 81  L20   61.62  Mướp thì thầm:
+ 82  L20   62.39  hắn chỉ thấy
+ 83  L20   63.11  người có giấc mơ.
+ 84  L20   64.06  Cậu thì không có.
+ 85  L21   65.31  Thì ra,
+ 86  L21   65.67  cái tật kì
+ 87  L21   66.23  cục nhất của
+ 88  L21   66.88  tớ lại biến
+ 89  L21   67.48  tớ thành vô hình.
+ 90  L22   68.62  Tớ đi ngang
+ 91  L22   69.31  qua hắn.
+ 92  L22   69.76  Ngay trước mũi hắn.
+ 93  L22   70.81  Hắn vẫn đang tìm.
+ 94  L23   72.06  Tớ trèo lên
+ 95  L23   72.68  đỉnh đèn lồng,
+ 96  L23   73.39  và nhấc cái
+ 97  L23   74.01  nắp ra.
+ 98  L24   74.68  Hàng nghìn giấc
+ 99  L24   75.47  mơ ùa lên trời,
+100  L24   76.26  như pháo hoa
+101  L24   76.93  bay ngược.
+102  L25   77.73  Giấc mơ xanh
+103  L25   78.42  bay về nhà Bin.
+104  L25   79.23  Giấc mơ nào
+105  L25   79.88  cũng tìm đúng
+106  L25   80.61  cửa sổ của nó.
+107  L26   81.68  Gã mặt nạ
+108  L26   82.27  hét lên,
+109  L26   82.72  rồi tan thành
+110  L26   83.50  khói tím.
+111  L27   84.30  Sáng hôm sau,
+112  L27   85.03  cả thị trấn
+113  L27   85.72  thức dậy,
+114  L27   86.23  ngáp dài,
+115  L27   86.73  chẳng ai nhớ gì.
+116  L28   87.95  Bin kể cậu
+117  L28   88.57  ấy vừa mơ
+118  L28   89.13  làm siêu sao.
+119  L29   90.13  Còn tớ,
+120  L29   90.62  đêm đó,
+121  L29   91.11  lần đầu tiên
+122  L29   91.98  trong đời,
+123  L29   92.63  tớ mơ.
+124  L30   93.37  Tớ mơ thấy
+125  L30   93.88  một con mèo
+126  L30   94.44  ba đuôi ngồi
+127  L30   95.02  bán lọ ở
+128  L30   95.47  một góc chợ.
+129  L31   96.32  Sáng ra,
+130  L31   96.75  trong lọ của
+131  L31   97.44  tớ có một
+132  L31   98.00  giấc mơ màu
+133  L31   98.64  vàng óng.
+134  L32   99.42  Tớ không bán đâu.
+135  L32  100.28  Mướp bảo lọ
+136  L32  100.89  vàng là loại
+137  L32  101.54  hiếm nhất chợ.
+138  L33  102.54  Mà khoan.
+139  L33  103.00  Sao Mướp biết
+140  L33  103.71  tớ mơ thấy
+141  L33  104.29  nó nhỉ?
+142  L34  104.97  Cậu sẽ bán
+143  L34  105.60  giấc mơ nào?
+144  L34  106.28  Kể tớ nghe nhé!
+145 phrases from 433 syllables -> projects/vn/dream-market/words.json

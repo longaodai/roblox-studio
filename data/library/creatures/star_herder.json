@@ -1,0 +1,28 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "the Star Herder: mountain-high night-blue deer with constellations in its antlers",
+  "names": {
+   "jp": "星飼いさま",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/star-fall",
+  "origin_shot": "17_antlers",
+  "used_in": [
+   "jp/star-fall"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "starDeer",
+  "pos": [
+   0,
+   0,
+   -105
+  ],
+  "size": 1.25,
+  "yaw": 0,
+  "antler": 0.25
+ }
+}

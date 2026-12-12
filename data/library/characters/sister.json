@@ -1,0 +1,75 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Little sister (recurring)",
+  "names": {
+   "jp": "ピップ (Pip)",
+   "vn": "Na"
+  },
+  "look": "Recurring cast: the little sister. Orange pigtails with yellow ribbons (style pigtails), star tee, backpack.",
+  "origin": "jp/steam-mood",
+  "used_in": [
+   "jp/steam-mood",
+   "jp/worry-clouds",
+   "jp/liar-hair",
+   "jp/word-budget",
+   "jp/laugh-float",
+   "jp/shadow-out",
+   "jp/voice-butterfly",
+   "vn/shadow-ahead",
+   "vn/grandma-doors",
+   "vn/rain-cloud",
+   "vn/tied-bin",
+   "vn/health-bars",
+   "vn/mirror-city"
+  ],
+  "tags": [
+   "recurring",
+   "family"
+  ]
+ },
+ "sister": {
+  "skin": "#f0c8a4",
+  "hair": {
+   "style": "pigtails",
+   "color": "#d9772b",
+   "accent": "#f2c94a"
+  },
+  "face": {
+   "eyeColor": "#4a8a3a",
+   "lashes": true,
+   "freckles": true,
+   "brows": "#a8541c"
+  },
+  "accessories": [
+   {
+    "type": "backpack",
+    "color": "#f2c94a",
+    "color2": "#8e5ac8"
+   },
+   {
+    "type": "wristband",
+    "color": "#e84a8a"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "tee",
+    "color": "#8e5ac8",
+    "print": "star",
+    "printColor": "#f2c94a",
+    "yoke": "#f2c94a"
+   },
+   "sleeves": {
+    "color": "#8e5ac8",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#3c3a48",
+    "length": 0.6,
+    "shoes": "#e84a8a",
+    "sole": "#f2f0ee"
+   }
+  }
+ }
+}

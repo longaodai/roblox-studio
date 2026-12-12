@@ -1,0 +1,29 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "clear glass serpent that swallows sound, coughs out notes",
+  "names": {
+   "jp": "",
+   "vn": "Rắn Kính"
+  },
+  "look": "",
+  "origin": "vn/singing-desert",
+  "origin_shot": "13_river",
+  "used_in": [
+   "vn/singing-desert"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "glassSerpent",
+  "pos": [
+   0,
+   0,
+   -42
+  ],
+  "size": 1.2,
+  "height": 24,
+  "seed": 3,
+  "open": 0.1
+ }
+}

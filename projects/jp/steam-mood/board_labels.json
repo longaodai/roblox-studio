@@ -1,0 +1,1082 @@
+[
+ {
+  "n": 1,
+  "id": "01_world",
+  "t": 0,
+  "dur": 1.1,
+  "line": "この 世界では",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 2,
+  "id": "02_feel",
+  "t": 1.1,
+  "dur": 0.97,
+  "line": "気持ちが 頭から",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 33 %"
+ },
+ {
+  "n": 3,
+  "id": "03_rise",
+  "t": 2.07,
+  "dur": 1.53,
+  "line": "湯気に なって 出てくる",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 4,
+  "id": "04_angry",
+  "t": 3.6,
+  "dur": 1.53,
+  "line": "怒ると 赤",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 47 %"
+ },
+ {
+  "n": 5,
+  "id": "05_scared",
+  "t": 5.13,
+  "dur": 1.57,
+  "line": "怖いと 白",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 44 %"
+ },
+ {
+  "n": 6,
+  "id": "06_happy",
+  "t": 6.7,
+  "dur": 1.8,
+  "line": "うれしいと 黄色",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 47 %"
+ },
+ {
+  "n": 7,
+  "id": "07_sunrise",
+  "t": 8.5,
+  "dur": 1.77,
+  "line": "小さな 朝日みたいに",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 8,
+  "id": "08_rule",
+  "t": 10.27,
+  "dur": 1.87,
+  "line": "ルールは ひとつだけ",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 35 %"
+ },
+ {
+  "n": 9,
+  "id": "09_crowd",
+  "t": 12.13,
+  "dur": 0.6,
+  "line": "人混みで",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 32 %"
+ },
+ {
+  "n": 10,
+  "id": "10_dont",
+  "t": 12.73,
+  "dur": 1.37,
+  "line": "パニックになるな",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 11,
+  "id": "11_all",
+  "t": 14.1,
+  "dur": 1.8,
+  "line": "みんなが 一斉に 湯気を 出すと",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 32 %"
+ },
+ {
+  "n": 12,
+  "id": "12_cloudtown",
+  "t": 15.9,
+  "dur": 1.7,
+  "line": "町ごと 雲になるから",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, pull-back x1.2, rising"
+ },
+ {
+  "n": 13,
+  "id": "13_weird",
+  "t": 17.6,
+  "dur": 2.3,
+  "line": "でも 変なところがある",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 32 %"
+ },
+ {
+  "n": 14,
+  "id": "14_eyes",
+  "t": 19.9,
+  "dur": 2.53,
+  "line": "湯気は まず 自分の 目に 入る",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 15,
+  "id": "15_dad",
+  "t": 22.43,
+  "dur": 1.97,
+  "line": "だから パパは 本気で 怒ると",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 16,
+  "id": "16_fridge",
+  "t": 24.4,
+  "dur": 1.43,
+  "line": "冷蔵庫に ぶつかる",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 23 %, shake"
+ },
+ {
+  "n": 17,
+  "id": "17_me",
+  "t": 25.83,
+  "dur": 1.57,
+  "line": "で ぼくは",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 30 %"
+ },
+ {
+  "n": 18,
+  "id": "18_nosteam",
+  "t": 27.4,
+  "dur": 1.63,
+  "line": "湯気が 出たことがない",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 19,
+  "id": "19_bday",
+  "t": 29.03,
+  "dur": 0.93,
+  "line": "誕生日も",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 20,
+  "id": "20_dentist",
+  "t": 29.97,
+  "dur": 0.87,
+  "line": "歯医者でも",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 21,
+  "id": "21_pip",
+  "t": 30.83,
+  "dur": 1.53,
+  "line": "ピップが ぼくの サンドイッチに",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 22,
+  "id": "22_sat",
+  "t": 32.37,
+  "dur": 1.4,
+  "line": "座ったときでさえ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 23,
+  "id": "23_kids",
+  "t": 33.77,
+  "dur": 1.37,
+  "line": "みんな ぼくは どこか",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 24,
+  "id": "24_broken",
+  "t": 35.13,
+  "dur": 1.57,
+  "line": "壊れてると 思ってる",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 25,
+  "id": "25_brock",
+  "t": 36.7,
+  "dur": 1.07,
+  "line": "ブロックは ぼくを",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 32 %"
+ },
+ {
+  "n": 26,
+  "id": "26_kettle",
+  "t": 37.77,
+  "dur": 1.97,
+  "line": "冷めた ヤカンと 呼ぶ",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 27,
+  "id": "27_everyone",
+  "t": 39.73,
+  "dur": 1.83,
+  "line": "今じゃ 全員が そう 呼ぶ",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 28,
+  "id": "28_chimney",
+  "t": 41.57,
+  "dur": 2.6,
+  "line": "ブロックは 誰よりも 湯気を 出す",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 29,
+  "id": "29_allday",
+  "t": 44.17,
+  "dur": 2.03,
+  "line": "一日中まっ赤",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 30,
+  "id": "30_legs",
+  "t": 46.2,
+  "dur": 1.3,
+  "line": "歩く 煙突だ",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 31,
+  "id": "31_captain",
+  "t": 47.5,
+  "dur": 1.03,
+  "line": "しかも 何でも",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 44 %"
+ },
+ {
+  "n": 32,
+  "id": "32_captain2",
+  "t": 48.53,
+  "dur": 0.93,
+  "line": "キャプテン",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 33,
+  "id": "33_grandma",
+  "t": 49.47,
+  "dur": 2.43,
+  "line": "おばあちゃんの 口ぐせは ひとつ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 34,
+  "id": "34_saying",
+  "t": 51.9,
+  "dur": 1.73,
+  "line": "頭が 冷めてる 人にだけ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 35,
+  "id": "35_saying2",
+  "t": 53.63,
+  "dur": 1.13,
+  "line": "道が 見える",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 36,
+  "id": "36_school",
+  "t": 54.77,
+  "dur": 2.37,
+  "line": "学校で 泣くなって 意味だと 思ってた",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 37,
+  "id": "37_dusk",
+  "t": 57.13,
+  "dur": 0.67,
+  "line": "そして",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "wide, whip-in, push-in 31 %"
+ },
+ {
+  "n": 38,
+  "id": "38_lanterns",
+  "t": 57.8,
+  "dur": 1.87,
+  "line": "ランタン 祭りの 夜が 来た",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 39,
+  "id": "39_square",
+  "t": 59.67,
+  "dur": 2.73,
+  "line": "町じゅうが 古い 広場に 集まった",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 32 %"
+ },
+ {
+  "n": 40,
+  "id": "40_count",
+  "t": 62.4,
+  "dur": 0.6,
+  "line": "ランタンは",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 33 %"
+ },
+ {
+  "n": 41,
+  "id": "41_300",
+  "t": 63,
+  "dur": 1.43,
+  "line": "三百個",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, pull-back x4.5, rising"
+ },
+ {
+  "n": 42,
+  "id": "42_onegate",
+  "t": 64.43,
+  "dur": 1.37,
+  "line": "出口は ひとつ",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 32 %"
+ },
+ {
+  "n": 43,
+  "id": "43_bowl",
+  "t": 65.8,
+  "dur": 0.57,
+  "line": "火の 鉢が",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium"
+ },
+ {
+  "n": 44,
+  "id": "44_tip",
+  "t": 66.37,
+  "dur": 0.8,
+  "line": "倒れて",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 10 %, shake"
+ },
+ {
+  "n": 45,
+  "id": "45_hay",
+  "t": 67.17,
+  "dur": 2.03,
+  "line": "炎が わらの 上を 走った",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 41 %"
+ },
+ {
+  "n": 46,
+  "id": "46_scream",
+  "t": 69.2,
+  "dur": 1.37,
+  "line": "誰かが 叫んだ",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %, shake"
+ },
+ {
+  "n": 47,
+  "id": "47_panic",
+  "t": 70.57,
+  "dur": 0.67,
+  "line": "そして",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 32 %, shake"
+ },
+ {
+  "n": 48,
+  "id": "48_allsteam",
+  "t": 71.23,
+  "dur": 1.67,
+  "line": "全員が 湯気を 出した",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 33 %"
+ },
+ {
+  "n": 49,
+  "id": "49_white",
+  "t": 72.9,
+  "dur": 1.6,
+  "line": "真っ白な 湯気",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 26 %"
+ },
+ {
+  "n": 50,
+  "id": "50_3sec",
+  "t": 74.5,
+  "dur": 0.9,
+  "line": "三秒で",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, pull-back x1.3, rising"
+ },
+ {
+  "n": 51,
+  "id": "51_gone",
+  "t": 75.4,
+  "dur": 1.37,
+  "line": "広場が 消えた",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 13 %"
+ },
+ {
+  "n": 52,
+  "id": "52_wall",
+  "t": 76.77,
+  "dur": 1.8,
+  "line": "壁に ぶつかる 人",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 23 %, shake"
+ },
+ {
+  "n": 53,
+  "id": "53_bump",
+  "t": 78.57,
+  "dur": 1.87,
+  "line": "人に ぶつかる 人",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 19 %, shake"
+ },
+ {
+  "n": 54,
+  "id": "54_nobody",
+  "t": 80.43,
+  "dur": 1.93,
+  "line": "誰も 出口が 見つからない",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 33 %"
+ },
+ {
+  "n": 55,
+  "id": "55_climb",
+  "t": 82.37,
+  "dur": 1.43,
+  "line": "ブロックは 看板に 登って",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 56,
+  "id": "56_orders",
+  "t": 83.8,
+  "dur": 1.33,
+  "line": "叫んだ",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 57,
+  "id": "57_thick",
+  "t": 85.13,
+  "dur": 1.77,
+  "line": "でも 赤い 湯気が 濃すぎて",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 58,
+  "id": "58_fell",
+  "t": 86.9,
+  "dur": 1.07,
+  "line": "落っこちた",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 59,
+  "id": "59_bell",
+  "t": 87.97,
+  "dur": 2.57,
+  "line": "町長は 大きな 鐘を 鳴らした",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 60,
+  "id": "60_mayorscared",
+  "t": 90.53,
+  "dur": 1.7,
+  "line": "でも 町長も 怖くて",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 61,
+  "id": "61_swallow",
+  "t": 92.23,
+  "dur": 1.73,
+  "line": "湯気が 鐘を 飲みこんだ",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 62,
+  "id": "62_firemen",
+  "t": 93.97,
+  "dur": 2.33,
+  "line": "消防隊も バケツを 持って 飛びこんで",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 63,
+  "id": "63_firepanic",
+  "t": 96.3,
+  "dur": 1.27,
+  "line": "パニックに なって",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 19 %, shake"
+ },
+ {
+  "n": 64,
+  "id": "64_vanish",
+  "t": 97.57,
+  "dur": 1.57,
+  "line": "白の 中に 消えた",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 65,
+  "id": "65_stood",
+  "t": 99.13,
+  "dur": 1.23,
+  "line": "ぼくは そこに 立って",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 31 %"
+ },
+ {
+  "n": 66,
+  "id": "66_wait",
+  "t": 100.37,
+  "dur": 1.57,
+  "line": "怖くなるのを 待った",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 67,
+  "id": "67_nothing",
+  "t": 101.93,
+  "dur": 1.57,
+  "line": "何も 出てこなかった",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 68,
+  "id": "68_understood",
+  "t": 103.5,
+  "dur": 2,
+  "line": "そのとき わかった",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 69,
+  "id": "69_notbroken",
+  "t": 105.5,
+  "dur": 2.3,
+  "line": "ぼくは 壊れてなんかない",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 70,
+  "id": "70_onlyone",
+  "t": 107.8,
+  "dur": 1.23,
+  "line": "町で ただ 一人",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, pull-back x4.2, rising"
+ },
+ {
+  "n": 71,
+  "id": "71_clear",
+  "t": 109.03,
+  "dur": 1.6,
+  "line": "頭が 冷めてたんだ",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 72,
+  "id": "72_flash",
+  "t": 110.63,
+  "dur": 1.67,
+  "line": "頭が 冷めてる 人にだけ",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 73,
+  "id": "73_flash2",
+  "t": 112.3,
+  "dur": 1.17,
+  "line": "道が 見える",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 74,
+  "id": "74_see",
+  "t": 113.47,
+  "dur": 1.63,
+  "line": "ぼくには 見えた",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 26 %"
+ },
+ {
+  "n": 75,
+  "id": "75_path",
+  "t": 115.1,
+  "dur": 1.37,
+  "line": "出口までの 石が",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 37 %"
+ },
+ {
+  "n": 76,
+  "id": "76_stones",
+  "t": 116.47,
+  "dur": 1.3,
+  "line": "ひとつ 残らず",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 39 %"
+ },
+ {
+  "n": 77,
+  "id": "77_grab",
+  "t": 117.77,
+  "dur": 2.37,
+  "line": "いちばん 近くの 手を つかんだ",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 78,
+  "id": "78_itsbrock",
+  "t": 120.13,
+  "dur": 1.23,
+  "line": "ブロックだった",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 79,
+  "id": "79_holdon",
+  "t": 121.37,
+  "dur": 1.77,
+  "line": "つかまって ぼくの",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 36 %"
+ },
+ {
+  "n": 80,
+  "id": "80_voice",
+  "t": 123.13,
+  "dur": 1.4,
+  "line": "声に ついてきて",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 81,
+  "id": "81_chain1",
+  "t": 124.53,
+  "dur": 1.77,
+  "line": "ブロックが 誰かの 手を つかみ",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 82,
+  "id": "82_chain2",
+  "t": 126.3,
+  "dur": 2.37,
+  "line": "その 人がまた 誰かの 手を つかんだ",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 83,
+  "id": "83_first",
+  "t": 128.67,
+  "dur": 1.43,
+  "line": "一回目は 全員で",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 84,
+  "id": "84_bakery",
+  "t": 130.1,
+  "dur": 0.83,
+  "line": "パン屋の 壁に",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 31 %"
+ },
+ {
+  "n": 85,
+  "id": "85_crash",
+  "t": 130.93,
+  "dur": 1,
+  "line": "突っこんだ",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, shake"
+ },
+ {
+  "n": 86,
+  "id": "86_bonk",
+  "t": 131.93,
+  "dur": 0.77,
+  "line": "ゴツン",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 87,
+  "id": "87_left",
+  "t": 132.7,
+  "dur": 1.17,
+  "line": "左に 曲がって",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 28 %"
+ },
+ {
+  "n": 88,
+  "id": "88_tensteps",
+  "t": 133.87,
+  "dur": 1.63,
+  "line": "十歩 そこに",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 89,
+  "id": "89_gate",
+  "t": 135.5,
+  "dur": 1.23,
+  "line": "出口が あった",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 8 %"
+ },
+ {
+  "n": 90,
+  "id": "90_in1",
+  "t": 136.73,
+  "dur": 1.23,
+  "line": "入って",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 91,
+  "id": "91_out1",
+  "t": 137.97,
+  "dur": 1.17,
+  "line": "出て",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 92,
+  "id": "92_in2",
+  "t": 139.13,
+  "dur": 1.33,
+  "line": "入って",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 93,
+  "id": "93_out2",
+  "t": 140.47,
+  "dur": 0.77,
+  "line": "出て",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 94,
+  "id": "94_forty",
+  "t": 141.23,
+  "dur": 1.67,
+  "line": "四十往復",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 33 %"
+ },
+ {
+  "n": 95,
+  "id": "95_hundred",
+  "t": 142.9,
+  "dur": 1.37,
+  "line": "百人のくさり",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "very wide, pull-back x1.3, rising"
+ },
+ {
+  "n": 96,
+  "id": "96_calm",
+  "t": 144.27,
+  "dur": 3,
+  "line": "外で 落ち着いた 消防隊が 火を 消した",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 97,
+  "id": "97_stare",
+  "t": 147.27,
+  "dur": 1.7,
+  "line": "町じゅうの 人が びしょぬれで",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 98,
+  "id": "98_faces",
+  "t": 148.97,
+  "dur": 1.5,
+  "line": "ぼくを 見つめていた",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 99,
+  "id": "99_silence",
+  "t": 150.47,
+  "dur": 1.8,
+  "line": "誰も 湯気を 出さなかった",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 25 %"
+ },
+ {
+  "n": 100,
+  "id": "100_brockyel",
+  "t": 152.27,
+  "dur": 2.87,
+  "line": "すると ブロックの 頭から 小さな 黄色い 湯気が",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, whip-in, push-in 26 %"
+ },
+ {
+  "n": 101,
+  "id": "101_puff",
+  "t": 155.13,
+  "dur": 1.5,
+  "line": "ぽっと 出た",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up"
+ },
+ {
+  "n": 102,
+  "id": "102_weather",
+  "t": 156.63,
+  "dur": 1.47,
+  "line": "天気のせいだって",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 103,
+  "id": "103_drill",
+  "t": 158.1,
+  "dur": 2.37,
+  "line": "今では 毎年 ぼくが 避難訓練の",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 46 %"
+ },
+ {
+  "n": 104,
+  "id": "104_leader",
+  "t": 160.47,
+  "dur": 1.3,
+  "line": "隊長",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 105,
+  "id": "105_bucket",
+  "t": 161.77,
+  "dur": 1.83,
+  "line": "バケツ係は ブロックだ",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 106,
+  "id": "106_pipcoda",
+  "t": 163.6,
+  "dur": 1.5,
+  "line": "ピップは 今でも ぼくの",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 107,
+  "id": "107_sandwich",
+  "t": 165.1,
+  "dur": 2,
+  "line": "サンドイッチに 座る",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 108,
+  "id": "108_check",
+  "t": 167.1,
+  "dur": 2,
+  "line": "確かめるために",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ }
+]

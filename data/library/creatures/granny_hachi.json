@@ -1,0 +1,28 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Granny Hachi: octopus landlady in glasses who blows the house bubbles",
+  "names": {
+   "jp": "ハチばあ",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/square-bubbles",
+  "origin_shot": "06_hachi",
+  "used_in": [
+   "jp/square-bubbles"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "octopus",
+  "pos": [
+   -4,
+   0,
+   -22
+  ],
+  "size": 1.4,
+  "yaw": 20,
+  "blow": true
+ }
+}

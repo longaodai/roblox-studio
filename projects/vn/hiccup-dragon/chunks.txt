@@ -1,0 +1,138 @@
+  0  L1     0.00  Ở thị trấn này,
+  1  L1     0.76  ngọn núi sau
+  2  L1     1.41  làng là một
+  3  L1     2.01  con rồng đang ngủ.
+  4  L2     3.20  Rồng thở ra,
+  5  L2     3.96  cả làng sang hè.
+  6  L2     4.99  Rồng hít vào,
+  7  L2     5.80  cả làng vào đông.
+  8  L2     6.88  Mỗi năm đúng
+  9  L2     7.70  một hơi thở.
+ 10  L3     8.77  Người ta trồng
+ 11  L3     9.52  lúa trên lưng nó,
+ 12  L3    10.41  phơi cá trên
+ 13  L3    11.08  móng nó,
+ 14  L3    11.50  và không ai
+ 15  L3    12.13  dám nói to
+ 16  L3    12.72  gần mũi nó.
+ 17  L4    13.61  Tớ là Đậu Hũ.
+ 18  L4    14.40  Và tớ bị
+ 19  L4    14.96  nấc cụt.
+ 20  L4    15.42  Từ năm ba
+ 21  L4    16.03  tuổi đến giờ,
+ 22  L4    16.77  chưa ngừng ngày nào.
+ 23  L5    18.19  Hức.
+ 24  L5    18.46  Thấy chưa.
+ 25  L6    19.42  Tớ đã thử
+ 26  L6    20.02  một trăm lẻ
+ 27  L6    20.70  tám cách chữa.
+ 28  L6    21.49  Uống nước ngược,
+ 29  L6    22.36  nín thở,
+ 30  L6    22.82  ăn chanh.
+ 31  L6    23.33  Không cách nào được.
+ 32  L7    24.73  Rồi một sáng,
+ 33  L7    25.50  cả làng rung lên.
+ 34  L7    26.51  Hức.
+ 35  L7    26.75  Nhưng lần này
+ 36  L7    27.57  không phải tớ.
+ 37  L8    28.69  Là con rồng.
+ 38  L8    29.40  Rồng bị nấc cụt.
+ 39  L9    30.63  Mỗi cái nấc,
+ 40  L9    31.36  mùa đổi một lần.
+ 41  L9    32.33  Sáng tuyết rơi,
+ 42  L9    33.21  trưa nắng cháy,
+ 43  L9    34.08  chiều hoa đào nở,
+ 44  L9    35.10  tối lá vàng rụng.
+ 45  L10   36.42  Lúa trên lưng
+ 46  L10   37.01  rồng không biết
+ 47  L10   37.68  nên mọc hay
+ 48  L10   38.20  nên ngủ.
+ 49  L11   38.85  Cả làng mời
+ 50  L11   39.55  Thầy Rùa,
+ 51  L11   40.06  thầy thuốc ba
+ 52  L11   40.85  trăm tuổi.
+ 53  L11   41.40  Thầy kê đơn:
+ 54  L11   42.10  dọa cho nó
+ 55  L11   42.75  giật mình.
+ 56  L12   43.60  Bin xung phong.
+ 57  L12   44.45  Cậu ấy đeo
+ 58  L12   45.11  mặt nạ quỷ,
+ 59  L12   45.77  nhảy ra trước
+ 60  L12   46.58  mũi rồng,
+ 61  L12   47.09  hét thật to.
+ 62  L13   48.10  Rồng hắt xì.
+ 63  L13   48.84  Bin bay qua
+ 64  L13   49.58  ba quả đồi,
+ 65  L13   50.27  rơi tõm xuống hồ.
+ 66  L14   51.61  Rồng vẫn nấc.
+ 67  L14   52.46  Hức.
+ 68  L14   52.73  Tuyết lại rơi.
+ 69  L15   53.94  Thầy Rùa lắc đầu:
+ 70  L15   54.86  còn một cách cuối.
+ 71  L15   55.82  Phải có người
+ 72  L15   56.56  hiểu cái nấc,
+ 73  L15   57.26  đi vào tận
+ 74  L15   57.87  cổ họng rồng.
+ 75  L16   58.87  Cả làng quay
+ 76  L16   59.54  sang nhìn tớ.
+ 77  L16   60.21  Người nấc lâu
+ 78  L16   60.91  nhất thế giới.
+ 79  L17   61.92  Tớ đi vào
+ 80  L17   62.47  miệng rồng.
+ 81  L17   63.02  Bên trong ấm
+ 82  L17   63.70  như nhà tắm,
+ 83  L17   64.34  rộng như hang động.
+ 84  L18   65.61  Sâu trong cổ
+ 85  L18   66.21  họng có một
+ 86  L18   66.77  con cá chép
+ 87  L18   67.33  vàng bị mắc kẹt,
+ 88  L18   68.08  đang giãy đành đạch.
+ 89  L19   69.28  Rồng nuốt nhầm
+ 90  L19   70.15  nó lúc ngủ mơ.
+ 91  L19   71.03  Cá giãy một cái,
+ 92  L19   72.00  rồng nấc một cái.
+ 93  L20   73.32  Tớ ôm lấy
+ 94  L20   74.00  con cá.
+ 95  L20   74.47  Rồi tớ nấc.
+ 96  L20   75.21  Rồng cũng nấc theo.
+ 97  L21   76.71  Cả tớ và
+ 98  L21   77.18  con cá bắn
+ 99  L21   77.74  vọt ra khỏi
+100  L21   78.33  miệng rồng,
+101  L21   78.84  như một phát
+102  L21   79.48  pháo hoa.
+103  L22   80.21  Rồng ngừng nấc.
+104  L22   80.99  Tuyết ngừng rơi.
+105  L22   81.81  Mùa xuân trải
+106  L22   82.55  ra khắp làng,
+107  L22   83.24  ngay ngắn như
+108  L22   83.97  tấm thảm.
+109  L23   84.75  Con cá chép
+110  L23   85.36  bơi vút lên trời,
+111  L23   86.22  hóa thành một
+112  L23   86.91  ngôi sao vàng.
+113  L24   87.90  Còn rồng hé
+114  L24   88.54  một mắt ra
+115  L24   89.14  nhìn tớ,
+116  L24   89.56  rồi ngủ tiếp.
+117  L25   90.55  Sáng hôm sau,
+118  L25   91.25  tớ phát hiện
+119  L25   91.94  ra một chuyện lạ.
+120  L25   92.86  Tớ hết nấc rồi.
+121  L26   94.00  Lần đầu tiên
+122  L26   94.70  sau chín năm.
+123  L26   95.40  Yên lặng đến
+124  L26   96.10  mức đáng sợ.
+125  L27   97.06  Còn ngọn núi
+126  L27   97.81  sau làng,
+127  L27   98.33  thỉnh thoảng lại
+128  L27   99.27  rung lên một cái.
+129  L27  100.26  Hức.
+130  L28  100.80  Hình như cái
+131  L28  101.37  nấc của tớ
+132  L28  101.88  đã chuyển nhà.
+133  L29  102.79  Lần nấc cụt
+134  L29  103.41  lâu nhất của
+135  L29  104.08  cậu là bao lâu?
+136  L29  104.88  Kể tớ nghe nhé!
+137 phrases from 415 syllables -> projects/vn/hiccup-dragon/words.json

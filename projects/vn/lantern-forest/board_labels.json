@@ -1,0 +1,332 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 2.07,
+  "line": "Ở thế giới này, đèn lồng không ai làm.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 20 %, rising"
+ },
+ {
+  "n": 2,
+  "id": "02_on_trees",
+  "t": 2.07,
+  "dur": 1.5,
+  "line": "Đèn lồng mọc trên cây.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 3,
+  "id": "03_pick",
+  "t": 3.57,
+  "dur": 5.37,
+  "line": "Năm mười hai tuổi, mỗi người vào Rừng Đèn Lồng hái một chiếc. Đèn của ai thì sáng theo lòng người đó.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 4,
+  "id": "04_colours",
+  "t": 8.93,
+  "dur": 3.33,
+  "line": "Vui thì đèn vàng, giận thì đèn đỏ, buồn thì đèn xanh lơ.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 5,
+  "id": "05_bin_red",
+  "t": 12.27,
+  "dur": 3.87,
+  "line": "Đèn của Bin lúc nào cũng đỏ rực, vì Bin lúc nào cũng đang thi với ai đó.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 6,
+  "id": "06_name",
+  "t": 16.13,
+  "dur": 2.7,
+  "line": "Tớ là Đậu Hũ. Đèn của tớ chưa sáng bao giờ.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 7,
+  "id": "07_not_lit",
+  "t": 18.83,
+  "dur": 2.2,
+  "line": "Không vàng, không đỏ, không xanh.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 8,
+  "id": "08_firefly",
+  "t": 21.03,
+  "dur": 4.77,
+  "line": "Cô Đom Đóm giữ rừng bảo: chắc tại mặt cậu ít biểu cảm, nên đèn không biết phải sáng màu gì.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 9,
+  "id": "09_moonless",
+  "t": 25.8,
+  "dur": 2.47,
+  "line": "Rồi đến Đêm Không Trăng, đêm tối nhất trong năm.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "very wide, push-in 16 %, rising"
+ },
+ {
+  "n": 10,
+  "id": "10_rises",
+  "t": 28.27,
+  "dur": 3.13,
+  "line": "Từ đáy rừng, Bóng Đói bò lên. Nó to bằng ba ngọn đồi,",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %, shake"
+ },
+ {
+  "n": 11,
+  "id": "11_eats_light",
+  "t": 31.4,
+  "dur": 1.4,
+  "line": "và nó ăn ánh sáng.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 12,
+  "id": "12_swallow",
+  "t": 32.8,
+  "dur": 3.87,
+  "line": "Nó nuốt ngọn đèn đầu tiên. Rồi một hàng đèn. Rồi cả một cái cây.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "very wide, push-in 14 %"
+ },
+ {
+  "n": 13,
+  "id": "13_fear_purple",
+  "t": 36.67,
+  "dur": 4.2,
+  "line": "Mọi người hoảng sợ. Mà sợ thì đèn chuyển sang màu tím, càng tím càng mờ.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 3 %, shake"
+ },
+ {
+  "n": 14,
+  "id": "14_grows",
+  "t": 40.87,
+  "dur": 3.43,
+  "line": "Bóng Đói thích nhất là đèn tím. Nó lớn thêm sau mỗi tiếng hét.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 15,
+  "id": "15_bin_scare",
+  "t": 44.3,
+  "dur": 4.03,
+  "line": "Bin giơ cái đèn đỏ ra dọa nó. Bóng Đói nuốt luôn, còn ợ một cái.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 10 %, shake"
+ },
+ {
+  "n": 16,
+  "id": "16_ink",
+  "t": 48.33,
+  "dur": 2.37,
+  "line": "Chỉ trong một giờ, cả khu rừng tối đen như mực.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 17,
+  "id": "17_notice",
+  "t": 50.7,
+  "dur": 4.17,
+  "line": "Rồi tớ nhận ra một chuyện. Trong bóng tối hoàn toàn, đèn của tớ đang sáng.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 18,
+  "id": "18_silver",
+  "t": 54.87,
+  "dur": 4.7,
+  "line": "Một màu bạc rất nhạt. Nó vẫn sáng từ trước tới giờ, chỉ là ban ngày không ai nhìn thấy.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 19,
+  "id": "19_whisper",
+  "t": 59.57,
+  "dur": 4.73,
+  "line": "Cô Đom Đóm thì thầm: đó là màu của bình tĩnh. Màu duy nhất Bóng Đói không ăn được.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 20,
+  "id": "20_walk_in",
+  "t": 64.3,
+  "dur": 2.63,
+  "line": "Thế là tớ cầm đèn, đi thẳng vào miệng Bóng Đói.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, pan/whip"
+ },
+ {
+  "n": 21,
+  "id": "21_inside",
+  "t": 66.93,
+  "dur": 5.2,
+  "line": "Bên trong không đáng sợ chút nào. Chỉ có hàng nghìn ngọn đèn bị nuốt, trôi lơ lửng như cá trong ao.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 22,
+  "id": "22_crying",
+  "t": 72.13,
+  "dur": 3.63,
+  "line": "Và ở giữa, có một chiếc đèn lồng nhỏ xíu, cũ kĩ, đang khóc.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 23,
+  "id": "23_never_picked",
+  "t": 75.77,
+  "dur": 5.5,
+  "line": "Đó là chiếc đèn chưa từng được ai hái. Nó treo trên cây một trăm năm, buồn đến mức hóa thành bóng tối.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 24,
+  "id": "24_it_was",
+  "t": 81.27,
+  "dur": 3.23,
+  "line": "Bóng Đói chính là nó. Nó chỉ muốn có người cầm lấy mình.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 13 %"
+ },
+ {
+  "n": 25,
+  "id": "25_pick_down",
+  "t": 84.5,
+  "dur": 2.37,
+  "line": "Tớ hái nó xuống, cầm cạnh đèn của tớ.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium"
+ },
+ {
+  "n": 26,
+  "id": "26_burst",
+  "t": 86.87,
+  "dur": 1.97,
+  "line": "Chiếc đèn cũ run lên, rồi sáng bừng.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 9 %, shake"
+ },
+ {
+  "n": 27,
+  "id": "27_shatter",
+  "t": 88.83,
+  "dur": 2.5,
+  "line": "Bóng Đói vỡ tan thành nghìn con đom đóm.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 28,
+  "id": "28_return",
+  "t": 91.33,
+  "dur": 1.9,
+  "line": "Mọi ngọn đèn bị nuốt bay về với chủ.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 29,
+  "id": "29_silver_forest",
+  "t": 93.23,
+  "dur": 2.43,
+  "line": "Và lần đầu tiên, cả khu rừng sáng màu bạc.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 16 %, rising"
+ },
+ {
+  "n": 30,
+  "id": "30_two_lanterns",
+  "t": 95.67,
+  "dur": 2.17,
+  "line": "Giờ tớ đi đâu cũng mang theo hai chiếc đèn.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 31,
+  "id": "31_new_moon",
+  "t": 97.83,
+  "dur": 4.63,
+  "line": "Mỗi Đêm Không Trăng, chiếc đèn cũ lại bay lên thật cao, làm mặt trăng cho cả khu rừng.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "very wide, push-in 11 %, rising"
+ },
+ {
+  "n": 32,
+  "id": "32_pocket",
+  "t": 102.47,
+  "dur": 2.43,
+  "line": "Sáng ra, nó bay về ngủ trong túi áo tớ.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 33,
+  "id": "33_question",
+  "t": 104.9,
+  "dur": 5.57,
+  "line": "Nếu có một chiếc đèn sáng theo lòng mình, cậu nghĩ đèn của cậu màu gì? Kể tớ nghe nhé!",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, whip-in, push-in 25 %"
+ }
+]

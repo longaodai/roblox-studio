@@ -1,0 +1,73 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "JP narrator (always). Base head shared with Đậu Hũ",
+  "names": {
+   "jp": "ユキ (Yuki)",
+   "vn": ""
+  },
+  "look": "ユキくん (Yuki), the narrator of every video on ユキくんの物語 (@yukikun_story). Silver feathered hair, blue snowflake hoodie. Use as cast key yuki.",
+  "origin": "jp/steam-mood",
+  "used_in": [
+   "jp/steam-mood",
+   "jp/worry-clouds",
+   "jp/liar-hair",
+   "jp/word-budget",
+   "jp/laugh-float",
+   "jp/shadow-out",
+   "jp/voice-butterfly",
+   "jp/paper-cranes",
+   "jp/star-fall",
+   "jp/square-bubbles",
+   "jp/kite-commute"
+  ],
+  "tags": [
+   "recurring",
+   "narrator",
+   "jp"
+  ]
+ },
+ "yuki": {
+  "skin": "#e8b994",
+  "hair": {
+   "style": "feathered",
+   "color": "#e4e8ee"
+  },
+  "face": {
+   "eyeColor": "#3a9ad8",
+   "brows": "#b4bcc8"
+  },
+  "accessories": [
+   {
+    "type": "hood",
+    "color": "#3aa6d8",
+    "color2": "#1f6f98"
+   },
+   {
+    "type": "wristband",
+    "color": "#f4f6f8"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "hoodie",
+    "color": "#3aa6d8",
+    "trim": "#f4f6f8",
+    "print": "snowflake",
+    "printColor": "#f4f6f8",
+    "yoke": "#f4f6f8"
+   },
+   "sleeves": {
+    "color": "#3aa6d8",
+    "cuff": "#2a86b8",
+    "stripe": "#f4f6f8"
+   },
+   "legs": {
+    "color": "#24365c",
+    "length": 0.62,
+    "shoes": "#f2f4f6",
+    "sole": "#3aa6d8"
+   }
+  }
+ }
+}

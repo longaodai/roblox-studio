@@ -1,0 +1,352 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 1.53,
+  "line": "この 世界では 町は 海の",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 2,
+  "id": "02_town",
+  "t": 1.53,
+  "dur": 0.9,
+  "line": "底にある",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 3,
+  "id": "03_blow",
+  "t": 2.43,
+  "dur": 3.23,
+  "line": "みんな 朝いちばんに 泡を ふいて その 中で 息を する",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium"
+ },
+ {
+  "n": 4,
+  "id": "04_pop",
+  "t": 5.67,
+  "dur": 3.8,
+  "line": "泡は 一日で われる だから 毎朝ふきなおす",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 5,
+  "id": "05_houses",
+  "t": 9.47,
+  "dur": 1.73,
+  "line": "家も 大きな 泡だ",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 6,
+  "id": "06_hachi",
+  "t": 11.2,
+  "dur": 3.47,
+  "line": "タコの 大家さん ハチばあが 八本の 腕で ふいてくれる",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 7,
+  "id": "07_bakery",
+  "t": 14.67,
+  "dur": 2.13,
+  "line": "パン屋の 泡は パンのにおいが する",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 8,
+  "id": "08_name",
+  "t": 16.8,
+  "dur": 2.97,
+  "line": "ぼくは ユキ ぼくの 泡は 四角い",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 27 %"
+ },
+ {
+  "n": 9,
+  "id": "09_dice",
+  "t": 19.77,
+  "dur": 2.7,
+  "line": "何回ふいても サイコロみたいな 泡しか 出ない",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 10,
+  "id": "10_no_roll",
+  "t": 22.47,
+  "dur": 3.8,
+  "line": "四角い 泡は 転がらない ただ 積み重なる",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 11,
+  "id": "11_tofu",
+  "t": 26.27,
+  "dur": 2.2,
+  "line": "ブロックは ぼくを 豆腐と 呼ぶ",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 12,
+  "id": "12_plug",
+  "t": 28.47,
+  "dur": 6.2,
+  "line": "町の 外れには 海の 底の 栓がある その 上で 大きな ヤドカリが 三百年ねむって いる",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 13,
+  "id": "13_angler",
+  "t": 34.67,
+  "dur": 4.2,
+  "line": "アンコウの 灯り屋さんは 言う ヤドカリが 動いたら 海が ぬける",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 24 %"
+ },
+ {
+  "n": 14,
+  "id": "14_wake",
+  "t": 38.87,
+  "dur": 3.4,
+  "line": "そして ある 朝 ヤドカリが 目を さました",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 15,
+  "id": "15_tight",
+  "t": 42.27,
+  "dur": 1.87,
+  "line": "からが きゅうくつに なったらしい",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 9 %, shake"
+ },
+ {
+  "n": 16,
+  "id": "16_walk_off",
+  "t": 44.13,
+  "dur": 2.8,
+  "line": "ヤドカリは 新しいからを 探して 歩きだした",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 17,
+  "id": "17_pon",
+  "t": 46.93,
+  "dur": 1.5,
+  "line": "栓が ぽんと 抜けた",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 5 %, shake"
+ },
+ {
+  "n": 18,
+  "id": "18_swirl",
+  "t": 48.43,
+  "dur": 2.17,
+  "line": "海の 底に 大きなうずが できた",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 12 %, shake"
+ },
+ {
+  "n": 19,
+  "id": "19_roll",
+  "t": 50.6,
+  "dur": 3.43,
+  "line": "丸い 泡が ころころ 転がって うずに 吸いこまれていく",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 12 %, shake"
+ },
+ {
+  "n": 20,
+  "id": "20_house_roll",
+  "t": 54.03,
+  "dur": 2.23,
+  "line": "パン屋の 泡も ぼくの 家の 泡も",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 21,
+  "id": "21_hachi_try",
+  "t": 56.27,
+  "dur": 4.63,
+  "line": "ハチばあが 八本の 腕で 泡を ふいた ふいたそばから 転がっていく",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 10 %, shake"
+ },
+ {
+  "n": 22,
+  "id": "22_brock_roll",
+  "t": 60.9,
+  "dur": 3.17,
+  "line": "ブロックの ヘルメットの 泡も うずのほうへ 転がりだした",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 23,
+  "id": "23_breath",
+  "t": 64.07,
+  "dur": 1.8,
+  "line": "ぼくは 息を すいこんだ",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 24,
+  "id": "24_blow_sq",
+  "t": 65.87,
+  "dur": 5.4,
+  "line": "そして ふいた 四角い 泡 もうひとつ もうひとつ",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 25,
+  "id": "25_stay",
+  "t": 71.27,
+  "dur": 1.9,
+  "line": "四角い 泡は 転がらない",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 26,
+  "id": "26_stack",
+  "t": 73.17,
+  "dur": 4.17,
+  "line": "ぼくは 泡を 積んだ 壁に なった 屋根に なった",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 27,
+  "id": "27_refuge",
+  "t": 77.33,
+  "dur": 2.87,
+  "line": "町じゅうの 人が 四角い 泡の 中に 逃げこんだ",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 28,
+  "id": "28_back",
+  "t": 80.2,
+  "dur": 4.37,
+  "line": "そこへ ヤドカリが もどってきた どのからも 合わなかった らしい",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 29,
+  "id": "29_biggest",
+  "t": 84.57,
+  "dur": 4.63,
+  "line": "ぼくは もうひとつふいた 今までで いちばん 大きな 四角い 泡",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 9 %"
+ },
+ {
+  "n": 30,
+  "id": "30_put",
+  "t": 89.2,
+  "dur": 3.3,
+  "line": "ヤドカリは それを じっと 見て そっと 背中に のせた",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 13 %"
+ },
+ {
+  "n": 31,
+  "id": "31_just_right",
+  "t": 92.5,
+  "dur": 0.8,
+  "line": "ちょうどいい",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium"
+ },
+ {
+  "n": 32,
+  "id": "32_sit",
+  "t": 93.3,
+  "dur": 4.2,
+  "line": "ヤドカリは 栓の 上に もどって すわった うずが 止まった",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 33,
+  "id": "33_now",
+  "t": 97.5,
+  "dur": 3.07,
+  "line": "今 海の 底で いちばん 大きな 家は 四角い",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 34,
+  "id": "34_tenant",
+  "t": 100.57,
+  "dur": 1.73,
+  "line": "住んでいるのは ヤドカリだ",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 13 %"
+ },
+ {
+  "n": 35,
+  "id": "35_rent",
+  "t": 102.3,
+  "dur": 2.67,
+  "line": "家賃は まだもらってい ない",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, whip-in, push-in 13 %"
+ }
+]

@@ -1,0 +1,57 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "moon station guard rabbit, walks on tiptoe",
+  "names": {
+   "jp": "",
+   "vn": "Thỏ gác ga"
+  },
+  "look": "",
+  "origin": "vn/moon-train",
+  "used_in": [
+   "vn/moon-train"
+  ],
+  "tags": [
+   "moon",
+   "rabbit",
+   "creature"
+  ]
+ },
+ "moon_rabbit": {
+  "skin": "#e8e4e2",
+  "hair": {
+   "style": "bald",
+   "color": "#f4f2f0"
+  },
+  "face": {
+   "eyeColor": "#c8304a",
+   "brows": "#d8d4d0"
+  },
+  "accessories": [
+   {
+    "type": "bunnyEars",
+    "color": "#f4f2f0",
+    "color2": "#f8b8c8"
+   },
+   {
+    "type": "scarf",
+    "color": "#6a7ad8"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#6a7ad8",
+    "trim": "#f8f6ff"
+   },
+   "sleeves": {
+    "color": "#d8d4d6"
+   },
+   "legs": {
+    "color": "#f4f2f0",
+    "shoes": "#d8d4d0",
+    "sole": "#d8d4d0"
+   }
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Class president, rival-friend",
+  "names": {
+   "jp": "アヤ",
+   "vn": ""
+  },
+  "look": "navy blazer, red tie stripe, round glasses, ponytail with red ribbon",
+  "origin": "jp/voice-butterfly",
+  "used_in": [
+   "jp/voice-butterfly"
+  ],
+  "tags": [
+   "classmate"
+  ]
+ },
+ "aya": {
+  "skin": "#f0cfb0",
+  "hair": {
+   "style": "ponytail",
+   "color": "#2a1c14",
+   "accent": "#c8202a"
+  },
+  "face": {
+   "eyeColor": "#4a2a1a",
+   "lashes": true,
+   "brows": "#2a1a10"
+  },
+  "accessories": [
+   {
+    "type": "roundGlasses",
+    "color": "#2a2a30"
+   },
+   {
+    "type": "wristband",
+    "color": "#c8202a"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "jacket",
+    "color": "#2c3a6a",
+    "inner": "#f4f2ee",
+    "trim": "#c8202a"
+   },
+   "sleeves": {
+    "color": "#2c3a6a"
+   },
+   "legs": {
+    "color": "#5a5a6a",
+    "shoes": "#5a3a24",
+    "sole": "#2a2220"
+   }
+  }
+ }
+}

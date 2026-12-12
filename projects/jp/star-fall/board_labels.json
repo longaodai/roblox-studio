@@ -1,0 +1,422 @@
+[
+ {
+  "n": 1,
+  "id": "01_law",
+  "t": 0,
+  "dur": 2.2,
+  "line": "この 世界では 星は 毎晩 空から",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 2,
+  "id": "02_shower",
+  "t": 2.2,
+  "dur": 0.87,
+  "line": "落ちてくる",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 3,
+  "id": "03_nets",
+  "t": 3.07,
+  "dur": 2.57,
+  "line": "夜になると みんな アミを 持って 外に 出る",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 4,
+  "id": "04_firefly",
+  "t": 5.63,
+  "dur": 2.83,
+  "line": "小さい 星は ホタルみたいに つかまえる",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 5,
+  "id": "05_lamps",
+  "t": 8.47,
+  "dur": 2.17,
+  "line": "大きい 星は 町の 灯りになる",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 6,
+  "id": "06_rice",
+  "t": 10.63,
+  "dur": 2.1,
+  "line": "ママは 星で ご 飯を たく",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 7,
+  "id": "07_roof",
+  "t": 12.73,
+  "dur": 1.83,
+  "line": "たまに 屋根に 穴が あく",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 8,
+  "id": "08_name",
+  "t": 14.57,
+  "dur": 3.87,
+  "line": "ぼくは ユキ 星を つかまえるのが 町で いちばん 下手だ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 9,
+  "id": "09_grey",
+  "t": 18.43,
+  "dur": 3.17,
+  "line": "ぼくの アミに 入るのは だれも いらない 星だけ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 10,
+  "id": "10_hum",
+  "t": 21.6,
+  "dur": 2.37,
+  "line": "灰色で ブーンと ハミングするやつ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 11,
+  "id": "11_room",
+  "t": 23.97,
+  "dur": 4.2,
+  "line": "名前は ポツ ぼくの 部屋の 灯りだ とても 暗い",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 12,
+  "id": "12_kira",
+  "t": 28.17,
+  "dur": 3.2,
+  "line": "星売りの キラは 明るい 星ばかり ビンに 集めている",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 13,
+  "id": "13_grandma",
+  "t": 31.37,
+  "dur": 4.43,
+  "line": "おばあちゃんは 言う 星は みんな 星飼いさまからの 借りものなんだよ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 14,
+  "id": "14_wait",
+  "t": 35.8,
+  "dur": 3.8,
+  "line": "そして ある 夜 星が ひとつも 落ちてこなかった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 15,
+  "id": "15_blackout",
+  "t": 39.6,
+  "dur": 1.63,
+  "line": "空が 真っ黒に なった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 16 %, rising"
+ },
+ {
+  "n": 16,
+  "id": "16_deer_in",
+  "t": 41.23,
+  "dur": 2.5,
+  "line": "山から 巨大な シカが 下りてきた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 11 %"
+ },
+ {
+  "n": 17,
+  "id": "17_antlers",
+  "t": 43.73,
+  "dur": 3.27,
+  "line": "角に 星座が からまっている 星飼いさまだ",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 10 %"
+ },
+ {
+  "n": 18,
+  "id": "18_empty",
+  "t": 47,
+  "dur": 2.47,
+  "line": "でも その 角は ほとんど 空っぽだった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 9 %"
+ },
+ {
+  "n": 19,
+  "id": "19_call",
+  "t": 49.47,
+  "dur": 1.7,
+  "line": "星飼いさまが 鳴いた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 10 %, shake"
+ },
+ {
+  "n": 20,
+  "id": "20_lamps_out",
+  "t": 51.17,
+  "dur": 3,
+  "line": "すると 町じゅうの 星が ランプから 飛び出した",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 21,
+  "id": "21_jars",
+  "t": 54.17,
+  "dur": 1.6,
+  "line": "キラの ビンも 割れた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 22,
+  "id": "22_thousands",
+  "t": 55.77,
+  "dur": 2.5,
+  "line": "何千もの 星が 空へ 帰っていく",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 14 %, rising"
+ },
+ {
+  "n": 23,
+  "id": "23_still_dark",
+  "t": 58.27,
+  "dur": 2.23,
+  "line": "それでも 空は 暗いままだった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 24,
+  "id": "24_search",
+  "t": 60.5,
+  "dur": 2.57,
+  "line": "星飼いさまは まだ 何かを さがしていた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 14 %"
+ },
+ {
+  "n": 25,
+  "id": "25_first",
+  "t": 63.07,
+  "dur": 4.93,
+  "line": "星を 空に とめる 最初の 星 それがないと ほかの 星は 光れない",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 9 %, rising"
+ },
+ {
+  "n": 26,
+  "id": "26_kira_offer",
+  "t": 68,
+  "dur": 2.97,
+  "line": "キラが いちばん 明るい 星を さし出した",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 27,
+  "id": "27_no",
+  "t": 70.97,
+  "dur": 1.37,
+  "line": "シカは 首を ふった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 28,
+  "id": "28_mayor",
+  "t": 72.33,
+  "dur": 2.23,
+  "line": "町長の 金色の 星も ちがった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 29,
+  "id": "29_pocket",
+  "t": 74.57,
+  "dur": 2.77,
+  "line": "そのとき ぼくの ポケットが ブーンと 鳴った",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 30,
+  "id": "30_potsu",
+  "t": 77.33,
+  "dur": 0.87,
+  "line": "ポツだった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up, whip-in, push-in 60 %"
+ },
+ {
+  "n": 31,
+  "id": "31_turn",
+  "t": 78.2,
+  "dur": 2.53,
+  "line": "星飼いさまが ゆっくりと こっちを 向いた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 5 %"
+ },
+ {
+  "n": 32,
+  "id": "32_palm",
+  "t": 80.73,
+  "dur": 2.07,
+  "line": "ぼくは ポツを 手のひらに のせた",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 33,
+  "id": "33_sorry",
+  "t": 82.8,
+  "dur": 1.97,
+  "line": "いつも 暗いなんて 言ってごめん",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 34,
+  "id": "34_rise",
+  "t": 84.77,
+  "dur": 3.23,
+  "line": "ポツは 一度だけ ハミングして 空へ のぼっていった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "medium, pan/whip, rising"
+ },
+ {
+  "n": 35,
+  "id": "35_brighter",
+  "t": 88,
+  "dur": 2.1,
+  "line": "のぼるほど ポツは 明るくなった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 36,
+  "id": "36_white",
+  "t": 90.1,
+  "dur": 3.13,
+  "line": "空の まん中で ポツは だれよりも 白く 光った",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 8 %, rising"
+ },
+ {
+  "n": 37,
+  "id": "37_light_up",
+  "t": 93.23,
+  "dur": 2.93,
+  "line": "そのまわりに 星が ひとつずつ と もっていった",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 38,
+  "id": "38_bow",
+  "t": 96.17,
+  "dur": 3.37,
+  "line": "星飼いさまは ぼくに 頭を さげて 空へ 帰った",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "very wide, push-in 5 %"
+ },
+ {
+  "n": 39,
+  "id": "39_dimmest",
+  "t": 99.53,
+  "dur": 3.43,
+  "line": "最初の 星は 地面の 近くでは いちばん 暗いらしい",
+  "look": "DAY_SUN",
+  "set": "japanStreet",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 40,
+  "id": "40_no_lamp",
+  "t": 102.97,
+  "dur": 2.13,
+  "line": "今 ぼくの 部屋には 灯りがない",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 41,
+  "id": "41_window",
+  "t": 105.1,
+  "dur": 4.03,
+  "line": "でも 毎晩 窓のそとで 灰色の 小さな 星が ハミングしている",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 4 %"
+ },
+ {
+  "n": 42,
+  "id": "42_lookalike",
+  "t": 109.13,
+  "dur": 2.53,
+  "line": "ポツに そっくりなやつが",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, whip-in, push-in 16 %"
+ }
+]

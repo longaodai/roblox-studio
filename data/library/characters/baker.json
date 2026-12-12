@@ -1,0 +1,50 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Town baker",
+  "names": {
+   "jp": "",
+   "vn": "Bác bánh mì"
+  },
+  "look": "white cap, white apron shirt",
+  "origin": "vn/dream-market",
+  "used_in": [
+   "vn/dream-market",
+   "vn/flying-books",
+   "vn/lantern-forest",
+   "vn/mirror-city"
+  ],
+  "tags": [
+   "town",
+   "adult"
+  ]
+ },
+ "baker": {
+  "skin": "#e0a87c",
+  "hair": {
+   "style": "beanie",
+   "color": "#f8f6f0"
+  },
+  "face": {
+   "eyeColor": "#4a2a1a",
+   "brows": "#5a3a2a"
+  },
+  "accessories": [],
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f2efe6",
+    "yoke": "#e2c89a"
+   },
+   "sleeves": {
+    "color": "#f2efe6",
+    "length": 0.5
+   },
+   "legs": {
+    "color": "#4a4a58",
+    "shoes": "#3a2a1c",
+    "sole": "#3a2a1c"
+   }
+  }
+ }
+}

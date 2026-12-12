@@ -1,0 +1,47 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "Swarm of coloured butterflies",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/voice-butterfly",
+  "origin_shot": "01_world",
+  "used_in": [
+   "jp/voice-butterfly"
+  ],
+  "tags": [
+   "magic",
+   "particles"
+  ]
+ },
+ "vfx": {
+  "type": "butterflies",
+  "mode": "drift",
+  "centre": [
+   0,
+   5.5,
+   -12
+  ],
+  "box": [
+   12,
+   4,
+   16
+  ],
+  "count": 40,
+  "colors": [
+   "#ffd84a",
+   "#ff4a4a",
+   "#ff8ac8",
+   "#7ad8ff",
+   "#9aff8a",
+   "#b08aff"
+  ],
+  "size": [
+   0.6,
+   1.2
+  ]
+ }
+}

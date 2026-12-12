@@ -1,0 +1,64 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Three-tailed cat spirit, guard of the dream market (use scale 0.62)",
+  "names": {
+   "jp": "",
+   "vn": "Mướp"
+  },
+  "look": "orange tabby, pointed ears, three curling tails, gold collar",
+  "origin": "vn/dream-market",
+  "used_in": [
+   "vn/dream-market"
+  ],
+  "tags": [
+   "creature",
+   "myth",
+   "spirit",
+   "cat"
+  ]
+ },
+ "muop": {
+  "skin": "#e89a4a",
+  "hair": {
+   "style": "bald",
+   "color": "#c8702a"
+  },
+  "face": {
+   "eyeColor": "#4ad86a",
+   "brows": "#a85a20"
+  },
+  "accessories": [
+   {
+    "type": "foxEars",
+    "color": "#e89a4a",
+    "color2": "#f8d8c0"
+   },
+   {
+    "type": "catTails",
+    "color": "#e89a4a",
+    "color2": "#fff4e0"
+   },
+   {
+    "type": "necklace",
+    "color": "#ffd84a"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#e89a4a",
+    "color2": "#b8601e",
+    "bands": 5
+   },
+   "sleeves": {
+    "color": "#e89a4a"
+   },
+   "legs": {
+    "color": "#c8702a",
+    "shoes": "#fff4e0",
+    "sole": "#fff4e0"
+   }
+  }
+ }
+}

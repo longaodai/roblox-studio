@@ -1,0 +1,85 @@
+{
+ "_meta": {
+  "kind": "place",
+  "role": "Castle courtyard with gate, night",
+  "names": {
+   "jp": "",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/steam-mood",
+  "origin_shot": "42_onegate",
+  "used_in": [
+   "jp/steam-mood"
+  ],
+  "tags": [
+   "fantasy",
+   "castle",
+   "night"
+  ]
+ },
+ "shot": {
+  "set": "fireCourtyard",
+  "look": "NIGHT_EMBER",
+  "lookOverrides": {
+   "post": {
+    "toneMapping": "none",
+    "exposure": 1,
+    "bloom": {
+     "strength": 0.25,
+     "radius": 0.8,
+     "threshold": 0.95
+    },
+    "ao": {
+     "radius": 1.5,
+     "intensity": 1
+    },
+    "grade": {
+     "saturation": 1.0,
+     "contrast": 1.0,
+     "lift": [
+      0,
+      0,
+      0
+     ],
+     "gain": [
+      1.03,
+      0.98,
+      0.94
+     ],
+     "gamma": 1,
+     "vignette": 0
+    }
+   },
+   "lights": {
+    "hemi": {
+     "sky": "#9a7a80",
+     "ground": "#3a2620",
+     "intensity": 1.5
+    },
+    "key": {
+     "color": "#ffe4d4",
+     "intensity": 2.8,
+     "from": [
+      0.35,
+      0.6,
+      0.8
+     ],
+     "shadow": true
+    }
+   },
+   "fog": {
+    "color": "#d9d6d2",
+    "density": 0.016
+   }
+  },
+  "shadow": {
+   "focus": [
+    0,
+    0,
+    -8
+   ],
+   "extent": 50
+  }
+ }
+}

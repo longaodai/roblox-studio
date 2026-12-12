@@ -1,0 +1,78 @@
+{
+ "_meta": {
+  "kind": "character",
+  "role": "Grandma (recurring)",
+  "names": {
+   "jp": "おばあちゃん",
+   "vn": "Bà"
+  },
+  "look": "Recurring cast: the grandma. Silver hair swept up into a bun with gold hairpins (style bunUp), round glasses, scarf, plum coat.",
+  "origin": "jp/steam-mood",
+  "used_in": [
+   "jp/steam-mood",
+   "jp/worry-clouds",
+   "jp/liar-hair",
+   "jp/word-budget",
+   "jp/laugh-float",
+   "jp/shadow-out",
+   "jp/voice-butterfly",
+   "vn/shadow-ahead",
+   "vn/grandma-doors",
+   "vn/rain-cloud",
+   "vn/tied-bin",
+   "vn/health-bars",
+   "vn/rainbow-bridge",
+   "jp/paper-cranes",
+   "jp/star-fall",
+   "jp/kite-commute"
+  ],
+  "tags": [
+   "recurring",
+   "family"
+  ]
+ },
+ "grandma": {
+  "skin": "#e2b493",
+  "hair": {
+   "style": "bunUp",
+   "color": "#e4e0da",
+   "accent": "#c8962e"
+  },
+  "face": {
+   "eyeColor": "#6a4a3a",
+   "lashes": true,
+   "brows": "#b8b0a8"
+  },
+  "accessories": [
+   {
+    "type": "roundGlasses",
+    "color": "#c8962e"
+   },
+   {
+    "type": "scarf",
+    "color": "#e8d8c0",
+    "color2": "#b0607a"
+   },
+   {
+    "type": "brooch",
+    "color": "#f2e6f0",
+    "color2": "#e2b13c"
+   }
+  ],
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#b0607a",
+    "trim": "#e2b13c"
+   },
+   "sleeves": {
+    "color": "#b0607a"
+   },
+   "legs": {
+    "color": "#5a4048",
+    "shoes": "#2a2224",
+    "sole": "#4a3a3a"
+   }
+  }
+ }
+}

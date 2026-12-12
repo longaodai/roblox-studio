@@ -1,0 +1,30 @@
+{
+ "_meta": {
+  "kind": "creature",
+  "role": "breathing bubbles: round ones roll, Yuki's square ones stack into walls",
+  "names": {
+   "jp": "四角い泡",
+   "vn": ""
+  },
+  "look": "",
+  "origin": "jp/square-bubbles",
+  "origin_shot": "26_stack",
+  "used_in": [
+   "jp/square-bubbles"
+  ],
+  "tags": []
+ },
+ "vfx": {
+  "type": "bubbles",
+  "mode": "one",
+  "square": true,
+  "pos": [
+   -8,
+   4.5,
+   -3
+  ],
+  "size": [
+   2.7
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "program": "sheet.faces",
+ "props": {
+  "cast": {
+   "rival": {
+    "skin": "#d8a47e",
+    "hair": {
+     "style": "molded",
+     "color": "#1a1820"
+    },
+    "face": {
+     "eyeColor": "#c0392b",
+     "brows": "#1c1a1e"
+    },
+    "accessories": [
+     {
+      "type": "capBack",
+      "color": "#c8302a",
+      "color2": "#f2c94a"
+     }
+    ],
+    "outfit": {
+     "torso": {
+      "kind": "jersey",
+      "color": "#c8302a",
+      "trim": "#f2c94a",
+      "number": "1"
+     },
+     "sleeves": {
+      "color": "#c8302a",
+      "length": 0.42
+     },
+     "legs": {
+      "color": "#1f1f26",
+      "length": 0.62,
+      "shoes": "#c8302a",
+      "sole": "#f2f2f2"
+     }
+    }
+   }
+  }
+ }
+}
