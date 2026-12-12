@@ -295,3 +295,13 @@ Earlier:
   the surface (eyes or a dome) in the reveal shot.
 - Thumbnails: words cover the middle third; a hero's face in the middle is lost. Pick a frame whose wonder sits in the top
   third (Storm King, the cracked dome, an island on legs).
+
+### Thumbnails: big text (2026-12-12, owner: "chữ cần to, hit")
+- Old covers had 2 long lines fitted to the width, so text came out ~80-100 px on 720x1280 (e.g. "ĐÒI LẠI SÉT?!" 13
+  characters -> 79 px). Text size is set by the longest line, so the fix is fewer words per line, not a bigger cap.
+- `scripts/make_thumb.py` now measures each line with the real font (PIL, Segoe UI Black for VN, Yu Gothic Bold for
+  JP), fills ~92 % of the width (max 150 px, punch 175 px), places them (bottom band 52-80 %, optional top band 13-29 %)
+  and passes size/y/tilt to `src/remotion/Thumb.tsx`. Stroke 13 % of the size, hard drop shadow, punch tilted -3 deg.
+  Lines under 110 px are flagged SMALL. Test: thunder-pets, old 80/104 px vs new 137-169 px (`out/_tests/thumb-big/`).
+- ffmpeg 9 (imageio-ffmpeg) needs the drive colon escaped in drawtext: `fontfile='C\:/Windows/Fonts/...'`; the `--pick`
+  sheet failed without it.

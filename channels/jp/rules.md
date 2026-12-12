@@ -78,8 +78,12 @@ charm), and Yuki never skips them.
 - Titles: Japanese, short, the law of the world or a warning, one emoji at the end (e.g. 「気持ちが湯気になる世界♨️」).
 - Description / hashtags may use `#ロブロックス #roblox #ロブロックス物語 #ユキくんの物語`. Never put "Roblox" or
   「ロブロックス」 in the channel name or present the channel as official.
-- Thumbnail: a 9:16 still from the engine with a big title and Yuki's face (per-project `make_thumb.py` / `thumb_text.py`,
-  or `scripts/make_thumb.py jp/<slug>`); look at the check image before uploading.
+- **Thumbnail: BIG text** (owner, 2026-12-12: the text must be big to pull viewers in). `scripts/make_thumb.py jp/<slug>`
+  (Yu Gothic Bold): 1-3 lines of **2-5 characters** each (Japanese glyphs are a full em wide, so short lines are what
+  makes them big), the last line the punch (yellow, tilted, `?!` or `！`), e.g. `凧で / 通学?!`. Every line at least
+  110 px (the script prints the sizes and marks SMALL ones). Bottom band 52-80 % over the body; three lines or `--split`
+  put the first line above the heads (13-29 %). Yuki's face between the bands, never under text (`--pick` first). Look
+  at the check image before uploading.
 - Publishing must not break `channels/jp/channel-plan.md` section 6.
 
 ## Episode numbering
