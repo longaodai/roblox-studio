@@ -19,6 +19,9 @@ the rules both channels share; the channel file wins where they differ; both ove
 - Then read `channels/<ch>/rules.md` and `lab/lessons.md` before each stage.
 
 ## Folders
+- **Skill:** the production skill `blocky-3d-story-video` lives in the repo at `.claude/skills/blocky-3d-story-video/`, so
+  anyone who clones the studio and opens it in Claude Code gets it. Edit it there (not in a personal `~/.claude/skills`
+  copy) and commit, so collaborators stay in step.
 - **Shared:** engine `src/`, tools `scripts/`, sounds `sfx/`, presets `params/`, fonts `public/fonts/`, library (characters, places,
   creatures: `data/library/`), script samples and QA target `lab/` (`lessons.md`, `samples/`, `samples_ngrams.json`, `target/`, `config.json`).
 - **Per channel:** `channels/<ch>/` (rules, channel log, plan, channel art), `projects/<ch>/<slug>/` (one folder per
